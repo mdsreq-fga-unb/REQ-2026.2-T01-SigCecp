@@ -53,7 +53,7 @@
     
       <link rel="stylesheet" href="../../../stylesheets/extra.css">
     
-      <link rel="stylesheet" href="../../../assets/painel.css?v=591a61fc">
+      <link rel="stylesheet" href="../../../assets/painel.css?v=bd4a8a4a">
     
     <script>__md_scope=new URL("../../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
     
@@ -2105,6 +2105,62 @@
 
               
             
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../historico/organizacao_e_planejamento/atas_reunioes/cliente/ata_reuniao_20_11/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    20/11/2026
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../historico/organizacao_e_planejamento/atas_reunioes/cliente/ata_reuniao_26_11/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    26/11/2026
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
           </ul>
         </nav>
       
@@ -2509,7 +2565,7 @@
 </ul>
 </li>
 <li>
-<p><strong>Diagramas de estados e de fluxo (comportamentais, semiformais):</strong> representam o ciclo de vida do evento e do aluno e o fluxo da matrícula online, que o texto das fichas descreve de forma espalhada. Ao desenhar o ciclo do aluno, a equipe descobriu uma lacuna: não há regra para reativar um aluno inativo (<a href="../../../painel/#PEN23">PEN23</a>).</p>
+<p><strong>Diagramas de estados e de fluxo (comportamentais, semiformais):</strong> representam o ciclo de vida do evento e do aluno e o fluxo da matrícula online, que o texto das fichas descreve de forma espalhada. Ao desenhar o ciclo do aluno, a equipe descobriu uma lacuna: não havia regra para reativar um aluno inativo (<a href="../../../painel/#PEN23">PEN23</a>). A lacuna foi levada à coordenação, que disse em 20/11/2026 não ter interesse na reativação.</p>
 <ul>
 <li><strong>Status:</strong> realizada em 14/11/2026</li>
 <li><strong>Evidências:</strong> <a href="#53-representacoes-comportamentais">seção 5.3</a></li>
@@ -2699,14 +2755,13 @@
     EmAndamento --&gt; [*]: remover (RF19)
     Encerrado --&gt; [*]: remover (RF19)</code></pre>
 <h3 id="ciclo-de-vida-do-aluno-rf21-a-rf25">Ciclo de vida do aluno (RF21 a RF25)</h3>
-<p>O aluno nunca é excluído, só inativado (<a href="../../../painel/#RN01">RN01</a>). A inativação é manual e pede confirmação (<a href="../../../painel/#RN47">RN47</a>, <a href="../../../painel/#RN48">RN48</a>). A remoção de dados (RF25, pós-MVP) apaga os documentos de identificação, mas mantém o aluno e seu histórico. Não há regra para voltar de inativo para ativo (<a href="../../../painel/#PEN23">PEN23</a>).</p>
+<p>O aluno nunca é excluído, só inativado (<a href="../../../painel/#RN01">RN01</a>). A inativação é manual e pede confirmação (<a href="../../../painel/#RN47">RN47</a>, <a href="../../../painel/#RN48">RN48</a>). A remoção de dados (RF25, pós-MVP) apaga os documentos de identificação, mas mantém o aluno e seu histórico. Não há volta de inativo para ativo: perguntada em 20/11/2026, a coordenação disse não ter interesse em reativar alunos, e a <a href="../../../painel/#PEN23">PEN23</a> foi encerrada.</p>
 <pre class="mermaid"><code>stateDiagram-v2
     state "Ativo" as Ativo
     state "Inativo" as Inativo
     [*] --&gt; Ativo: cadastrar (RF21)
     Ativo --&gt; Ativo: editar (RF22)
-    Ativo --&gt; Inativo: inativar, após confirmação (RF24)
-    Inativo --&gt; Ativo: reativar? (sem regra, PEN23)</code></pre>
+    Ativo --&gt; Inativo: inativar, após confirmação (RF24)</code></pre>
 <h3 id="fluxo-da-matricula-online-rf35-rf41-rf42-pos-mvp">Fluxo da matrícula online (RF35, RF41, RF42; pós-MVP)</h3>
 <p>A solicitação online é uma pré-matrícula: a aprovada só vira cadastro depois da confirmação presencial (<a href="../../../painel/#DEC18">DEC18</a>, <a href="../../../painel/#RN02">RN02</a>). O que a aprovação reserva (vaga, prazo, documentos) ainda está em aberto (<a href="../../../painel/#PEN12">PEN12</a>).</p>
 <pre class="mermaid"><code>flowchart TD
@@ -2821,6 +2876,13 @@
 <td style="text-align: left;"><a href="https://github.com/montmarcos">Marcos Monteiro</a></td>
 <td style="text-align: left;"></td>
 </tr>
+<tr>
+<td style="text-align: left;">1.7</td>
+<td style="text-align: left;">29/11/2026</td>
+<td style="text-align: left;">Ciclo de vida do aluno: PEN23 encerrada (a coordenação não quer reativar alunos), sem a transição de inativo para ativo</td>
+<td style="text-align: left;"><a href="https://github.com/montmarcos">Marcos Monteiro</a></td>
+<td style="text-align: left;"></td>
+</tr>
 </tbody>
 </table></div>
 
@@ -2883,9 +2945,9 @@
     
       <script src="../../../assets/javascripts/bundle.d7400e89.min.js"></script>
       
-        <script src="../../../assets/escopo.js?v=70e1076a"></script>
+        <script src="../../../assets/escopo.js?v=7e7058be"></script>
       
-        <script src="../../../assets/painel.js?v=a62f3fc2"></script>
+        <script src="../../../assets/painel.js?v=d91f95ac"></script>
       
     
   </body>

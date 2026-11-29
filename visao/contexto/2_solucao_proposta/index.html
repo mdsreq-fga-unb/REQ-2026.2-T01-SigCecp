@@ -53,7 +53,7 @@
     
       <link rel="stylesheet" href="../../../stylesheets/extra.css">
     
-      <link rel="stylesheet" href="../../../assets/painel.css?v=591a61fc">
+      <link rel="stylesheet" href="../../../assets/painel.css?v=bd4a8a4a">
     
     <script>__md_scope=new URL("../../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
     
@@ -2127,6 +2127,62 @@
 
               
             
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../historico/organizacao_e_planejamento/atas_reunioes/cliente/ata_reuniao_20_11/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    20/11/2026
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../historico/organizacao_e_planejamento/atas_reunioes/cliente/ata_reuniao_26_11/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    26/11/2026
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
           </ul>
         </nav>
       
@@ -2494,10 +2550,11 @@
 <p>O objetivo do produto é fortalecer a gestão do Centro Esportivo Cultural de Planaltina DF (CECP) por meio de um sistema de gestão de alunos e da instituição, substituindo o controle manual e descentralizado hoje utilizado pela instituição. A solução visa dar autonomia à coordenação, ampliar o alcance da instituição junto à comunidade. Do ponto de vista técnico, a solução será composta por uma única plataforma integrada, organizada em dois módulos que compartilham a mesma base de dados:</p>
 <p><strong>Módulo público</strong>: divulgação institucional e solicitação de matrícula online (pré-matrícula). A solicitação é analisada pela coordenação, e a matrícula só é efetivada presencialmente, com a assinatura dos termos pelo responsável legal (<a href="../../../painel/#RN02">RN02</a>).
 <strong>Módulo administrativo</strong>: cadastro e matrícula de alunos, turmas, frequência, medidas disciplinares, comunicação com voluntários e famílias, registro de doações e captação de recursos, e documentos de prestação de contas.</p>
+<p>Este item descreve a solução completa. Nem tudo o que está descrito aqui será entregue no primeiro recorte: o que entra no MVP e o que fica para o pós-MVP está indicado na coluna "Alcance no MVP" da seção 2.3 e detalhado na seção 2.8.</p>
 <h2 id="22-objetivos-especificos-oe-do-produto">2.2 Objetivos Específicos (OE) do Produto</h2>
 <ul>
 <li><strong>OE1:</strong> Centralizar os dados dos alunos em uma base tecnológica única, eliminando o uso de documentos físicos e registros manuais dispersos e viabilizando a gestão digital do CECP.</li>
-<li><strong>OE2:</strong> Garantir o acompanhamento pontual da assiduidade dos alunos nas aulas do CECP, permitindo à coordenação identificar rapidamente casos críticos e intervir antes da perda da vaga. Como premissa da equipe, ainda pendente de confirmação com o cliente (<a href="../../../painel/#DEC15">DEC15</a>, <a href="../../../painel/#PEN10">PEN10</a>), o acompanhamento do desempenho na escola de origem, que também condiciona a permanência (<a href="../../../painel/#RN15">RN15</a>), fica fora do sistema, sem registro de notas nem situação escolar.</li>
+<li><strong>OE2:</strong> Garantir o acompanhamento pontual da assiduidade dos alunos nas aulas do CECP, permitindo à coordenação identificar rapidamente casos críticos e intervir antes da perda da vaga.</li>
 <li><strong>OE3:</strong> Apoiar a aplicação e o histórico de medidas disciplinares (advertências, suspensões e desligamentos), garantindo rastreabilidade das decisões tomadas pela coordenação.</li>
 <li><strong>OE4:</strong> Facilitar a comunicação entre a coordenação do projeto, os voluntários e as famílias dos alunos, reduzindo a dependência de canais informais.</li>
 <li><strong>OE5:</strong> Assegurar transparência na prestação de contas a parceiros, apoiadores e órgãos de fiscalização, dada a natureza de OSCIP da entidade.</li>
@@ -2506,7 +2563,7 @@
 <p>Dado que o cenário atual do CECP é predominantemente baseado em documentos físicos (ver seção 1), a migração dos registros existentes para o sistema não será automatizada: os dados hoje em fichas de papel e nos documentos já digitalizados serão inseridos/associados manualmente na plataforma pela equipe administrativa do CECP durante a fase de implantação, com apoio da equipe de desenvolvimento na definição do processo de carga inicial. Esses materiais existentes poderão ser usados como fonte de apoio para esse cadastro manual, mas não serão importados diretamente por não seguirem um formato padronizado.</p>
 <p><strong>Como será feito (DEC32):</strong> não haverá migração em lote. Depois da entrega, a própria coordenação cadastra os alunos ativos pelo sistema (<a href="../../escopo/requisitos/RF21/">RF21</a>), aos poucos, usando as fichas em papel como fonte. A equipe apoia na primeira semana.</p>
 <h2 id="23-caracteristicas-de-produto-mapeadas-com-os-objetivos-especificos-do-produto">2.3 Características de Produto (mapeadas com os Objetivos Específicos do Produto)</h2>
-<p>A solução proposta para o CECP deverá contemplar, de forma preliminar, as seguintes características:</p>
+<p>A solução proposta para o CECP deverá contemplar, de forma preliminar, as seguintes características. A coluna "Alcance no MVP" indica se a característica é atendida no primeiro recorte (18 RFs, <a href="../../../painel/#DEC03">DEC03</a>), parcialmente, ou fica para o pós-MVP. Ela indica o alcance previsto, não o andamento da construção (ver seção 2.8).</p>
 <table>
 <thead>
 <tr>
@@ -2514,6 +2571,7 @@
 <th>Contribuição secundária</th>
 <th>ID</th>
 <th>Característica</th>
+<th>Alcance no MVP</th>
 <th>Descrição resumida</th>
 <th>Valor de negócio principal</th>
 </tr>
@@ -2524,6 +2582,7 @@
 <td>OE1, OE3</td>
 <td>CP1</td>
 <td>Gestão e acompanhamento de turmas</td>
+<td><strong>Parcial:</strong> cadastro, consulta e associação de alunos (RF03, RF06, RF07) no MVP; edição (RF04) e inativação da turma (RF05) pós-MVP</td>
 <td>A solução deverá oferecer uma plataforma digital que permita a criação, gerenciamento e inativação das turmas, de modo que permita o gerenciamento digital igual ao atualmente utilizado de forma analógica sem ferir as regras de negócios.</td>
 <td>Apoio à operação, melhoria na gestão das turmas e melhoria da experiência dos administradores.</td>
 </tr>
@@ -2532,6 +2591,7 @@
 <td>OE1</td>
 <td>CP2</td>
 <td>Registro de doações e prestação de contas</td>
+<td><strong>Pós-MVP</strong></td>
 <td>Capacidade de registrar as doações e os recursos recebidos pela instituição (bens, solicitações por ofício e repasses de parcerias), sem processamento de pagamento online nesta fase.</td>
 <td>Maior controle e transparência sobre os recursos recebidos pela instituição.</td>
 </tr>
@@ -2540,6 +2600,7 @@
 <td>OE5</td>
 <td>CP3</td>
 <td>Gestão de conteúdo institucional</td>
+<td><strong>MVP</strong> (RF13 a RF20)</td>
 <td>Capacidade de a coordenação publicar e manter atualizadas as informações institucionais da organização (atividades, eventos e resultados), substituindo a dependência do Instagram e de um site desatualizado como únicos canais de divulgação.</td>
 <td>Aumento da visibilidade e transparência da organização perante a comunidade, doadores e avaliadores de editais.</td>
 </tr>
@@ -2548,6 +2609,7 @@
 <td>—</td>
 <td>CP4</td>
 <td>Cadastro e histórico de alunos</td>
+<td><strong>Parcial:</strong> cadastro, edição, consulta e inativação (RF21 a RF24) no MVP; remoção de dados (RF25) pós-MVP</td>
 <td>Capacidade de manter o cadastro e o histórico dos alunos vinculados à instituição.</td>
 <td>Centralização da informação e suporte a comprovações históricas.</td>
 </tr>
@@ -2556,7 +2618,8 @@
 <td>—</td>
 <td>CP5</td>
 <td>Acompanhamento de frequência e disciplinar do aluno</td>
-<td>Capacidade de acompanhar a frequência dos alunos nas aulas do CECP e de registrar as medidas disciplinares aplicadas. A restrição a frequência e medidas disciplinares, deixando informações da escola de origem (notas, situação escolar) fora do escopo, é uma premissa da equipe ainda pendente de confirmação com o cliente (DEC15/PEN10).</td>
+<td><strong>Pós-MVP</strong> (RF26 a RF29)</td>
+<td>Capacidade de acompanhar a frequência dos alunos nas aulas do CECP e de registrar as medidas disciplinares aplicadas. A restrição a frequência e medidas disciplinares, deixando informações da escola de origem (notas, situação escolar) fora do escopo, era uma premissa da equipe (DEC15) e foi confirmada pela coordenação em 20/11/2026, porque o CECP não faz esse acompanhamento (PEN10 encerrada).</td>
 <td>Redução da evasão, apoio à tomada de decisão e rastreabilidade.</td>
 </tr>
 <tr>
@@ -2564,6 +2627,7 @@
 <td>—</td>
 <td>CP6</td>
 <td>Comunicação com voluntários e famílias</td>
+<td><strong>Pós-MVP</strong></td>
 <td>Capacidade de comunicação entre a coordenação, os voluntários e as famílias dos alunos.</td>
 <td>Comunicação mais organizada e rastreável.</td>
 </tr>
@@ -2572,6 +2636,7 @@
 <td>OE2</td>
 <td>CP7</td>
 <td>Matrícula online</td>
+<td><strong>Pós-MVP</strong></td>
 <td>A solução deverá oferecer um formulário público para que interessados enviem a solicitação de matrícula sem precisar comparecer para dar o primeiro passo. A coordenação analisa a solicitação (aprovada, recusada ou lista de espera); a aprovada é concluída presencialmente, com a assinatura dos termos pelo responsável legal (<a href="../../../painel/#RN02">RN02</a>), e só então o aluno passa a ter cadastro definitivo (<a href="../../escopo/requisitos/RF21/">RF21</a>).</td>
 <td>Aumento da conversão de matrícula e diversificação de meios de matrícula.</td>
 </tr>
@@ -2617,6 +2682,7 @@
 <th style="text-align: left;">No MVP</th>
 <th style="text-align: left;">Fora do MVP (pós-MVP)</th>
 <th style="text-align: left;">Situação no MVP</th>
+<th style="text-align: left;">Limitação do primeiro recorte</th>
 </tr>
 </thead>
 <tbody>
@@ -2625,34 +2691,42 @@
 <td style="text-align: left;">Cadastro, edição, consulta e inativação do aluno (RF21 a RF24); turmas (RF03, RF06, RF07)</td>
 <td style="text-align: left;">Remoção de dados (RF25); matrícula online (CP7)</td>
 <td style="text-align: left;">Atendido em parte</td>
+<td style="text-align: left;">Os dados dos alunos ficam centralizados, mas o cadastro é feito manualmente pela coordenação (DEC32), sem matrícula online e sem remoção de dados pelo sistema.</td>
 </tr>
 <tr>
 <td style="text-align: left;">OE2</td>
 <td style="text-align: left;">—</td>
 <td style="text-align: left;">Frequência e alertas (RF26 a RF28)</td>
 <td style="text-align: left;">Não atendido</td>
+<td style="text-align: left;">Não há registro de frequência nem alertas de casos críticos. As turmas do MVP (CP1) são a base desse acompanhamento, mas ainda não o realizam.</td>
 </tr>
 <tr>
 <td style="text-align: left;">OE3</td>
 <td style="text-align: left;">—</td>
 <td style="text-align: left;">Medidas disciplinares (RF29)</td>
 <td style="text-align: left;">Não atendido</td>
+<td style="text-align: left;">O registro e o histórico de medidas disciplinares continuam fora do sistema.</td>
 </tr>
 <tr>
 <td style="text-align: left;">OE4</td>
 <td style="text-align: left;">Divulgação institucional e eventos (RF13 a RF20)</td>
 <td style="text-align: left;">Avisos para voluntários e famílias (CP6)</td>
 <td style="text-align: left;">Atendido em parte</td>
+<td style="text-align: left;">A coordenação publica conteúdo e eventos, mas não há canal de comunicação com voluntários e famílias.</td>
 </tr>
 <tr>
 <td style="text-align: left;">OE5</td>
 <td style="text-align: left;">Divulgação pública de atividades e resultados (RF13 a RF20, contribuição secundária)</td>
 <td style="text-align: left;">Doações e prestação de contas (CP2)</td>
 <td style="text-align: left;">Não atendido</td>
+<td style="text-align: left;">Só a divulgação pública contribui. Não há registro de doações nem documentos de prestação de contas.</td>
 </tr>
 </tbody>
 </table>
 <p>O acesso à área administrativa (RF00 a RF02) é pré-requisito de todos os itens do MVP.</p>
+<blockquote>
+<p><strong>Como ler esta tabela.</strong> Estar "No MVP" indica alcance previsto, não que o requisito já esteja pronto. O andamento de cada RF é acompanhado no <a href="../../../painel/">Painel do Escopo</a> e nas fichas dos requisitos. A existência de vínculo entre objetivo, característica e requisito (matriz de rastreabilidade) mostra que o tema foi especificado, e não que a primeira entrega já o atende por completo.</p>
+</blockquote>
 <h2 id="versionamento">Versionamento</h2>
 <table>
 <thead>
@@ -2691,6 +2765,20 @@
 <td style="text-align: left;">15/11/2026</td>
 <td style="text-align: left;">Issue #33: seção 2.6 compara o esforço estimado do MVP com as horas disponíveis da equipe</td>
 <td style="text-align: left;">—</td>
+<td style="text-align: left;"></td>
+</tr>
+<tr>
+<td style="text-align: left;">1.4</td>
+<td style="text-align: left;">28/11/2026</td>
+<td style="text-align: left;">Issue #69: coluna "Alcance no MVP" na tabela 2.3; coluna "Limitação do primeiro recorte" na tabela 2.8; remissão ao alcance do MVP na seção 2.1; nota sobre alcance previsto x andamento em 2.8</td>
+<td style="text-align: left;">Ana Paula Jardim</td>
+<td style="text-align: left;"></td>
+</tr>
+<tr>
+<td style="text-align: left;">1.5</td>
+<td style="text-align: left;">29/11/2026</td>
+<td style="text-align: left;">Tabela 2.3: restrição de CP5 a frequência e medidas disciplinares confirmada pela coordenação em 20/11 (DEC15, PEN10)</td>
+<td style="text-align: left;"><a href="https://github.com/montmarcos">Marcos Monteiro</a></td>
 <td style="text-align: left;"></td>
 </tr>
 </tbody>
@@ -2755,9 +2843,9 @@
     
       <script src="../../../assets/javascripts/bundle.d7400e89.min.js"></script>
       
-        <script src="../../../assets/escopo.js?v=70e1076a"></script>
+        <script src="../../../assets/escopo.js?v=7e7058be"></script>
       
-        <script src="../../../assets/painel.js?v=a62f3fc2"></script>
+        <script src="../../../assets/painel.js?v=d91f95ac"></script>
       
     
   </body>

@@ -53,7 +53,7 @@
     
       <link rel="stylesheet" href="../../../stylesheets/extra.css">
     
-      <link rel="stylesheet" href="../../../assets/painel.css?v=591a61fc">
+      <link rel="stylesheet" href="../../../assets/painel.css?v=bd4a8a4a">
     
     <script>__md_scope=new URL("../../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
     
@@ -2132,6 +2132,62 @@
 
               
             
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../historico/organizacao_e_planejamento/atas_reunioes/cliente/ata_reuniao_20_11/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    20/11/2026
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../historico/organizacao_e_planejamento/atas_reunioes/cliente/ata_reuniao_26_11/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    26/11/2026
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
           </ul>
         </nav>
       
@@ -2502,7 +2558,7 @@
 <div><h1 id="12-implantacao">12 Implantação</h1>
 <p>Esta seção registra como o SigCECP foi colocado em produção: onde ele roda, como o acesso chega até ele, como é mantido e quais problemas apareceram durante a implantação.</p>
 <p>O sistema foi publicado em <strong>25/11/2026</strong> no endereço <strong><a href="https://sistema.centroesportivocecp.org">https://sistema.centroesportivocecp.org</a></strong>, com HTTPS. Nesta primeira fase, o site institucional atual do CECP (hospedado no Wix) continua no endereço principal, <code>centroesportivocecp.org</code>. O SigCECP passa a ocupar o endereço principal na fase 2 (seção 12.10), depois de rodar alguns dias na ONG sem problemas.</p>
-<p>Em <strong>26/11/2026</strong>, o servidor foi instalado na sede da ONG, ligado à rede de lá, e os acessos foram entregues ao CECP (seção 12.5).</p>
+<p>Em <strong>26/11/2026</strong>, o servidor foi instalado na sede da ONG, ligado à rede de lá, e os acessos foram entregues ao CECP (seção 12.5), com orientações de uso à coordenação (<a href="../../../historico/organizacao_e_planejamento/atas_reunioes/cliente/ata_reuniao_26_11/">ata de 26/11</a>).</p>
 <h2 id="121-visao-geral">12.1 Visão geral</h2>
 <p>O sistema roda num servidor que fica na própria ONG. O acesso pela internet passa pela Cloudflare, que entrega o HTTPS e leva cada pedido por um túnel até o servidor. Como o túnel é aberto <strong>de dentro do servidor para fora</strong>, não é preciso abrir portas nem mexer no roteador da ONG.</p>
 <pre class="mermaid"><code>flowchart LR
@@ -2817,7 +2873,7 @@
 <li>Ao terminar, desabilitar o SSH na mesma página.</li>
 </ol>
 <p>A aplicação não depende do SSH.</p>
-<p><strong>Teste de carga (25 e 26/11/2026):</strong> com o Locust, pela rede local, 50 visitantes simultâneos nas páginas públicas e, pelo HTTPS, 10 coordenadores logados ao mesmo tempo foram atendidos sem nenhuma falha (<a href="../../escopo/rnf/RNF08/">RNF08</a>). Numa carga bem maior, o teste revelou um travamento do servidor, corrigido na issue #87 (12.9).</p>
+<p><strong>Teste de carga (25 e 26/11/2026):</strong> com o Locust, pela rede local, 50 visitantes simultâneos nas páginas públicas e, pelo HTTPS, 10 coordenadores logados ao mesmo tempo foram atendidos sem nenhuma falha (<a href="../../escopo/rnf/RNF08/">RNF08</a>). Numa carga bem maior, o teste revelou um travamento do servidor, corrigido na issue #87 (12.9). Depois da correção, o servidor aguenta cerca de 150 pessoas usando o sistema ao mesmo tempo, número informado à coordenação em 26/11/2026.</p>
 <p><strong>Consultas do dia a dia</strong> (como administrador, no chroot):</p>
 <table>
 <thead>
@@ -3153,6 +3209,13 @@
 <td style="text-align: left;"><a href="https://github.com/montmarcos">Marcos Monteiro</a></td>
 <td style="text-align: left;"></td>
 </tr>
+<tr>
+<td style="text-align: left;">1.5</td>
+<td style="text-align: left;">29/11/2026</td>
+<td style="text-align: left;">Capacidade de cerca de 150 pessoas simultâneas depois da correção do travamento; link para a ata da entrega de 26/11</td>
+<td style="text-align: left;"><a href="https://github.com/montmarcos">Marcos Monteiro</a></td>
+<td style="text-align: left;"></td>
+</tr>
 </tbody>
 </table></div>
 
@@ -3215,9 +3278,9 @@
     
       <script src="../../../assets/javascripts/bundle.d7400e89.min.js"></script>
       
-        <script src="../../../assets/escopo.js?v=70e1076a"></script>
+        <script src="../../../assets/escopo.js?v=7e7058be"></script>
       
-        <script src="../../../assets/painel.js?v=a62f3fc2"></script>
+        <script src="../../../assets/painel.js?v=d91f95ac"></script>
       
     
   </body>
