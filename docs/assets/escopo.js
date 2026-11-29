@@ -31,28 +31,61 @@ window.ESCOPO = {
         [
           "Detalhamento",
           "Feito",
-          "Feito sem gravação nem ata; o resultado foi validado pelo protótipo aprovado em 10/11"
+          "Feito sem gravação nem ata; o resultado foi validado pelo protótipo aprovado em 10/11",
+          []
         ],
         [
           "Design do usuário (protótipo)",
           "Feito",
-          "Aprovado pelo representante do cliente na ata de 10/11"
+          "Aprovado pelo representante do cliente na ata de 10/11",
+          [
+            {
+              "rotulo": "ata de 10/11",
+              "url": "historico/organizacao_e_planejamento/atas_reunioes/cliente/ata_reuniao_10_11.md"
+            }
+          ]
         ],
         [
           "Construção: início",
           "Feito",
-          "Issue #47"
+          "Issue #47",
+          [
+            {
+              "rotulo": "Issue #47",
+              "url": "https://github.com/mdsreq-fga-unb/REQ-2026.2-T01-SigCecp/issues/47"
+            }
+          ]
         ],
         [
           "Construção: implementação",
           "Feito",
-          "Segundo a equipe, na ata de 10/11"
+          "Segundo a equipe, na ata de 10/11",
+          [
+            {
+              "rotulo": "ata de 10/11",
+              "url": "historico/organizacao_e_planejamento/atas_reunioes/cliente/ata_reuniao_10_11.md"
+            }
+          ]
         ],
         [
           "Teste de aceite",
           "Feito",
-          "Executado com o cliente na ata de 10/11, conforme confirmado pela equipe: o trecho não aparece na transcrição da gravação; resultado por critério ainda não registrado"
+          "Executado com o cliente na ata de 10/11, conforme confirmado pela equipe: o trecho não aparece na transcrição da gravação; resultado por critério ainda não registrado",
+          [
+            {
+              "rotulo": "ata de 10/11",
+              "url": "historico/organizacao_e_planejamento/atas_reunioes/cliente/ata_reuniao_10_11.md"
+            }
+          ]
         ]
+      ],
+      "andamento_data": "14/11/2026",
+      "ficha_data": "14/11/2026",
+      "origem_links": [
+        {
+          "rotulo": "DEC04",
+          "url": "painel.md#DEC04"
+        }
       ],
       "ajustes": [],
       "decs": [
@@ -99,29 +132,52 @@ window.ESCOPO = {
         [
           "Detalhamento",
           "Feito",
-          "Feito sem gravação nem ata; o resultado foi validado pelo protótipo aprovado em 10/11"
+          "Feito sem gravação nem ata; o resultado foi validado pelo protótipo aprovado em 10/11",
+          []
         ],
         [
           "Design do usuário (protótipo)",
           "Feito",
-          "Aprovado pelo representante do cliente na ata de 10/11"
+          "Aprovado pelo representante do cliente na ata de 10/11",
+          [
+            {
+              "rotulo": "ata de 10/11",
+              "url": "historico/organizacao_e_planejamento/atas_reunioes/cliente/ata_reuniao_10_11.md"
+            }
+          ]
         ],
         [
           "Construção: início",
           "Feito",
-          "Issue #48"
+          "Issue #48",
+          [
+            {
+              "rotulo": "Issue #48",
+              "url": "https://github.com/mdsreq-fga-unb/REQ-2026.2-T01-SigCecp/issues/48"
+            }
+          ]
         ],
         [
           "Construção: implementação",
           "Feito",
-          ""
+          "",
+          []
         ],
         [
           "Teste de aceite",
           "Feito",
-          "Executado com o cliente na ata de 10/11; resultado por critério ainda não registrado"
+          "Executado com o cliente na ata de 10/11; resultado por critério ainda não registrado",
+          [
+            {
+              "rotulo": "ata de 10/11",
+              "url": "historico/organizacao_e_planejamento/atas_reunioes/cliente/ata_reuniao_10_11.md"
+            }
+          ]
         ]
       ],
+      "andamento_data": "14/11/2026",
+      "ficha_data": "14/11/2026",
+      "origem_links": [],
       "ajustes": [],
       "decs": [
         "DEC03",
@@ -164,28 +220,60 @@ window.ESCOPO = {
         [
           "Detalhamento",
           "Feito",
-          "Feito sem gravação nem ata; o resultado foi validado pelo protótipo aprovado em 10/11"
+          "Feito sem gravação nem ata; o resultado foi validado pelo protótipo aprovado em 10/11",
+          []
         ],
         [
           "Design do usuário (protótipo)",
           "Feito",
-          "Aprovado pelo representante do cliente na ata de 10/11"
+          "Aprovado pelo representante do cliente na ata de 10/11",
+          [
+            {
+              "rotulo": "ata de 10/11",
+              "url": "historico/organizacao_e_planejamento/atas_reunioes/cliente/ata_reuniao_10_11.md"
+            }
+          ]
         ],
         [
           "Construção: início",
           "Feito",
-          "Issue #49"
+          "Issue #49",
+          [
+            {
+              "rotulo": "Issue #49",
+              "url": "https://github.com/mdsreq-fga-unb/REQ-2026.2-T01-SigCecp/issues/49"
+            }
+          ]
         ],
         [
           "Construção: implementação",
           "Feito",
-          ""
+          "",
+          []
         ],
         [
           "Teste de aceite",
           "Feito",
-          "Executado com o cliente na ata de 10/11; resultado por critério ainda não registrado"
+          "Executado com o cliente na ata de 10/11; resultado por critério ainda não registrado",
+          [
+            {
+              "rotulo": "ata de 10/11",
+              "url": "historico/organizacao_e_planejamento/atas_reunioes/cliente/ata_reuniao_10_11.md"
+            }
+          ]
         ]
+      ],
+      "andamento_data": "14/11/2026",
+      "ficha_data": "15/11/2026",
+      "origem_links": [
+        {
+          "rotulo": "RF01",
+          "url": "visao/escopo/requisitos/RF01.md"
+        },
+        {
+          "rotulo": "RN20",
+          "url": "painel.md#RN20"
+        }
       ],
       "ajustes": [],
       "decs": [
@@ -232,29 +320,47 @@ window.ESCOPO = {
         [
           "Detalhamento",
           "Feito",
-          "Feito sem gravação nem ata; o resultado foi validado pelo protótipo aprovado em 10/11"
+          "Feito sem gravação nem ata; o resultado foi validado pelo protótipo aprovado em 10/11",
+          []
         ],
         [
           "Design do usuário (protótipo)",
           "Feito",
-          "Aprovado pelo representante do cliente na ata de 10/11"
+          "Aprovado pelo representante do cliente na ata de 10/11",
+          [
+            {
+              "rotulo": "ata de 10/11",
+              "url": "historico/organizacao_e_planejamento/atas_reunioes/cliente/ata_reuniao_10_11.md"
+            }
+          ]
         ],
         [
           "Construção: início",
           "Feito",
-          "Issue #50"
+          "Issue #50",
+          [
+            {
+              "rotulo": "Issue #50",
+              "url": "https://github.com/mdsreq-fga-unb/REQ-2026.2-T01-SigCecp/issues/50"
+            }
+          ]
         ],
         [
           "Construção: implementação",
           "Feito",
-          "Cadastro e lista de turmas, com testes automatizados em `tests/turmas` (branch `iteracao_oito`)"
+          "Cadastro e lista de turmas, com testes automatizados em `tests/turmas` (branch `iteracao_oito`)",
+          []
         ],
         [
           "Teste de aceite",
           "Pendente",
-          "Ainda não executado com o cliente"
+          "Ainda não executado com o cliente",
+          []
         ]
       ],
+      "andamento_data": "14/11/2026",
+      "ficha_data": "14/11/2026",
+      "origem_links": [],
       "ajustes": [],
       "decs": [
         "DEC03",
@@ -297,29 +403,37 @@ window.ESCOPO = {
         [
           "Detalhamento",
           "Pendente",
-          ""
+          "",
+          []
         ],
         [
           "Design do usuário (protótipo)",
           "Pendente",
-          ""
+          "",
+          []
         ],
         [
           "Construção: início",
           "Pendente",
-          ""
+          "",
+          []
         ],
         [
           "Construção: implementação",
           "Pendente",
-          ""
+          "",
+          []
         ],
         [
           "Teste de aceite",
           "Pendente",
-          ""
+          "",
+          []
         ]
       ],
+      "andamento_data": "",
+      "ficha_data": "30/10/2026",
+      "origem_links": [],
       "ajustes": [],
       "decs": [
         "DEC34"
@@ -356,28 +470,41 @@ window.ESCOPO = {
         [
           "Detalhamento",
           "Pendente",
-          ""
+          "",
+          []
         ],
         [
           "Design do usuário (protótipo)",
           "Pendente",
-          ""
+          "",
+          []
         ],
         [
           "Construção: início",
           "Pendente",
-          ""
+          "",
+          []
         ],
         [
           "Construção: implementação",
           "Pendente",
-          ""
+          "",
+          []
         ],
         [
           "Teste de aceite",
           "Pendente",
-          ""
+          "",
+          []
         ]
+      ],
+      "andamento_data": "",
+      "ficha_data": "14/11/2026",
+      "origem_links": [
+        {
+          "rotulo": "DEC02",
+          "url": "painel.md#DEC02"
+        }
       ],
       "ajustes": [],
       "decs": [
@@ -422,28 +549,64 @@ window.ESCOPO = {
         [
           "Detalhamento",
           "Feito",
-          "Feito sem gravação nem ata; o resultado foi validado pelo protótipo aprovado em 10/11"
+          "Feito sem gravação nem ata; o resultado foi validado pelo protótipo aprovado em 10/11",
+          []
         ],
         [
           "Design do usuário (protótipo)",
           "Feito",
-          "Aprovado pelo representante do cliente na ata de 10/11"
+          "Aprovado pelo representante do cliente na ata de 10/11",
+          [
+            {
+              "rotulo": "ata de 10/11",
+              "url": "historico/organizacao_e_planejamento/atas_reunioes/cliente/ata_reuniao_10_11.md"
+            }
+          ]
         ],
         [
           "Construção: início",
           "Feito",
-          "Issue #51"
+          "Issue #51",
+          [
+            {
+              "rotulo": "Issue #51",
+              "url": "https://github.com/mdsreq-fga-unb/REQ-2026.2-T01-SigCecp/issues/51"
+            }
+          ]
         ],
         [
           "Construção: implementação",
           "Parcial",
-          "Tela de associação e serviço prontos; a gravação do aluno depende do cadastro de alunos (RF21, Iteração 10), e o RF06 termina junto com ele (DEC33). Até lá a turma usa alunos de exemplo"
+          "Tela de associação e serviço prontos; a gravação do aluno depende do cadastro de alunos (RF21, Iteração 10), e o RF06 termina junto com ele (DEC33). Até lá a turma usa alunos de exemplo",
+          [
+            {
+              "rotulo": "DEC33",
+              "url": "painel.md#DEC33"
+            }
+          ]
         ],
         [
           "Teste de aceite",
           "Pendente",
-          "Ainda não executado com o cliente"
+          "Ainda não executado com o cliente",
+          []
         ]
+      ],
+      "andamento_data": "14/11/2026",
+      "ficha_data": "15/11/2026",
+      "origem_links": [
+        {
+          "rotulo": "RF22",
+          "url": "visao/escopo/requisitos/RF22.md"
+        },
+        {
+          "rotulo": "RF24",
+          "url": "visao/escopo/requisitos/RF24.md"
+        },
+        {
+          "rotulo": "DEC35",
+          "url": "painel.md#DEC35"
+        }
       ],
       "ajustes": [],
       "decs": [
@@ -490,29 +653,47 @@ window.ESCOPO = {
         [
           "Detalhamento",
           "Feito",
-          "Feito sem gravação nem ata; o resultado foi validado pelo protótipo aprovado em 10/11"
+          "Feito sem gravação nem ata; o resultado foi validado pelo protótipo aprovado em 10/11",
+          []
         ],
         [
           "Design do usuário (protótipo)",
           "Feito",
-          "Aprovado pelo representante do cliente na ata de 10/11"
+          "Aprovado pelo representante do cliente na ata de 10/11",
+          [
+            {
+              "rotulo": "ata de 10/11",
+              "url": "historico/organizacao_e_planejamento/atas_reunioes/cliente/ata_reuniao_10_11.md"
+            }
+          ]
         ],
         [
           "Construção: início",
           "Feito",
-          "Issue #52"
+          "Issue #52",
+          [
+            {
+              "rotulo": "Issue #52",
+              "url": "https://github.com/mdsreq-fga-unb/REQ-2026.2-T01-SigCecp/issues/52"
+            }
+          ]
         ],
         [
           "Construção: implementação",
           "Feito",
-          "Lista dos alunos da turma e aviso de turma sem alunos; até o cadastro de alunos (RF21) mostra alunos de exemplo"
+          "Lista dos alunos da turma e aviso de turma sem alunos; até o cadastro de alunos (RF21) mostra alunos de exemplo",
+          []
         ],
         [
           "Teste de aceite",
           "Pendente",
-          "Ainda não executado com o cliente"
+          "Ainda não executado com o cliente",
+          []
         ]
       ],
+      "andamento_data": "14/11/2026",
+      "ficha_data": "14/11/2026",
+      "origem_links": [],
       "ajustes": [],
       "decs": [
         "DEC03",
@@ -555,29 +736,37 @@ window.ESCOPO = {
         [
           "Detalhamento",
           "Pendente",
-          ""
+          "",
+          []
         ],
         [
           "Design do usuário (protótipo)",
           "Pendente",
-          ""
+          "",
+          []
         ],
         [
           "Construção: início",
           "Pendente",
-          ""
+          "",
+          []
         ],
         [
           "Construção: implementação",
           "Pendente",
-          ""
+          "",
+          []
         ],
         [
           "Teste de aceite",
           "Pendente",
-          ""
+          "",
+          []
         ]
       ],
+      "andamento_data": "",
+      "ficha_data": "30/10/2026",
+      "origem_links": [],
       "ajustes": [],
       "decs": [],
       "pens": [],
@@ -614,29 +803,37 @@ window.ESCOPO = {
         [
           "Detalhamento",
           "Pendente",
-          ""
+          "",
+          []
         ],
         [
           "Design do usuário (protótipo)",
           "Pendente",
-          ""
+          "",
+          []
         ],
         [
           "Construção: início",
           "Pendente",
-          ""
+          "",
+          []
         ],
         [
           "Construção: implementação",
           "Pendente",
-          ""
+          "",
+          []
         ],
         [
           "Teste de aceite",
           "Pendente",
-          ""
+          "",
+          []
         ]
       ],
+      "andamento_data": "",
+      "ficha_data": "30/10/2026",
+      "origem_links": [],
       "ajustes": [],
       "decs": [],
       "pens": [],
@@ -672,29 +869,37 @@ window.ESCOPO = {
         [
           "Detalhamento",
           "Pendente",
-          ""
+          "",
+          []
         ],
         [
           "Design do usuário (protótipo)",
           "Pendente",
-          ""
+          "",
+          []
         ],
         [
           "Construção: início",
           "Pendente",
-          ""
+          "",
+          []
         ],
         [
           "Construção: implementação",
           "Pendente",
-          ""
+          "",
+          []
         ],
         [
           "Teste de aceite",
           "Pendente",
-          ""
+          "",
+          []
         ]
       ],
+      "andamento_data": "",
+      "ficha_data": "30/10/2026",
+      "origem_links": [],
       "ajustes": [],
       "decs": [],
       "pens": [],
@@ -731,29 +936,37 @@ window.ESCOPO = {
         [
           "Detalhamento",
           "Pendente",
-          ""
+          "",
+          []
         ],
         [
           "Design do usuário (protótipo)",
           "Pendente",
-          ""
+          "",
+          []
         ],
         [
           "Construção: início",
           "Pendente",
-          ""
+          "",
+          []
         ],
         [
           "Construção: implementação",
           "Pendente",
-          ""
+          "",
+          []
         ],
         [
           "Teste de aceite",
           "Pendente",
-          ""
+          "",
+          []
         ]
       ],
+      "andamento_data": "",
+      "ficha_data": "30/10/2026",
+      "origem_links": [],
       "ajustes": [],
       "decs": [],
       "pens": [],
@@ -788,29 +1001,37 @@ window.ESCOPO = {
         [
           "Detalhamento",
           "Pendente",
-          ""
+          "",
+          []
         ],
         [
           "Design do usuário (protótipo)",
           "Pendente",
-          ""
+          "",
+          []
         ],
         [
           "Construção: início",
           "Pendente",
-          ""
+          "",
+          []
         ],
         [
           "Construção: implementação",
           "Pendente",
-          ""
+          "",
+          []
         ],
         [
           "Teste de aceite",
           "Pendente",
-          ""
+          "",
+          []
         ]
       ],
+      "andamento_data": "",
+      "ficha_data": "30/10/2026",
+      "origem_links": [],
       "ajustes": [],
       "decs": [],
       "pens": [],
@@ -852,29 +1073,61 @@ window.ESCOPO = {
         [
           "Detalhamento",
           "Feito",
-          "Evidência do detalhamento"
+          "Evidência do detalhamento",
+          [
+            {
+              "rotulo": "Evidência do detalhamento",
+              "url": "historico/detalhamento_iteracao5.md"
+            }
+          ]
         ],
         [
           "Design do usuário (protótipo)",
           "Feito",
-          "Evidência design user; aprovado na ata de 30/10"
+          "Evidência design user; aprovado na ata de 30/10",
+          [
+            {
+              "rotulo": "Evidência design user",
+              "url": "historico/designUser_iteracao5.md"
+            },
+            {
+              "rotulo": "ata de 30/10",
+              "url": "historico/organizacao_e_planejamento/atas_reunioes/cliente/ata_reuniao_30_10.md"
+            }
+          ]
         ],
         [
           "Construção: início",
           "Feito",
-          "Issue #39"
+          "Issue #39",
+          [
+            {
+              "rotulo": "Issue #39",
+              "url": "https://github.com/mdsreq-fga-unb/REQ-2026.2-T01-SigCecp/issues/39"
+            }
+          ]
         ],
         [
           "Construção: implementação",
           "Feito",
-          ""
+          "",
+          []
         ],
         [
           "Teste de aceite",
           "Feito",
-          "Executado com o cliente na ata de 10/11; resultado por critério ainda não registrado"
+          "Executado com o cliente na ata de 10/11; resultado por critério ainda não registrado",
+          [
+            {
+              "rotulo": "ata de 10/11",
+              "url": "historico/organizacao_e_planejamento/atas_reunioes/cliente/ata_reuniao_10_11.md"
+            }
+          ]
         ]
       ],
+      "andamento_data": "14/11/2026",
+      "ficha_data": "14/11/2026",
+      "origem_links": [],
       "ajustes": [],
       "decs": [
         "DEC03",
@@ -926,29 +1179,61 @@ window.ESCOPO = {
         [
           "Detalhamento",
           "Feito",
-          "Evidência do detalhamento"
+          "Evidência do detalhamento",
+          [
+            {
+              "rotulo": "Evidência do detalhamento",
+              "url": "historico/detalhamento_iteracao5.md"
+            }
+          ]
         ],
         [
           "Design do usuário (protótipo)",
           "Feito",
-          "Evidência design user; aprovado na ata de 30/10"
+          "Evidência design user; aprovado na ata de 30/10",
+          [
+            {
+              "rotulo": "Evidência design user",
+              "url": "historico/designUser_iteracao5.md"
+            },
+            {
+              "rotulo": "ata de 30/10",
+              "url": "historico/organizacao_e_planejamento/atas_reunioes/cliente/ata_reuniao_30_10.md"
+            }
+          ]
         ],
         [
           "Construção: início",
           "Feito",
-          "Issue #40"
+          "Issue #40",
+          [
+            {
+              "rotulo": "Issue #40",
+              "url": "https://github.com/mdsreq-fga-unb/REQ-2026.2-T01-SigCecp/issues/40"
+            }
+          ]
         ],
         [
           "Construção: implementação",
           "Feito",
-          ""
+          "",
+          []
         ],
         [
           "Teste de aceite",
           "Feito",
-          "Executado com o cliente na ata de 10/11; resultado por critério ainda não registrado"
+          "Executado com o cliente na ata de 10/11; resultado por critério ainda não registrado",
+          [
+            {
+              "rotulo": "ata de 10/11",
+              "url": "historico/organizacao_e_planejamento/atas_reunioes/cliente/ata_reuniao_10_11.md"
+            }
+          ]
         ]
       ],
+      "andamento_data": "14/11/2026",
+      "ficha_data": "14/11/2026",
+      "origem_links": [],
       "ajustes": [],
       "decs": [
         "DEC03",
@@ -997,29 +1282,61 @@ window.ESCOPO = {
         [
           "Detalhamento",
           "Feito",
-          "Evidência do detalhamento"
+          "Evidência do detalhamento",
+          [
+            {
+              "rotulo": "Evidência do detalhamento",
+              "url": "historico/detalhamento_iteracao5.md"
+            }
+          ]
         ],
         [
           "Design do usuário (protótipo)",
           "Feito",
-          "Evidência design user; aprovado na ata de 30/10"
+          "Evidência design user; aprovado na ata de 30/10",
+          [
+            {
+              "rotulo": "Evidência design user",
+              "url": "historico/designUser_iteracao5.md"
+            },
+            {
+              "rotulo": "ata de 30/10",
+              "url": "historico/organizacao_e_planejamento/atas_reunioes/cliente/ata_reuniao_30_10.md"
+            }
+          ]
         ],
         [
           "Construção: início",
           "Feito",
-          "Issue #41"
+          "Issue #41",
+          [
+            {
+              "rotulo": "Issue #41",
+              "url": "https://github.com/mdsreq-fga-unb/REQ-2026.2-T01-SigCecp/issues/41"
+            }
+          ]
         ],
         [
           "Construção: implementação",
           "Feito",
-          ""
+          "",
+          []
         ],
         [
           "Teste de aceite",
           "Feito",
-          "Executado com o cliente na ata de 10/11; resultado por critério ainda não registrado"
+          "Executado com o cliente na ata de 10/11; resultado por critério ainda não registrado",
+          [
+            {
+              "rotulo": "ata de 10/11",
+              "url": "historico/organizacao_e_planejamento/atas_reunioes/cliente/ata_reuniao_10_11.md"
+            }
+          ]
         ]
       ],
+      "andamento_data": "15/11/2026",
+      "ficha_data": "14/11/2026",
+      "origem_links": [],
       "ajustes": [
         {
           "ajuste": "imagem ampliada ao clicar, critério 3",
@@ -1027,17 +1344,25 @@ window.ESCOPO = {
             [
               "Pedido",
               "Feito",
-              "Pedido pelo cliente no teste de 10/11/2026 (ata de 10/11)"
+              "Pedido pelo cliente no teste de 10/11/2026 (ata de 10/11)",
+              [
+                {
+                  "rotulo": "ata de 10/11",
+                  "url": "historico/organizacao_e_planejamento/atas_reunioes/cliente/ata_reuniao_10_11.md"
+                }
+              ]
             ],
             [
               "Refeito",
               "Feito",
-              "Construído em 15/11/2026: a imagem do detalhe do conteúdo abre em tela cheia"
+              "Construído em 15/11/2026: a imagem do detalhe do conteúdo abre em tela cheia",
+              []
             ],
             [
               "Reaprovado",
               "Pendente",
-              "No teste de aceite da Iteração 10"
+              "No teste de aceite da Iteração 10",
+              []
             ]
           ]
         }
@@ -1090,28 +1415,65 @@ window.ESCOPO = {
         [
           "Detalhamento",
           "Feito",
-          "Evidência do detalhamento"
+          "Evidência do detalhamento",
+          [
+            {
+              "rotulo": "Evidência do detalhamento",
+              "url": "historico/detalhamento_iteracao5.md"
+            }
+          ]
         ],
         [
           "Design do usuário (protótipo)",
           "Feito",
-          "Evidência design user; aprovado na ata de 30/10"
+          "Evidência design user; aprovado na ata de 30/10",
+          [
+            {
+              "rotulo": "Evidência design user",
+              "url": "historico/designUser_iteracao5.md"
+            },
+            {
+              "rotulo": "ata de 30/10",
+              "url": "historico/organizacao_e_planejamento/atas_reunioes/cliente/ata_reuniao_30_10.md"
+            }
+          ]
         ],
         [
           "Construção: início",
           "Feito",
-          "Issue #42"
+          "Issue #42",
+          [
+            {
+              "rotulo": "Issue #42",
+              "url": "https://github.com/mdsreq-fga-unb/REQ-2026.2-T01-SigCecp/issues/42"
+            }
+          ]
         ],
         [
           "Construção: implementação",
           "Feito",
-          ""
+          "",
+          []
         ],
         [
           "Teste de aceite",
           "Feito",
-          "Executado com o cliente na ata de 10/11; resultado por critério ainda não registrado"
+          "Executado com o cliente na ata de 10/11; resultado por critério ainda não registrado",
+          [
+            {
+              "rotulo": "ata de 10/11",
+              "url": "historico/organizacao_e_planejamento/atas_reunioes/cliente/ata_reuniao_10_11.md"
+            }
+          ]
         ]
+      ],
+      "andamento_data": "14/11/2026",
+      "ficha_data": "14/11/2026",
+      "origem_links": [
+        {
+          "rotulo": "DEC02",
+          "url": "painel.md#DEC02"
+        }
       ],
       "ajustes": [],
       "decs": [
@@ -1168,29 +1530,61 @@ window.ESCOPO = {
         [
           "Detalhamento",
           "Feito",
-          "Evidência do detalhamento"
+          "Evidência do detalhamento",
+          [
+            {
+              "rotulo": "Evidência do detalhamento",
+              "url": "historico/detalhamento_iteracao5.md"
+            }
+          ]
         ],
         [
           "Design do usuário (protótipo)",
           "Feito",
-          "Evidência design user; aprovado na ata de 30/10"
+          "Evidência design user; aprovado na ata de 30/10",
+          [
+            {
+              "rotulo": "Evidência design user",
+              "url": "historico/designUser_iteracao5.md"
+            },
+            {
+              "rotulo": "ata de 30/10",
+              "url": "historico/organizacao_e_planejamento/atas_reunioes/cliente/ata_reuniao_30_10.md"
+            }
+          ]
         ],
         [
           "Construção: início",
           "Feito",
-          "Issue #43"
+          "Issue #43",
+          [
+            {
+              "rotulo": "Issue #43",
+              "url": "https://github.com/mdsreq-fga-unb/REQ-2026.2-T01-SigCecp/issues/43"
+            }
+          ]
         ],
         [
           "Construção: implementação",
           "Feito",
-          "Ajuste em 15/11/2026: depois de publicar, a coordenação volta à lista de eventos da coordenação, em vez do módulo público"
+          "Ajuste em 15/11/2026: depois de publicar, a coordenação volta à lista de eventos da coordenação, em vez do módulo público",
+          []
         ],
         [
           "Teste de aceite",
           "Feito",
-          "Executado com o cliente na ata de 10/11; resultado por critério ainda não registrado"
+          "Executado com o cliente na ata de 10/11; resultado por critério ainda não registrado",
+          [
+            {
+              "rotulo": "ata de 10/11",
+              "url": "historico/organizacao_e_planejamento/atas_reunioes/cliente/ata_reuniao_10_11.md"
+            }
+          ]
         ]
       ],
+      "andamento_data": "15/11/2026",
+      "ficha_data": "14/11/2026",
+      "origem_links": [],
       "ajustes": [],
       "decs": [
         "DEC03",
@@ -1243,29 +1637,61 @@ window.ESCOPO = {
         [
           "Detalhamento",
           "Feito",
-          "Evidência do detalhamento"
+          "Evidência do detalhamento",
+          [
+            {
+              "rotulo": "Evidência do detalhamento",
+              "url": "historico/detalhamento_iteracao5.md"
+            }
+          ]
         ],
         [
           "Design do usuário (protótipo)",
           "Feito",
-          "Evidência design user; aprovado na ata de 30/10"
+          "Evidência design user; aprovado na ata de 30/10",
+          [
+            {
+              "rotulo": "Evidência design user",
+              "url": "historico/designUser_iteracao5.md"
+            },
+            {
+              "rotulo": "ata de 30/10",
+              "url": "historico/organizacao_e_planejamento/atas_reunioes/cliente/ata_reuniao_30_10.md"
+            }
+          ]
         ],
         [
           "Construção: início",
           "Feito",
-          "Issue #44"
+          "Issue #44",
+          [
+            {
+              "rotulo": "Issue #44",
+              "url": "https://github.com/mdsreq-fga-unb/REQ-2026.2-T01-SigCecp/issues/44"
+            }
+          ]
         ],
         [
           "Construção: implementação",
           "Feito",
-          "Correção em 15/11/2026: a edição com nova imagem ou vídeo era recusada (o formulário não enviava os arquivos); depois de salvar, a coordenação volta à lista de eventos da coordenação"
+          "Correção em 15/11/2026: a edição com nova imagem ou vídeo era recusada (o formulário não enviava os arquivos); depois de salvar, a coordenação volta à lista de eventos da coordenação",
+          []
         ],
         [
           "Teste de aceite",
           "Feito",
-          "Executado com o cliente na ata de 10/11; resultado por critério ainda não registrado"
+          "Executado com o cliente na ata de 10/11; resultado por critério ainda não registrado",
+          [
+            {
+              "rotulo": "ata de 10/11",
+              "url": "historico/organizacao_e_planejamento/atas_reunioes/cliente/ata_reuniao_10_11.md"
+            }
+          ]
         ]
       ],
+      "andamento_data": "15/11/2026",
+      "ficha_data": "14/11/2026",
+      "origem_links": [],
       "ajustes": [],
       "decs": [
         "DEC03",
@@ -1315,28 +1741,65 @@ window.ESCOPO = {
         [
           "Detalhamento",
           "Feito",
-          "Evidência do detalhamento"
+          "Evidência do detalhamento",
+          [
+            {
+              "rotulo": "Evidência do detalhamento",
+              "url": "historico/detalhamento_iteracao5.md"
+            }
+          ]
         ],
         [
           "Design do usuário (protótipo)",
           "Feito",
-          "Evidência design user; aprovado na ata de 30/10"
+          "Evidência design user; aprovado na ata de 30/10",
+          [
+            {
+              "rotulo": "Evidência design user",
+              "url": "historico/designUser_iteracao5.md"
+            },
+            {
+              "rotulo": "ata de 30/10",
+              "url": "historico/organizacao_e_planejamento/atas_reunioes/cliente/ata_reuniao_30_10.md"
+            }
+          ]
         ],
         [
           "Construção: início",
           "Feito",
-          "Issue #45"
+          "Issue #45",
+          [
+            {
+              "rotulo": "Issue #45",
+              "url": "https://github.com/mdsreq-fga-unb/REQ-2026.2-T01-SigCecp/issues/45"
+            }
+          ]
         ],
         [
           "Construção: implementação",
           "Feito",
-          ""
+          "",
+          []
         ],
         [
           "Teste de aceite",
           "Feito",
-          "Executado com o cliente na ata de 10/11; resultado por critério ainda não registrado"
+          "Executado com o cliente na ata de 10/11; resultado por critério ainda não registrado",
+          [
+            {
+              "rotulo": "ata de 10/11",
+              "url": "historico/organizacao_e_planejamento/atas_reunioes/cliente/ata_reuniao_10_11.md"
+            }
+          ]
         ]
+      ],
+      "andamento_data": "14/11/2026",
+      "ficha_data": "14/11/2026",
+      "origem_links": [
+        {
+          "rotulo": "DEC02",
+          "url": "painel.md#DEC02"
+        }
       ],
       "ajustes": [],
       "decs": [
@@ -1388,29 +1851,61 @@ window.ESCOPO = {
         [
           "Detalhamento",
           "Feito",
-          "Evidência do detalhamento"
+          "Evidência do detalhamento",
+          [
+            {
+              "rotulo": "Evidência do detalhamento",
+              "url": "historico/detalhamento_iteracao5.md"
+            }
+          ]
         ],
         [
           "Design do usuário (protótipo)",
           "Feito",
-          "Evidência design user; aprovado na ata de 30/10"
+          "Evidência design user; aprovado na ata de 30/10",
+          [
+            {
+              "rotulo": "Evidência design user",
+              "url": "historico/designUser_iteracao5.md"
+            },
+            {
+              "rotulo": "ata de 30/10",
+              "url": "historico/organizacao_e_planejamento/atas_reunioes/cliente/ata_reuniao_30_10.md"
+            }
+          ]
         ],
         [
           "Construção: início",
           "Feito",
-          "Issue #46"
+          "Issue #46",
+          [
+            {
+              "rotulo": "Issue #46",
+              "url": "https://github.com/mdsreq-fga-unb/REQ-2026.2-T01-SigCecp/issues/46"
+            }
+          ]
         ],
         [
           "Construção: implementação",
           "Feito",
-          ""
+          "",
+          []
         ],
         [
           "Teste de aceite",
           "Feito",
-          "Executado com o cliente na ata de 10/11; resultado por critério ainda não registrado"
+          "Executado com o cliente na ata de 10/11; resultado por critério ainda não registrado",
+          [
+            {
+              "rotulo": "ata de 10/11",
+              "url": "historico/organizacao_e_planejamento/atas_reunioes/cliente/ata_reuniao_10_11.md"
+            }
+          ]
         ]
       ],
+      "andamento_data": "15/11/2026",
+      "ficha_data": "14/11/2026",
+      "origem_links": [],
       "ajustes": [
         {
           "ajuste": "imagem ampliada ao clicar, critério 4",
@@ -1418,17 +1913,25 @@ window.ESCOPO = {
             [
               "Pedido",
               "Feito",
-              "Pedido pelo cliente no teste de 10/11/2026 (ata de 10/11)"
+              "Pedido pelo cliente no teste de 10/11/2026 (ata de 10/11)",
+              [
+                {
+                  "rotulo": "ata de 10/11",
+                  "url": "historico/organizacao_e_planejamento/atas_reunioes/cliente/ata_reuniao_10_11.md"
+                }
+              ]
             ],
             [
               "Refeito",
               "Feito",
-              "Construído em 15/11/2026: a imagem do detalhe do evento abre em tela cheia"
+              "Construído em 15/11/2026: a imagem do detalhe do evento abre em tela cheia",
+              []
             ],
             [
               "Reaprovado",
               "Pendente",
-              "No teste de aceite da Iteração 10"
+              "No teste de aceite da Iteração 10",
+              []
             ]
           ]
         }
@@ -1490,29 +1993,47 @@ window.ESCOPO = {
         [
           "Detalhamento",
           "Feito",
-          "Feito sem gravação nem ata; o resultado foi validado pelo protótipo aprovado em 10/11"
+          "Feito sem gravação nem ata; o resultado foi validado pelo protótipo aprovado em 10/11",
+          []
         ],
         [
           "Design do usuário (protótipo)",
           "Feito",
-          "Aprovado pelo representante do cliente na ata de 10/11"
+          "Aprovado pelo representante do cliente na ata de 10/11",
+          [
+            {
+              "rotulo": "ata de 10/11",
+              "url": "historico/organizacao_e_planejamento/atas_reunioes/cliente/ata_reuniao_10_11.md"
+            }
+          ]
         ],
         [
           "Construção: início",
           "Pendente",
-          "Issue #53"
+          "Issue #53",
+          [
+            {
+              "rotulo": "Issue #53",
+              "url": "https://github.com/mdsreq-fga-unb/REQ-2026.2-T01-SigCecp/issues/53"
+            }
+          ]
         ],
         [
           "Construção: implementação",
           "Pendente",
-          ""
+          "",
+          []
         ],
         [
           "Teste de aceite",
           "Pendente",
-          ""
+          "",
+          []
         ]
       ],
+      "andamento_data": "14/11/2026",
+      "ficha_data": "14/11/2026",
+      "origem_links": [],
       "ajustes": [],
       "decs": [
         "DEC03",
@@ -1564,28 +2085,51 @@ window.ESCOPO = {
         [
           "Detalhamento",
           "Feito",
-          "Feito sem gravação nem ata; o resultado foi validado pelo protótipo aprovado em 10/11"
+          "Feito sem gravação nem ata; o resultado foi validado pelo protótipo aprovado em 10/11",
+          []
         ],
         [
           "Design do usuário (protótipo)",
           "Feito",
-          "Aprovado pelo representante do cliente na ata de 10/11"
+          "Aprovado pelo representante do cliente na ata de 10/11",
+          [
+            {
+              "rotulo": "ata de 10/11",
+              "url": "historico/organizacao_e_planejamento/atas_reunioes/cliente/ata_reuniao_10_11.md"
+            }
+          ]
         ],
         [
           "Construção: início",
           "Pendente",
-          "Issue #54"
+          "Issue #54",
+          [
+            {
+              "rotulo": "Issue #54",
+              "url": "https://github.com/mdsreq-fga-unb/REQ-2026.2-T01-SigCecp/issues/54"
+            }
+          ]
         ],
         [
           "Construção: implementação",
           "Pendente",
-          ""
+          "",
+          []
         ],
         [
           "Teste de aceite",
           "Pendente",
-          ""
+          "",
+          []
         ]
+      ],
+      "andamento_data": "14/11/2026",
+      "ficha_data": "15/11/2026",
+      "origem_links": [
+        {
+          "rotulo": "DEC35",
+          "url": "painel.md#DEC35"
+        }
       ],
       "ajustes": [],
       "decs": [
@@ -1634,29 +2178,47 @@ window.ESCOPO = {
         [
           "Detalhamento",
           "Feito",
-          "Feito sem gravação nem ata; o resultado foi validado pelo protótipo aprovado em 10/11"
+          "Feito sem gravação nem ata; o resultado foi validado pelo protótipo aprovado em 10/11",
+          []
         ],
         [
           "Design do usuário (protótipo)",
           "Feito",
-          "Aprovado pelo representante do cliente na ata de 10/11"
+          "Aprovado pelo representante do cliente na ata de 10/11",
+          [
+            {
+              "rotulo": "ata de 10/11",
+              "url": "historico/organizacao_e_planejamento/atas_reunioes/cliente/ata_reuniao_10_11.md"
+            }
+          ]
         ],
         [
           "Construção: início",
           "Pendente",
-          "Issue #55"
+          "Issue #55",
+          [
+            {
+              "rotulo": "Issue #55",
+              "url": "https://github.com/mdsreq-fga-unb/REQ-2026.2-T01-SigCecp/issues/55"
+            }
+          ]
         ],
         [
           "Construção: implementação",
           "Pendente",
-          ""
+          "",
+          []
         ],
         [
           "Teste de aceite",
           "Pendente",
-          ""
+          "",
+          []
         ]
       ],
+      "andamento_data": "14/11/2026",
+      "ficha_data": "14/11/2026",
+      "origem_links": [],
       "ajustes": [],
       "decs": [
         "DEC03",
@@ -1703,28 +2265,51 @@ window.ESCOPO = {
         [
           "Detalhamento",
           "Feito",
-          "Feito sem gravação nem ata; o resultado foi validado pelo protótipo aprovado em 10/11"
+          "Feito sem gravação nem ata; o resultado foi validado pelo protótipo aprovado em 10/11",
+          []
         ],
         [
           "Design do usuário (protótipo)",
           "Feito",
-          "Aprovado pelo representante do cliente na ata de 10/11"
+          "Aprovado pelo representante do cliente na ata de 10/11",
+          [
+            {
+              "rotulo": "ata de 10/11",
+              "url": "historico/organizacao_e_planejamento/atas_reunioes/cliente/ata_reuniao_10_11.md"
+            }
+          ]
         ],
         [
           "Construção: início",
           "Pendente",
-          "Issue #56"
+          "Issue #56",
+          [
+            {
+              "rotulo": "Issue #56",
+              "url": "https://github.com/mdsreq-fga-unb/REQ-2026.2-T01-SigCecp/issues/56"
+            }
+          ]
         ],
         [
           "Construção: implementação",
           "Pendente",
-          ""
+          "",
+          []
         ],
         [
           "Teste de aceite",
           "Pendente",
-          ""
+          "",
+          []
         ]
+      ],
+      "andamento_data": "14/11/2026",
+      "ficha_data": "14/11/2026",
+      "origem_links": [
+        {
+          "rotulo": "DEC02",
+          "url": "painel.md#DEC02"
+        }
       ],
       "ajustes": [],
       "decs": [
@@ -1772,28 +2357,41 @@ window.ESCOPO = {
         [
           "Detalhamento",
           "Pendente",
-          ""
+          "",
+          []
         ],
         [
           "Design do usuário (protótipo)",
           "Pendente",
-          ""
+          "",
+          []
         ],
         [
           "Construção: início",
           "Pendente",
-          ""
+          "",
+          []
         ],
         [
           "Construção: implementação",
           "Pendente",
-          ""
+          "",
+          []
         ],
         [
           "Teste de aceite",
           "Pendente",
-          ""
+          "",
+          []
         ]
+      ],
+      "andamento_data": "",
+      "ficha_data": "14/11/2026",
+      "origem_links": [
+        {
+          "rotulo": "DEC02",
+          "url": "painel.md#DEC02"
+        }
       ],
       "ajustes": [],
       "decs": [
@@ -1834,29 +2432,37 @@ window.ESCOPO = {
         [
           "Detalhamento",
           "Pendente",
-          ""
+          "",
+          []
         ],
         [
           "Design do usuário (protótipo)",
           "Pendente",
-          ""
+          "",
+          []
         ],
         [
           "Construção: início",
           "Pendente",
-          ""
+          "",
+          []
         ],
         [
           "Construção: implementação",
           "Pendente",
-          ""
+          "",
+          []
         ],
         [
           "Teste de aceite",
           "Pendente",
-          ""
+          "",
+          []
         ]
       ],
+      "andamento_data": "",
+      "ficha_data": "30/10/2026",
+      "origem_links": [],
       "ajustes": [],
       "decs": [
         "DEC15"
@@ -1898,29 +2504,37 @@ window.ESCOPO = {
         [
           "Detalhamento",
           "Pendente",
-          ""
+          "",
+          []
         ],
         [
           "Design do usuário (protótipo)",
           "Pendente",
-          ""
+          "",
+          []
         ],
         [
           "Construção: início",
           "Pendente",
-          ""
+          "",
+          []
         ],
         [
           "Construção: implementação",
           "Pendente",
-          ""
+          "",
+          []
         ],
         [
           "Teste de aceite",
           "Pendente",
-          ""
+          "",
+          []
         ]
       ],
+      "andamento_data": "",
+      "ficha_data": "30/10/2026",
+      "origem_links": [],
       "ajustes": [],
       "decs": [
         "DEC15"
@@ -1962,29 +2576,37 @@ window.ESCOPO = {
         [
           "Detalhamento",
           "Pendente",
-          ""
+          "",
+          []
         ],
         [
           "Design do usuário (protótipo)",
           "Pendente",
-          ""
+          "",
+          []
         ],
         [
           "Construção: início",
           "Pendente",
-          ""
+          "",
+          []
         ],
         [
           "Construção: implementação",
           "Pendente",
-          ""
+          "",
+          []
         ],
         [
           "Teste de aceite",
           "Pendente",
-          ""
+          "",
+          []
         ]
       ],
+      "andamento_data": "",
+      "ficha_data": "14/11/2026",
+      "origem_links": [],
       "ajustes": [],
       "decs": [
         "DEC15"
@@ -2028,28 +2650,41 @@ window.ESCOPO = {
         [
           "Detalhamento",
           "Pendente",
-          ""
+          "",
+          []
         ],
         [
           "Design do usuário (protótipo)",
           "Pendente",
-          ""
+          "",
+          []
         ],
         [
           "Construção: início",
           "Pendente",
-          ""
+          "",
+          []
         ],
         [
           "Construção: implementação",
           "Pendente",
-          ""
+          "",
+          []
         ],
         [
           "Teste de aceite",
           "Pendente",
-          ""
+          "",
+          []
         ]
+      ],
+      "andamento_data": "",
+      "ficha_data": "14/11/2026",
+      "origem_links": [
+        {
+          "rotulo": "DEC02",
+          "url": "painel.md#DEC02"
+        }
       ],
       "ajustes": [],
       "decs": [
@@ -2097,29 +2732,37 @@ window.ESCOPO = {
         [
           "Detalhamento",
           "Pendente",
-          ""
+          "",
+          []
         ],
         [
           "Design do usuário (protótipo)",
           "Pendente",
-          ""
+          "",
+          []
         ],
         [
           "Construção: início",
           "Pendente",
-          ""
+          "",
+          []
         ],
         [
           "Construção: implementação",
           "Pendente",
-          ""
+          "",
+          []
         ],
         [
           "Teste de aceite",
           "Pendente",
-          ""
+          "",
+          []
         ]
       ],
+      "andamento_data": "",
+      "ficha_data": "30/10/2026",
+      "origem_links": [],
       "ajustes": [],
       "decs": [],
       "pens": [],
@@ -2155,29 +2798,37 @@ window.ESCOPO = {
         [
           "Detalhamento",
           "Pendente",
-          ""
+          "",
+          []
         ],
         [
           "Design do usuário (protótipo)",
           "Pendente",
-          ""
+          "",
+          []
         ],
         [
           "Construção: início",
           "Pendente",
-          ""
+          "",
+          []
         ],
         [
           "Construção: implementação",
           "Pendente",
-          ""
+          "",
+          []
         ],
         [
           "Teste de aceite",
           "Pendente",
-          ""
+          "",
+          []
         ]
       ],
+      "andamento_data": "",
+      "ficha_data": "30/10/2026",
+      "origem_links": [],
       "ajustes": [],
       "decs": [],
       "pens": [],
@@ -2212,29 +2863,37 @@ window.ESCOPO = {
         [
           "Detalhamento",
           "Pendente",
-          ""
+          "",
+          []
         ],
         [
           "Design do usuário (protótipo)",
           "Pendente",
-          ""
+          "",
+          []
         ],
         [
           "Construção: início",
           "Pendente",
-          ""
+          "",
+          []
         ],
         [
           "Construção: implementação",
           "Pendente",
-          ""
+          "",
+          []
         ],
         [
           "Teste de aceite",
           "Pendente",
-          ""
+          "",
+          []
         ]
       ],
+      "andamento_data": "",
+      "ficha_data": "30/10/2026",
+      "origem_links": [],
       "ajustes": [],
       "decs": [],
       "pens": [],
@@ -2269,29 +2928,37 @@ window.ESCOPO = {
         [
           "Detalhamento",
           "Pendente",
-          ""
+          "",
+          []
         ],
         [
           "Design do usuário (protótipo)",
           "Pendente",
-          ""
+          "",
+          []
         ],
         [
           "Construção: início",
           "Pendente",
-          ""
+          "",
+          []
         ],
         [
           "Construção: implementação",
           "Pendente",
-          ""
+          "",
+          []
         ],
         [
           "Teste de aceite",
           "Pendente",
-          ""
+          "",
+          []
         ]
       ],
+      "andamento_data": "",
+      "ficha_data": "14/11/2026",
+      "origem_links": [],
       "ajustes": [],
       "decs": [
         "DEC17"
@@ -2330,29 +2997,37 @@ window.ESCOPO = {
         [
           "Detalhamento",
           "Pendente",
-          ""
+          "",
+          []
         ],
         [
           "Design do usuário (protótipo)",
           "Pendente",
-          ""
+          "",
+          []
         ],
         [
           "Construção: início",
           "Pendente",
-          ""
+          "",
+          []
         ],
         [
           "Construção: implementação",
           "Pendente",
-          ""
+          "",
+          []
         ],
         [
           "Teste de aceite",
           "Pendente",
-          ""
+          "",
+          []
         ]
       ],
+      "andamento_data": "",
+      "ficha_data": "30/10/2026",
+      "origem_links": [],
       "ajustes": [],
       "decs": [],
       "pens": [],
@@ -2397,29 +3072,37 @@ window.ESCOPO = {
         [
           "Detalhamento",
           "Pendente",
-          ""
+          "",
+          []
         ],
         [
           "Design do usuário (protótipo)",
           "Pendente",
-          ""
+          "",
+          []
         ],
         [
           "Construção: início",
           "Pendente",
-          ""
+          "",
+          []
         ],
         [
           "Construção: implementação",
           "Pendente",
-          ""
+          "",
+          []
         ],
         [
           "Teste de aceite",
           "Pendente",
-          ""
+          "",
+          []
         ]
       ],
+      "andamento_data": "",
+      "ficha_data": "14/11/2026",
+      "origem_links": [],
       "ajustes": [],
       "decs": [
         "DEC03",
@@ -2454,29 +3137,37 @@ window.ESCOPO = {
         [
           "Detalhamento",
           "Pendente",
-          ""
+          "",
+          []
         ],
         [
           "Design do usuário (protótipo)",
           "Pendente",
-          ""
+          "",
+          []
         ],
         [
           "Construção: início",
           "Pendente",
-          ""
+          "",
+          []
         ],
         [
           "Construção: implementação",
           "Pendente",
-          ""
+          "",
+          []
         ],
         [
           "Teste de aceite",
           "Pendente",
-          ""
+          "",
+          []
         ]
       ],
+      "andamento_data": "",
+      "ficha_data": "14/11/2026",
+      "origem_links": [],
       "ajustes": [],
       "decs": [
         "DEC03",
@@ -2510,29 +3201,37 @@ window.ESCOPO = {
         [
           "Detalhamento",
           "Pendente",
-          ""
+          "",
+          []
         ],
         [
           "Design do usuário (protótipo)",
           "Pendente",
-          ""
+          "",
+          []
         ],
         [
           "Construção: início",
           "Pendente",
-          ""
+          "",
+          []
         ],
         [
           "Construção: implementação",
           "Pendente",
-          ""
+          "",
+          []
         ],
         [
           "Teste de aceite",
           "Pendente",
-          ""
+          "",
+          []
         ]
       ],
+      "andamento_data": "",
+      "ficha_data": "14/11/2026",
+      "origem_links": [],
       "ajustes": [],
       "decs": [
         "DEC03",
@@ -2572,29 +3271,37 @@ window.ESCOPO = {
         [
           "Detalhamento",
           "Pendente",
-          ""
+          "",
+          []
         ],
         [
           "Design do usuário (protótipo)",
           "Pendente",
-          ""
+          "",
+          []
         ],
         [
           "Construção: início",
           "Pendente",
-          ""
+          "",
+          []
         ],
         [
           "Construção: implementação",
           "Pendente",
-          ""
+          "",
+          []
         ],
         [
           "Teste de aceite",
           "Pendente",
-          ""
+          "",
+          []
         ]
       ],
+      "andamento_data": "",
+      "ficha_data": "03/11/2026",
+      "origem_links": [],
       "ajustes": [],
       "decs": [
         "DEC03",
@@ -2638,29 +3345,37 @@ window.ESCOPO = {
         [
           "Detalhamento",
           "Pendente",
-          ""
+          "",
+          []
         ],
         [
           "Design do usuário (protótipo)",
           "Pendente",
-          ""
+          "",
+          []
         ],
         [
           "Construção: início",
           "Pendente",
-          ""
+          "",
+          []
         ],
         [
           "Construção: implementação",
           "Pendente",
-          ""
+          "",
+          []
         ],
         [
           "Teste de aceite",
           "Pendente",
-          ""
+          "",
+          []
         ]
       ],
+      "andamento_data": "",
+      "ficha_data": "03/11/2026",
+      "origem_links": [],
       "ajustes": [],
       "decs": [
         "DEC03",
@@ -2698,29 +3413,37 @@ window.ESCOPO = {
         [
           "Detalhamento",
           "Pendente",
-          ""
+          "",
+          []
         ],
         [
           "Design do usuário (protótipo)",
           "Pendente",
-          ""
+          "",
+          []
         ],
         [
           "Construção: início",
           "Pendente",
-          ""
+          "",
+          []
         ],
         [
           "Construção: implementação",
           "Pendente",
-          ""
+          "",
+          []
         ],
         [
           "Teste de aceite",
           "Pendente",
-          ""
+          "",
+          []
         ]
       ],
+      "andamento_data": "",
+      "ficha_data": "14/11/2026",
+      "origem_links": [],
       "ajustes": [],
       "decs": [
         "DEC16"
@@ -2756,29 +3479,37 @@ window.ESCOPO = {
         [
           "Detalhamento",
           "Pendente",
-          ""
+          "",
+          []
         ],
         [
           "Design do usuário (protótipo)",
           "Pendente",
-          ""
+          "",
+          []
         ],
         [
           "Construção: início",
           "Pendente",
-          ""
+          "",
+          []
         ],
         [
           "Construção: implementação",
           "Pendente",
-          ""
+          "",
+          []
         ],
         [
           "Teste de aceite",
           "Pendente",
-          ""
+          "",
+          []
         ]
       ],
+      "andamento_data": "",
+      "ficha_data": "03/11/2026",
+      "origem_links": [],
       "ajustes": [],
       "decs": [
         "DEC03"
@@ -2818,28 +3549,41 @@ window.ESCOPO = {
         [
           "Detalhamento",
           "Pendente",
-          ""
+          "",
+          []
         ],
         [
           "Design do usuário (protótipo)",
           "Pendente",
-          ""
+          "",
+          []
         ],
         [
           "Construção: início",
           "Pendente",
-          ""
+          "",
+          []
         ],
         [
           "Construção: implementação",
           "Pendente",
-          ""
+          "",
+          []
         ],
         [
           "Teste de aceite",
           "Pendente",
-          ""
+          "",
+          []
         ]
+      ],
+      "andamento_data": "",
+      "ficha_data": "14/11/2026",
+      "origem_links": [
+        {
+          "rotulo": "DEC02",
+          "url": "painel.md#DEC02"
+        }
       ],
       "ajustes": [],
       "decs": [
@@ -2988,7 +3732,21 @@ window.ESCOPO = {
         "RF29",
         "RF42"
       ],
-      "fonte": "Ata 22/09, ata 24/09, ata 30/10"
+      "fonte": "Ata 22/09, ata 24/09, ata 30/10",
+      "links": [
+        {
+          "rotulo": "Ata 22/09",
+          "url": "historico/organizacao_e_planejamento/atas_reunioes/cliente/ata_reuniao_22_09.md"
+        },
+        {
+          "rotulo": "ata 24/09",
+          "url": "historico/organizacao_e_planejamento/atas_reunioes/cliente/ata_reuniao_24_09.md"
+        },
+        {
+          "rotulo": "ata 30/10",
+          "url": "historico/organizacao_e_planejamento/atas_reunioes/cliente/ata_reuniao_30_10.md"
+        }
+      ]
     },
     {
       "id": "DEC03",
@@ -3022,7 +3780,25 @@ window.ESCOPO = {
         "RF41",
         "RF42"
       ],
-      "fonte": "Backlog 10.2.2, priorização, ata 08/10, ata 30/10"
+      "fonte": "Backlog 10.2.2, priorização, ata 08/10, ata 30/10",
+      "links": [
+        {
+          "rotulo": "Backlog 10.2.2",
+          "url": "historico/10_backlog_produto.md"
+        },
+        {
+          "rotulo": "priorização",
+          "url": "historico/priorizacao_geral_e_mvp.md"
+        },
+        {
+          "rotulo": "ata 08/10",
+          "url": "historico/organizacao_e_planejamento/atas_reunioes/cliente/ata_reuniao_09_10.md"
+        },
+        {
+          "rotulo": "ata 30/10",
+          "url": "historico/organizacao_e_planejamento/atas_reunioes/cliente/ata_reuniao_30_10.md"
+        }
+      ]
     },
     {
       "id": "DEC04",
@@ -3031,7 +3807,13 @@ window.ESCOPO = {
       "rfs": [
         "RF00"
       ],
-      "fonte": "Ata 10/11 (protótipo aprovado)"
+      "fonte": "Ata 10/11 (protótipo aprovado)",
+      "links": [
+        {
+          "rotulo": "Ata 10/11",
+          "url": "historico/organizacao_e_planejamento/atas_reunioes/cliente/ata_reuniao_10_11.md"
+        }
+      ]
     },
     {
       "id": "DEC06",
@@ -3041,7 +3823,21 @@ window.ESCOPO = {
         "RF13",
         "RF14"
       ],
-      "fonte": "Ata 21/10, RN25, RN27"
+      "fonte": "Ata 21/10, RN25, RN27",
+      "links": [
+        {
+          "rotulo": "Ata 21/10",
+          "url": "historico/organizacao_e_planejamento/atas_reunioes/cliente/ata_reuniao_21_10.md"
+        },
+        {
+          "rotulo": "RN25",
+          "url": "painel.md#RN25"
+        },
+        {
+          "rotulo": "RN27",
+          "url": "painel.md#RN27"
+        }
+      ]
     },
     {
       "id": "DEC07",
@@ -3057,7 +3853,21 @@ window.ESCOPO = {
         "RF19",
         "RF20"
       ],
-      "fonte": "Ata 21/10, RN26, RN29"
+      "fonte": "Ata 21/10, RN26, RN29",
+      "links": [
+        {
+          "rotulo": "Ata 21/10",
+          "url": "historico/organizacao_e_planejamento/atas_reunioes/cliente/ata_reuniao_21_10.md"
+        },
+        {
+          "rotulo": "RN26",
+          "url": "painel.md#RN26"
+        },
+        {
+          "rotulo": "RN29",
+          "url": "painel.md#RN29"
+        }
+      ]
     },
     {
       "id": "DEC08",
@@ -3069,7 +3879,25 @@ window.ESCOPO = {
         "RF18",
         "RF19"
       ],
-      "fonte": "Ata 21/10, RN28, RN30, RN34"
+      "fonte": "Ata 21/10, RN28, RN30, RN34",
+      "links": [
+        {
+          "rotulo": "Ata 21/10",
+          "url": "historico/organizacao_e_planejamento/atas_reunioes/cliente/ata_reuniao_21_10.md"
+        },
+        {
+          "rotulo": "RN28",
+          "url": "painel.md#RN28"
+        },
+        {
+          "rotulo": "RN30",
+          "url": "painel.md#RN30"
+        },
+        {
+          "rotulo": "RN34",
+          "url": "painel.md#RN34"
+        }
+      ]
     },
     {
       "id": "DEC13",
@@ -3085,7 +3913,13 @@ window.ESCOPO = {
         "RF19",
         "RF20"
       ],
-      "fonte": "Ata 30/10"
+      "fonte": "Ata 30/10",
+      "links": [
+        {
+          "rotulo": "Ata 30/10",
+          "url": "historico/organizacao_e_planejamento/atas_reunioes/cliente/ata_reuniao_30_10.md"
+        }
+      ]
     },
     {
       "id": "DEC15",
@@ -3097,7 +3931,13 @@ window.ESCOPO = {
         "RF28",
         "RF29"
       ],
-      "fonte": "Decisão da equipe sobre as issues #24 e #27; solução proposta"
+      "fonte": "Decisão da equipe sobre as issues #24 e #27; solução proposta",
+      "links": [
+        {
+          "rotulo": "solução proposta",
+          "url": "visao/contexto/2_solucao_proposta.md"
+        }
+      ]
     },
     {
       "id": "DEC16",
@@ -3109,7 +3949,8 @@ window.ESCOPO = {
         "RF37",
         "RF40"
       ],
-      "fonte": "Decisão da equipe sobre a issue #28"
+      "fonte": "Decisão da equipe sobre a issue #28",
+      "links": []
     },
     {
       "id": "DEC17",
@@ -3126,7 +3967,8 @@ window.ESCOPO = {
         "RF33",
         "RF42"
       ],
-      "fonte": "Decisão da equipe sobre a issue #29"
+      "fonte": "Decisão da equipe sobre a issue #29",
+      "links": []
     },
     {
       "id": "DEC18",
@@ -3137,7 +3979,13 @@ window.ESCOPO = {
         "RF42",
         "RF21"
       ],
-      "fonte": "Ata 08/10 (pré-matrícula com aprovação presencial); consolidação pedida na issue #24"
+      "fonte": "Ata 08/10 (pré-matrícula com aprovação presencial); consolidação pedida na issue #24",
+      "links": [
+        {
+          "rotulo": "Ata 08/10",
+          "url": "historico/organizacao_e_planejamento/atas_reunioes/cliente/ata_reuniao_09_10.md"
+        }
+      ]
     },
     {
       "id": "DEC22",
@@ -3153,7 +4001,13 @@ window.ESCOPO = {
         "RF19",
         "RF20"
       ],
-      "fonte": "Ata 10/11"
+      "fonte": "Ata 10/11",
+      "links": [
+        {
+          "rotulo": "Ata 10/11",
+          "url": "historico/organizacao_e_planejamento/atas_reunioes/cliente/ata_reuniao_10_11.md"
+        }
+      ]
     },
     {
       "id": "DEC23",
@@ -3162,7 +4016,8 @@ window.ESCOPO = {
       "rfs": [
         "RF07"
       ],
-      "fonte": "Confirmado pela equipe em 14/11/2026"
+      "fonte": "Confirmado pela equipe em 14/11/2026",
+      "links": []
     },
     {
       "id": "DEC24",
@@ -3172,7 +4027,8 @@ window.ESCOPO = {
         "RF03",
         "RF06"
       ],
-      "fonte": "Confirmado pela equipe em 14/11/2026"
+      "fonte": "Confirmado pela equipe em 14/11/2026",
+      "links": []
     },
     {
       "id": "DEC25",
@@ -3183,7 +4039,13 @@ window.ESCOPO = {
         "RF38",
         "RF39"
       ],
-      "fonte": "Confirmado pela equipe em 14/11/2026; ficha de inscrição do CECP"
+      "fonte": "Confirmado pela equipe em 14/11/2026; ficha de inscrição do CECP",
+      "links": [
+        {
+          "rotulo": "ficha de inscrição do CECP",
+          "url": "visao/escopo/pdf/FICHA%20INSCRIÇÃO%20CECP%201.pdf"
+        }
+      ]
     },
     {
       "id": "DEC27",
@@ -3193,7 +4055,17 @@ window.ESCOPO = {
         "RF17",
         "RF18"
       ],
-      "fonte": "Ata 21/10, ata 30/10"
+      "fonte": "Ata 21/10, ata 30/10",
+      "links": [
+        {
+          "rotulo": "Ata 21/10",
+          "url": "historico/organizacao_e_planejamento/atas_reunioes/cliente/ata_reuniao_21_10.md"
+        },
+        {
+          "rotulo": "ata 30/10",
+          "url": "historico/organizacao_e_planejamento/atas_reunioes/cliente/ata_reuniao_30_10.md"
+        }
+      ]
     },
     {
       "id": "DEC28",
@@ -3203,7 +4075,8 @@ window.ESCOPO = {
         "RF01",
         "RF02"
       ],
-      "fonte": "Decisão da equipe em 14/11/2026"
+      "fonte": "Decisão da equipe em 14/11/2026",
+      "links": []
     },
     {
       "id": "DEC29",
@@ -3214,14 +4087,16 @@ window.ESCOPO = {
         "RF07",
         "RF23"
       ],
-      "fonte": "Decisão da equipe em 14/11/2026"
+      "fonte": "Decisão da equipe em 14/11/2026",
+      "links": []
     },
     {
       "id": "DEC31",
       "data": "14/11/2026, prazo definido em 15/11/2026",
       "texto": "Backup/recuperação e comunicação segura (HTTPS) foram adiados porque o ambiente de hospedagem e operação ainda não estava definido, impedindo especificar e verificar essas medidas. Na Iteração 10, a equipe detalhará e consolidará os requisitos, incluindo critérios verificáveis para backup e restauração (como frequência, retenção e prazo de recuperação) e para HTTPS. Os requisitos confirmados serão implementados na Iteração 11, antes da entrada em produção com dados reais. Os controles de autenticação e proteção de dados existentes não substituem essas medidas",
       "rfs": [],
-      "fonte": "Decisão da equipe em 14/11/2026; prazo definido para a issue #29 em 15/11/2026"
+      "fonte": "Decisão da equipe em 14/11/2026; prazo definido para a issue #29 em 15/11/2026",
+      "links": []
     },
     {
       "id": "DEC32",
@@ -3230,7 +4105,8 @@ window.ESCOPO = {
       "rfs": [
         "RF21"
       ],
-      "fonte": "Decisão da equipe em 14/11/2026"
+      "fonte": "Decisão da equipe em 14/11/2026",
+      "links": []
     },
     {
       "id": "DEC33",
@@ -3242,7 +4118,8 @@ window.ESCOPO = {
         "RF07",
         "RF21"
       ],
-      "fonte": "Decisão da equipe em 14/11/2026"
+      "fonte": "Decisão da equipe em 14/11/2026",
+      "links": []
     },
     {
       "id": "DEC34",
@@ -3253,7 +4130,8 @@ window.ESCOPO = {
         "RF04",
         "RF05"
       ],
-      "fonte": "Decisão da equipe em 14/11/2026"
+      "fonte": "Decisão da equipe em 14/11/2026",
+      "links": []
     },
     {
       "id": "DEC35",
@@ -3264,7 +4142,8 @@ window.ESCOPO = {
         "RF22",
         "RF24"
       ],
-      "fonte": "Decisão da equipe em 15/11/2026, issue #28"
+      "fonte": "Decisão da equipe em 15/11/2026, issue #28",
+      "links": []
     }
   ],
   "pen": [
@@ -3605,5 +4484,6 @@ window.ESCOPO = {
     }
   ],
   "cron_nota": "Critério de transição entre fases: as macrofases de Design, Construção e Transição do RAD só entram em foco a partir da Iteração 5, após a validação formal dos requisitos, priorização via matriz 4×4, definição do MVP e formalização do backlog/DoR/DoD na Entrega da Unidade 2 (13/10). Até lá, o esforço da equipe está inteiramente concentrado em Planejamento de Requisitos. O cronograma é uma previsão e que pode sofrer mudanças no decorrer do desenvolvimento para melhor adequação do projeto.",
+  "cron_data": "14/11/2026",
   "alertas": []
 };

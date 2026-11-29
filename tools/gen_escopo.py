@@ -2,6 +2,7 @@
 Uso: python tools/gen_escopo.py [raiz-do-repo]   (rode no CI ou antes do mkdocs build)"""
 import re, json, sys
 from pathlib import Path
+from datetime import datetime
 ROOT = Path(sys.argv[1]) if len(sys.argv) > 1 else Path(__file__).resolve().parents[1]
 E = ROOT / "docs/visao/escopo"
 
@@ -14,6 +15,21 @@ def rows(txt):
             for l in txt.splitlines() if l.startswith("|") and not re.match(r"\|\s*:?-", l)]
 def ids(s, p): return list(dict.fromkeys(re.findall(p + r"\d+", s)))
 
+def links(s, fonte):
+    """Preserva os destinos das evidências, relativos à raiz de docs."""
+    encontrados = []
+    for rotulo, href in re.findall(r"\[([^\]]+)\]\(([^)]+)\)", s):
+        if not re.match(r"https?://", href):
+            caminho, sep, ancora = href.partition("#")
+            href = (fonte.parent / caminho).resolve().relative_to((ROOT / "docs").resolve()).as_posix()
+            href += sep + ancora
+        encontrados.append({"rotulo": clean(rotulo), "url": href})
+    return encontrados
+
+def ultima_data(texto):
+    datas = re.findall(r"\b\d{2}/\d{2}/\d{4}\b", texto)
+    return max(datas, key=lambda d: datetime.strptime(d, "%d/%m/%Y")) if datas else ""
+
 rn = {clean(r[0]): clean(r[1]) for r in rows((E/"regras_de_negocio.md").read_text()) if re.match(r"(<a [^>]*></a>)?\*\*RN\d+", r[0])}
 rnf = {}
 for f in sorted((E/"rnf").glob("RNF*.md")):
@@ -22,7 +38,8 @@ for f in sorted((E/"rnf").glob("RNF*.md")):
 
 dec_txt, pen_txt = (E/"decisoes.md").read_text().split("## Pendências", 1)
 pen_txt, enc_txt = (pen_txt.split("## Pendências encerradas") + [""])[:2]
-dec = [{"id": r[0], "data": clean(r[1]), "texto": clean(r[2]), "rfs": ids(r[3], "RF"), "fonte": clean(r[4])}
+dec = [{"id": r[0], "data": clean(r[1]), "texto": clean(r[2]), "rfs": ids(r[3], "RF"), "fonte": clean(r[4]),
+        "links": links(r[4], E/"decisoes.md")}
        for r in rows(dec_txt) if re.match(r"DEC\d+", r[0])]
 pen = [{"id": r[0], "texto": clean(r[1]), "rfs": ids(r[2], "RF"), "acao": clean(r[3])}
        for r in rows(pen_txt) if re.match(r"PEN\d+", r[0])]
@@ -44,11 +61,17 @@ for f in sorted((E/"requisitos").glob("RF*.md")):
     t = f.read_text(); d = {clean(r[0]): r[1] for r in rows(t.split("#### Andamento")[0]) if len(r) == 2}
     and_ = t.split("#### Andamento")[1].split("####")[0] if "#### Andamento" in t else ""
     # Linhas "Ajuste (nome): pedido | refeito | reaprovado" do andamento formam o ciclo de cada ajuste pedido pelo cliente
-    etapas = [[clean(r[0]), clean(r[1]), clean(r[2]) if len(r) > 2 else ""] for r in rows(and_) if r[0] != "Etapa"]
+    etapas = [[clean(r[0]), clean(r[1]), clean(r[2]) if len(r) > 2 else "",
+               links(r[2], f) if len(r) > 2 else []] for r in rows(and_) if r[0] != "Etapa"]
     ajustes = {}
     for e in etapas:
         m = re.match(r"Ajuste \((.+)\): (\w+)$", e[0])
-        if m: ajustes.setdefault(m[1], []).append([m[2].capitalize(), e[1], e[2]])
+        if m: ajustes.setdefault(m[1], []).append([m[2].capitalize(), *e[1:]])
+    historico = t.split("#### Histórico de mudanças")[-1] if "#### Histórico de mudanças" in t else ""
+    # Só registros explicitamente ligados ao andamento e datas nas suas observações.
+    # Uma revisão de critério ou a data do build não atualiza o estado do sistema.
+    registros = "\n".join(" | ".join(r[:3]) for r in rows(historico)
+                          if len(r) >= 3 and "andamento" in r[2].lower())
     mo = d.get("Valor de negócio (MoSCoW)", "")
     rfs[f.stem] = {"nome": re.match(r"### RF\d+: (.*)", t)[1], "estado": d["Estado e versão"].split(",")[0],
         "cp": re.split(r" \(ver", clean(d["CP de origem"]))[0], "ator": clean(d.get("Ator principal", "")),
@@ -56,6 +79,9 @@ for f in sorted((E/"requisitos").glob("RF*.md")):
         "entrega": "Pós-MVP" if "Pós-MVP" in mo else "MVP", "criterios": clean(d.get("Critérios de aceitação", "")).split("\n"),
         "rns": ids(d.get("Regras de negócio", ""), "RN"), "rnfs": ids(d.get("RNFs aplicáveis", ""), "RNF"),
         "andamento": [e for e in etapas if not e[0].startswith("Ajuste (")],
+        "andamento_data": ultima_data(registros + "\n" + and_),
+        "ficha_data": ultima_data("\n".join(r[1] for r in rows(historico) if len(r) >= 2)),
+        "origem_links": links(d.get("Origem e decisões", ""), f),
         "ajustes": [{"ajuste": nome, "etapas": et} for nome, et in ajustes.items()],
         "decs": [x["id"] for x in dec if f.stem in x["rfs"]], "pens": [x["id"] for x in pen if f.stem in x["rfs"]],
         "its": [i["nome"] for i in its if f.stem in i["rfs"]]}
@@ -88,6 +114,7 @@ out = {
     "pen_enc": pen_enc,
     "its": its,
     "cron_nota": cron_nota,
+    "cron_data": re.search(r"Situação em (\d{2}/\d{2}/\d{4})", (ROOT/"docs/cronograma/6_cronograma.md").read_text())[1],
     "alertas": alertas
 }
 

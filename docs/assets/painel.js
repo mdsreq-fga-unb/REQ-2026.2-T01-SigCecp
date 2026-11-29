@@ -56,10 +56,25 @@
 
   // URLs relativas: o MkDocs serve /painel/ (diretório) ou painel.html
   const usaDiretorio = location.pathname.endsWith('/');
-  const prefixo = usaDiretorio ? '../' : '';
+  const prefixo = root && usaDiretorio ? '../' : '';
   const urlFicha = (cod) => prefixo + 'visao/escopo/requisitos/' + cod + (usaDiretorio ? '/' : '.html');
   const urlPdf = (cod) => prefixo + 'visao/escopo/pdf/' + cod + '.pdf';
-  const urlFonte = (md) => prefixo + md.replace(/\.md$/, usaDiretorio ? '/' : '.html');
+  const urlFonte = (md) => prefixo + md.replace(/\.md(?=#|$)/, usaDiretorio ? '/' : '.html');
+  const linksEvidencias = (links = []) => links.map((l) =>
+    '<a href="' + esc(/^https?:\/\//.test(l.url) ? l.url : urlFonte(l.url)) + '">' + esc(l.rotulo) + '</a>').join(' · ');
+
+  function referencia(r) {
+    return r.andamento_data ? 'Último registro datado do andamento: ' + r.andamento_data :
+      'Andamento sem data comprovada de atualização. Última versão datada da ficha: ' + (r.ficha_data || 'não informada');
+  }
+
+  function referenciaMvp() {
+    const datas = [...new Set(Object.values(RF).filter((r) => r.entrega === 'MVP').map((r) => r.andamento_data))];
+    datas.sort((a, b) => a.split('/').reverse().join('').localeCompare(b.split('/').reverse().join('')));
+    return 'Referência dos registros de andamento do MVP: ' + datas.filter(Boolean).join(' e ') +
+      (datas.includes('') ? ' (há itens sem data comprovada)' : '') +
+      '. São registros históricos; o estado posterior a essas datas não está comprovado neste painel.';
+  }
 
   // Botão em forma de pílula, usado para ligar um item a outro
   function chip(texto, classe, aoClicar, dica) {
@@ -98,7 +113,7 @@
   function barraProgresso(estilo) {
     const p = progressoMvp();
     return '<progress max="' + p.total + '" value="' + p.feitas + '"' + (estilo ? ' style="' + estilo + '"' : '') +
-      '></progress> MVP: ' + p.feitas + ' de ' + p.total + ' etapas concluídas';
+      ' aria-label="Etapas registradas como Feito no MVP"></progress> MVP: ' + p.feitas + ' de ' + p.total + ' etapas registradas como Feito';
   }
 
   // "19/10/2026 - 25/10/2026" -> { inicio, fim } (fim exclusivo)
@@ -126,9 +141,10 @@
       '<p><b id="pr-a"></b> <span id="pr-b"></span></p>' +
       '<p>' + barraProgresso('accent-color:#c1121f') + '. ' + comPendencias() +
       ' requisitos com pendências e ' + D.alertas.length +
-      ' alertas no <a href="painel/">painel do escopo</a>.</p>';
+      ' alertas no <a href="painel/">painel do escopo</a>.</p>' +
+      '<p>' + esc(referenciaMvp()) + '</p><p>O indicador soma etapas de preparação e construção; não representa percentual de funcionalidades entregues, aceitas ou de valor validado. <a href="painel/#indicador">Entenda o cálculo e consulte as evidências</a>.</p>';
     // textContent: o texto vem das fontes e não deve ser interpretado como HTML
-    alvo.querySelector('#pr-a').textContent = it ? it.nome + ' (' + it.periodo + ')' : 'Fora do cronograma';
+    alvo.querySelector('#pr-a').textContent = it ? 'Janela prevista no cronograma: ' + it.nome + ' (' + it.periodo + ')' : 'Fora das datas previstas no cronograma';
     alvo.querySelector('#pr-b').textContent = it ? it.foco.replace(/\s+/g, ' ').slice(0, 240) : '';
   }
 
@@ -136,7 +152,22 @@
 
   function render() {
     root.innerHTML = '';
-    root.append(criarTopo(), criarAbas(), VIEWS[abaAtual](), criarRodape());
+    root.append(criarTopo(), criarLegenda(), criarAbas(), VIEWS[abaAtual](), criarRodape());
+  }
+
+  function criarLegenda() {
+    const mvp = Object.entries(RF).filter(([, r]) => r.entrega === 'MVP');
+    const bloco = el('div', 'pn-leg');
+    bloco.id = 'indicador';
+    bloco.innerHTML = '<p><b>' + esc(referenciaMvp()) + '</b></p>' +
+      '<p><b>Como ler:</b> o estado “Validado” descreve o requisito/protótipo. A implementação e o teste de aceite do sistema têm estados próprios, mostrados separadamente. Testes automatizados citados nas observações não equivalem ao aceite do cliente.</p>';
+    const detalhes = el('details', '', '<summary>Como o indicador é calculado e quais requisitos entram</summary>' +
+      '<p>Uma etapa é uma linha principal de Andamento de uma ficha do MVP. Cada linha vale uma unidade, sem peso por esforço ou valor. Conta como concluída quando o status na fonte começa por “Feito”; Parcial, Pendente e Em andamento não contam.</p>' +
+      '<p>São ' + mvp.length + ' requisitos, cada um com: Detalhamento; Design do usuário (protótipo); Construção: início; Construção: implementação; Teste de aceite. Itens pós-MVP e os ciclos de ajustes pedidos pelo cliente não entram no total. Os ajustes continuam visíveis nas fichas, inclusive quando aguardam reaprovação.</p>' +
+      '<p><b>O indicador não representa percentual de funcionalidades entregues, aceitas ou de valor validado.</b> “Feito” reproduz o registro da ficha; não certifica a suficiência da evidência. Veja as observações e os links de cada etapa.</p>');
+    mvp.forEach(([cod]) => detalhes.append(chipRF(cod)));
+    bloco.append(detalhes);
+    return bloco;
   }
 
   function criarTopo() {
@@ -171,7 +202,11 @@
       'Este painel é gerado das fichas dos requisitos, das <a href="' + urlFonte('visao/escopo/regras_de_negocio.md') +
       '">regras de negócio</a>, das <a href="' + urlFonte('visao/escopo/decisoes.md') +
       '">decisões</a> e do <a href="' + urlFonte('cronograma/6_cronograma.md') +
-      '">cronograma</a>. Para mudar algo, edite a fonte.');
+      '">cronograma</a>. Para mudar algo, edite a fonte. ' +
+      '<a href="' + urlFonte('historico/arquivo.md') + '">Documentos históricos arquivados (não atualizados)</a> · ' +
+      '<a href="' + urlFonte('historico/arquivo.md#correspondencia-da-numeracao-antiga-dos-rfs') + '">Correspondência entre códigos antigos e atuais dos RFs</a> · ' +
+      '<a href="' + urlFonte('historico/organizacao_e_planejamento/atas_reunioes/cliente/ata_reuniao_10_11.md') + '">Ata do cliente de 10/11/2026 (protótipos e aceite)</a> · ' +
+      '<a href="' + urlFonte('visao/contexto/7_interacao_equipe_e_cliente.md') + '">Registro de interação e acesso às atas</a>');
   }
 
   // Vai para uma aba e, se informado, rola até o item
@@ -208,7 +243,7 @@
     barra.append(
       busca,
       seletor('cp', 'Todos os CPs', valores('cp')),
-      seletor('estado', 'Todos os estados', valores('estado')),
+      seletor('estado', 'Estado do requisito/protótipo', valores('estado')),
       seletor('entrega', 'MVP e pós-MVP', valores('entrega')),
       seletor('pend', 'Pendências', ['Com pendências'])
     );
@@ -226,8 +261,9 @@
       const pendencias = r.lacunas.length ? ' <small class="pn-pend">' + r.lacunas.length + ' pendência(s)</small>' : '';
       const b = el('button', 'pn-row',
         '<b>' + cod + '</b>' +
-        '<span>' + esc(r.nome) + '<br>' + miniAndamento(r) + pendencias + '</span>' +
-        '<span class="pn-b ' + r.estado + '">' + r.estado + '</span>' +
+        '<span>' + esc(r.nome) + '<br>' + miniAndamento(r) + pendencias +
+        '<br><small>' + esc(referencia(r)) + '</small></span>' +
+        '<span class="pn-b pn-requisito ' + r.estado + '">Requisito/protótipo: ' + r.estado + '</span>' +
         '<span class="pn-b ' + (r.entrega === 'MVP' ? 'mvp' : '') + '">' + r.entrega + '</span>');
       b.onclick = () => abrirFicha(cod);
       return b;
@@ -251,10 +287,10 @@
     return caixa;
   }
 
-  // Cinco segmentos, um por etapa do andamento
+  // Estados do sistema permanecem separados da validação do requisito.
   const miniAndamento = (r) =>
-    '<span class="pn-pr" title="Detalhamento, protótipo, início, implementação, aceite">' +
-    r.andamento.map((a) => '<i class="' + a[1].split(' ')[0] + '"></i>').join('') + '</span>';
+    '<span class="pn-sistema">' + r.andamento.filter((a) => /^(Construção|Teste)/.test(a[0])).map((a) =>
+      '<span class="pn-b">' + esc(a[0]) + ': ' + esc(a[1]) + '</span>').join(' ') + '</span>';
 
   /* ---- Regras de negócio e RNFs ---- */
   function viewRegras() {
@@ -288,7 +324,8 @@
     D.dec.forEach((d) => {
       const c = cartao('dec-' + d.id,
         '<h4>' + d.id + ' <small>' + esc(d.data) + '</small></h4><p>' + esc(d.texto) + '</p>' +
-        '<p><small>Fonte: ' + esc(d.fonte) + '</small></p>');
+        '<p><small>Fonte: ' + esc(d.fonte) + '</small></p><p>' + linksEvidencias(d.links) + '</p>' +
+        '<p><a href="' + urlFonte('visao/escopo/decisoes.md') + '">Abrir registro de decisões e fontes</a></p>');
       acrescentarChipsRF(c, d.rfs);
       caixa.append(c);
     });
@@ -312,17 +349,19 @@
   /* ---- Cronograma ---- */
   function viewCronograma() {
     const caixa = el('div');
+    caixa.append(el('p', 'pn-leg', 'Planejamento e registros históricos. A coluna de situação da fonte tem referência em ' + esc(D.cron_data) +
+      '; há observações posteriores com suas próprias datas. A janela do calendário não comprova execução. <a href="' + urlFonte('cronograma/6_cronograma.md') + '">Abrir cronograma completo e versionamento</a>.'));
     if (D.cron_nota) caixa.append(el('p', 'pn-vazio', esc(D.cron_nota)));
     D.its.forEach((it) => {
       const concluida = /^Concluída/.test(it.situacao || '');
       // Uma iteração concluída antes do fim do período deixa de aparecer como em andamento
       const atual = emAndamento(it) && !concluida;
       const c = cartao(idIteracao(it.nome),
-        '<h4>' + esc(it.nome) + (atual ? ' <span class="pn-b mvp">em andamento</span>' : '') +
-        (concluida ? ' <span class="pn-b Validado">concluída</span>' : '') + '</h4>' +
+        '<h4>' + esc(it.nome) + (atual ? ' <span class="pn-b mvp">janela prevista no calendário</span>' : '') +
+        (concluida ? ' <span class="pn-b">concluída segundo o registro</span>' : '') + '</h4>' +
         '<small>' + esc(it.periodo) + '</small><p>' + esc(it.foco) + '</p>' +
         (it.entregas ? '<p><b>Entrega:</b> ' + esc(it.entregas) + '</p>' : '') +
-        (it.situacao ? '<p><b>Situação:</b> ' + esc(it.situacao) + '</p>' : ''),
+        (it.situacao ? '<p><b>Situação registrada na fonte:</b> ' + esc(it.situacao) + '</p>' : ''),
         atual ? 'hoje' : '');
       acrescentarChipsRF(c, it.rfs);
       caixa.append(c);
@@ -354,7 +393,8 @@
   function htmlCabecalho(cod, r) {
     return '<button class="pn-x" aria-label="Fechar">×</button>' +
       '<h2>' + cod + ': ' + esc(r.nome) + '</h2>' +
-      badge(r.estado, r.estado) + ' ' + badge(r.entrega, r.entrega === 'MVP' ? 'mvp' : '') + ' ' + badge(esc(r.moscow)) +
+      badge('Requisito/protótipo: ' + r.estado, 'pn-requisito ' + r.estado) + ' ' + badge(r.entrega, r.entrega === 'MVP' ? 'mvp' : '') + ' ' + badge(esc(r.moscow)) +
+      '<p>Este estado se refere ao requisito/protótipo. Consulte abaixo os registros de construção, teste de aceite e ajustes do sistema.</p>' +
       '<p>' + esc(r.declaracao) + '</p>' +
       '<small>' + esc(r.cp) + '. Ator: ' + esc(r.ator) + '</small>';
   }
@@ -369,11 +409,16 @@
   }
 
   // Etapa do andamento com a observação da ficha, quando houver
-  const htmlEtapa = ([etapa, status, obs]) =>
+  const htmlEtapa = ([etapa, status, obs, links]) =>
     '<li class="' + status.split(' ')[0] + '"><b>' + esc(etapa) + '</b><br>' + esc(status) +
-    (obs ? '<br><small>' + esc(obs) + '</small>' : '') + '</li>';
+    (obs ? '<br><small>' + esc(obs) + '</small>' : '') +
+    (links?.length ? '<br>' + linksEvidencias(links) : '<br><small>Sem link de evidência nesta etapa; consulte a ficha e suas ressalvas.</small>') + '</li>';
 
-  const htmlAndamento = (r) => secao('Andamento', '<ol class="pn-st">' + r.andamento.map(htmlEtapa).join('') + '</ol>');
+  const htmlAndamento = (cod, r) => secao('Andamento registrado', '<p class="pn-referencia">' + esc(referencia(r)) +
+    '. A data identifica o último registro datado, não uma confirmação atual de todas as etapas. <a href="' + urlFicha(cod) +
+    '#historico-de-mudancas">Conferir histórico de mudanças da ficha</a>.</p>' +
+    secao('Detalhamento e validação do requisito/protótipo', '<ol class="pn-st pn-preparacao">' + r.andamento.filter((a) => !/^(Construção|Teste)/.test(a[0])).map(htmlEtapa).join('') + '</ol>') +
+    secao('Construção e teste de aceite do sistema', '<ol class="pn-st pn-sistema">' + r.andamento.filter((a) => /^(Construção|Teste)/.test(a[0])).map(htmlEtapa).join('') + '</ol>'));
 
   // Cada ajuste pedido pelo cliente vem do andamento da ficha: pedido, refeito e reaprovado
   const htmlAjustes = (r) => !r.ajustes.length ? '' : secao('Ajustes pedidos pelo cliente',
@@ -383,7 +428,7 @@
     '<ol>' + r.criterios.map((c) => '<li>' + esc(c.replace(/^\d+\.\s*/, '')) + '</li>').join('') + '</ol>');
 
   const htmlOrigem = (r) => !r.origem ? '' : secao('Origem e decisões',
-    r.origem.split('\n').map((l) => '<p>' + esc(l) + '</p>').join(''));
+    r.origem.split('\n').map((l) => '<p>' + esc(l) + '</p>').join('') + linksEvidencias(r.origem_links));
 
   // Os códigos RN/RNF levam à aba de regras (ver o clique delegado em abrirFicha)
   const htmlRegras = (r) => secao('Regras de negócio', !r.rns.length ? vazio('Nenhuma regra vinculada.') :
@@ -440,7 +485,7 @@
     const gaveta = el('aside', 'pn-dr');
     gaveta.setAttribute('role', 'dialog');
     gaveta.setAttribute('aria-label', cod + ' ' + r.nome);
-    gaveta.innerHTML = htmlCabecalho(cod, r) + htmlFalta(r) + htmlParaImplementar(r) + htmlAndamento(r) + htmlAjustes(r) +
+    gaveta.innerHTML = htmlCabecalho(cod, r) + htmlFalta(r) + htmlParaImplementar(r) + htmlAndamento(cod, r) + htmlAjustes(r) +
       htmlCriterios(r) + htmlOrigem(r) + htmlRegras(r) + htmlRnfs(r);
     gaveta.append(blocoRelacionados(r), linksDaFicha(cod, r));
 

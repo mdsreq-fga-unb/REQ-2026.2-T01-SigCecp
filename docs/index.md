@@ -2,7 +2,7 @@
 
 Github Pages da **Equipe One** dedicado ao desenvolvimento da documentação do projeto da disciplina **Requisitos de Software**. Essa página conterá todos os módulos propostos na disciplina que serão adicionados no decorrer do semestre. Além disso, atas de reunião, gravações da reuniões e outros documentos de rastreabilidade também podem ser encontrados aqui.
 
-## Estado atual
+## Andamento registrado
 
 <div id="painel-resumo"><p>Veja o <a href="painel/">painel do escopo</a>.</p></div>
 
