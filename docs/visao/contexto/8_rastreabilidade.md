@@ -9,76 +9,76 @@ Os vínculos de cada requisito com regras de negócio, RNFs, decisões e pendên
 A matriz apresenta a rastreabilidade entre os Objetivos Específicos (OE), as Características do Produto (CP), os Requisitos Funcionais (RF) e os Requisitos Não Funcionais (RNF), conforme a [tabela 2.3](2_solucao_proposta.md#23-caracteristicas-de-produto-mapeadas-com-os-objetivos-especificos-do-produto) e o campo *RNFs aplicáveis* de cada ficha. RF36, RF37 e RF40 foram incorporados ao RF35 ([DEC16](../../painel.md#DEC16)), e RNF04 e RNF05 foram retirados ([DEC17](../../painel.md#DEC17)).
 
 ```
-OE1
- ├- CP4
- │    ├- RF21 - RNF01, RNF03, RNF11, RNF12, RNF13
- │    ├- RF22 - RNF03, RNF06, RNF10, RNF11, RNF12, RNF13
- │    ├- RF23 - RNF01, RNF06, RNF11, RNF13
- │    ├- RF24 - RNF03, RNF10, RNF11, RNF13
- │    └- RF25 - RNF03, RNF10, RNF11, RNF13
+OE1 (atendido em parte no MVP)
+ ├- CP4 (parcial)
+ │    ├- RF21 [MVP] - RNF01, RNF03, RNF11, RNF12, RNF13
+ │    ├- RF22 [MVP] - RNF03, RNF06, RNF10, RNF11, RNF12, RNF13
+ │    ├- RF23 [MVP] - RNF01, RNF06, RNF11, RNF13
+ │    ├- RF24 [MVP] - RNF03, RNF10, RNF11, RNF13
+ │    └- RF25 [pós-MVP] - RNF03, RNF10, RNF11, RNF13
  │
- ├- CP1
- │    ├- RF06 - RNF03, RNF06, RNF11
- │    └- RF07 - RNF01, RNF06, RNF11
+ ├- CP1 (parcial)
+ │    ├- RF06 [MVP] - RNF03, RNF06, RNF11
+ │    └- RF07 [MVP] - RNF01, RNF06, RNF11
  │
- └- CP7
-      ├- RF35 - RNF01, RNF02, RNF03, RNF09, RNF13
-      ├- RF38 - RNF03, RNF10, RNF13
-      ├- RF39 - RNF03, RNF10, RNF13
-      ├- RF41 - RNF03, RNF06
-      └- RF42 - RNF03, RNF10, RNF11, RNF13
+ └- CP7 (pós-MVP)
+      ├- RF35 [pós-MVP] - RNF01, RNF02, RNF03, RNF09, RNF13
+      ├- RF38 [pós-MVP] - RNF03, RNF10, RNF13
+      ├- RF39 [pós-MVP] - RNF03, RNF10, RNF13
+      ├- RF41 [pós-MVP] - RNF03, RNF06
+      └- RF42 [pós-MVP] - RNF03, RNF10, RNF11, RNF13
 
 
-OE2
- ├- CP1
- │    ├- RF03 - RNF01, RNF03, RNF06, RNF11
- │    ├- RF04 - RNF03, RNF06, RNF10, RNF11
- │    └- RF05 - RNF03, RNF10, RNF11
+OE2 (não atendido no MVP)
+ ├- CP1 (parcial)
+ │    ├- RF03 [MVP] - RNF01, RNF03, RNF06, RNF11
+ │    ├- RF04 [pós-MVP] - RNF03, RNF06, RNF10, RNF11
+ │    └- RF05 [pós-MVP] - RNF03, RNF10, RNF11
  │
- └- CP5
-      ├- RF26 - RNF01, RNF03, RNF06, RNF11, RNF13
-      ├- RF27 - RNF01, RNF06, RNF11, RNF13
-      └- RF28 - RNF03, RNF06, RNF11, RNF13
+ └- CP5 (pós-MVP)
+      ├- RF26 [pós-MVP] - RNF01, RNF03, RNF06, RNF11, RNF13
+      ├- RF27 [pós-MVP] - RNF01, RNF06, RNF11, RNF13
+      └- RF28 [pós-MVP] - RNF03, RNF06, RNF11, RNF13
 
 
-OE3
- └- CP5
-      └- RF29 - RNF03, RNF10, RNF11, RNF13
+OE3 (não atendido no MVP)
+ └- CP5 (pós-MVP)
+      └- RF29 [pós-MVP] - RNF03, RNF10, RNF11, RNF13
 
 
-OE4
- ├- CP3
- │    ├- RF13 - RNF01, RNF02, RNF07, RNF09
- │    ├- RF14 - RNF01, RNF02, RNF07, RNF09, RNF10
- │    ├- RF15 - RNF02, RNF07, RNF09
- │    ├- RF16 - RNF02, RNF07, RNF09, RNF10
- │    ├- RF17 - RNF01, RNF02, RNF07, RNF09
- │    ├- RF18 - RNF01, RNF02, RNF07, RNF09, RNF10
- │    ├- RF19 - RNF02, RNF07, RNF09, RNF10
- │    └- RF20 - RNF02, RNF07, RNF09
+OE4 (atendido em parte no MVP)
+ ├- CP3 (MVP)
+ │    ├- RF13 [MVP] - RNF01, RNF02, RNF07, RNF09
+ │    ├- RF14 [MVP] - RNF01, RNF02, RNF07, RNF09, RNF10
+ │    ├- RF15 [MVP] - RNF02, RNF07, RNF09
+ │    ├- RF16 [MVP] - RNF02, RNF07, RNF09, RNF10
+ │    ├- RF17 [MVP] - RNF01, RNF02, RNF07, RNF09
+ │    ├- RF18 [MVP] - RNF01, RNF02, RNF07, RNF09, RNF10
+ │    ├- RF19 [MVP] - RNF02, RNF07, RNF09, RNF10
+ │    └- RF20 [MVP] - RNF02, RNF07, RNF09
  │
- └- CP6
-      ├- RF30 - RNF01, RNF03, RNF11, RNF13
-      ├- RF31 - RNF01, RNF06, RNF11, RNF13
-      ├- RF32 - RNF03, RNF11, RNF13
-      ├- RF33 - RNF03, RNF11, RNF13
-      └- RF34 - RNF01, RNF06, RNF10, RNF11, RNF13
+ └- CP6 (pós-MVP)
+      ├- RF30 [pós-MVP] - RNF01, RNF03, RNF11, RNF13
+      ├- RF31 [pós-MVP] - RNF01, RNF06, RNF11, RNF13
+      ├- RF32 [pós-MVP] - RNF03, RNF11, RNF13
+      ├- RF33 [pós-MVP] - RNF03, RNF11, RNF13
+      └- RF34 [pós-MVP] - RNF01, RNF06, RNF10, RNF11, RNF13
 
 
-OE5
- └- CP2
-      ├- RF08 - RNF03, RNF10, RNF11, RNF13
-      ├- RF09 - RNF03, RNF06, RNF10, RNF11, RNF13
-      ├- RF10 - RNF03, RNF10, RNF11, RNF13
-      ├- RF11 - RNF03, RNF06, RNF10, RNF11, RNF13
-      └- RF12 - RNF06, RNF11, RNF13
+OE5 (não atendido no MVP)
+ └- CP2 (pós-MVP)
+      ├- RF08 [pós-MVP] - RNF03, RNF10, RNF11, RNF13
+      ├- RF09 [pós-MVP] - RNF03, RNF06, RNF10, RNF11, RNF13
+      ├- RF10 [pós-MVP] - RNF03, RNF10, RNF11, RNF13
+      ├- RF11 [pós-MVP] - RNF03, RNF06, RNF10, RNF11, RNF13
+      └- RF12 [pós-MVP] - RNF06, RNF11, RNF13
 
 
 Transversal
- └- Acesso
-      ├- RF01 - RNF11, RNF12, RNF13
-      ├- RF02 - RNF11, RNF13, RNF08
-      └- RF00 - RNF11, RNF13
+ └- Acesso (MVP)
+      ├- RF01 [MVP] - RNF11, RNF12, RNF13
+      ├- RF02 [MVP] - RNF11, RNF13, RNF08
+      └- RF00 [MVP] - RNF11, RNF13
 ```
 
 ## 8.2 Grafo de rastreabilidade
