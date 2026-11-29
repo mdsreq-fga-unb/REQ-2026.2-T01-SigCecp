@@ -45,7 +45,7 @@
 | <a id="rn38"></a>**RN38** | Ao marcar "sim" para problema de saúde, o sistema exibe campos para descrição e anexo de laudos; ao marcar "não", segue o fluxo normal. | [RF21](requisitos/RF21.md) |
 | <a id="rn39"></a>**RN39** | O cadastro pode ser concluído com documentos faltantes, desde que os campos obrigatórios estejam preenchidos. | [RF21](requisitos/RF21.md) |
 | <a id="rn40"></a>**RN40** | O uso de imagem deve aparecer com destaque, conforme a LGPD, e o cliente quer o termo de responsabilidade, de imagem e de dados juntos em um único termo. O cliente enviará o modelo ou pedirá a remodelagem ao time. | [RF21](requisitos/RF21.md) |
-| <a id="rn41"></a>**RN41** | A edição serve principalmente para completar documentos pendentes (laudo, certificado, atestado, foto 3x4, comprovante). | [RF22](requisitos/RF22.md) |
+| <a id="rn41"></a>**RN41** | A edição serve principalmente para completar documentos pendentes (laudo, certificado, atestado, foto do aluno, comprovante). | [RF22](requisitos/RF22.md) |
 | <a id="rn42"></a>**RN42** | Os documentos podem ser anexados como imagem digitalizada ou pdf. | [RF22](requisitos/RF22.md) |
 | <a id="rn43"></a>**RN43** | A edição preserva as regras de obrigatoriedade do cadastro ([RF21](requisitos/RF21.md)). | [RF22](requisitos/RF22.md) |
 | <a id="rn44"></a>**RN44** | A consulta serve, por exemplo, para checar a documentação na época da graduação. | [RF23](requisitos/RF23.md) |

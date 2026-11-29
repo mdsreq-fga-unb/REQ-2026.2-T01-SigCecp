@@ -43,7 +43,7 @@ Representar não é só desenhar telas: é tornar visível qualquer estrutura, c
     - **Status:** realizada para todo o MVP: CP3 (RF13 a RF20) em 30/10 e acesso, turmas, alunos e coordenadores em 10/11/2026
     - **Evidências:** [Design do usuário](https://mdsreq-fga-unb.github.io/REQ-2026.2-T01-SigCecp/historico/designUser_iteracao5/) (protótipo no Figma e PDF por requisito), [ata de 10/11](https://mdsreq-fga-unb.github.io/REQ-2026.2-T01-SigCecp/historico/organizacao_e_planejamento/atas_reunioes/cliente/ata_reuniao_10_11/)
 
-- **Diagramas de estados e de fluxo (comportamentais, semiformais):** representam o ciclo de vida do evento e do aluno e o fluxo da matrícula online, que o texto das fichas descreve de forma espalhada. Ao desenhar o ciclo do aluno, a equipe descobriu uma lacuna: não há regra para reativar um aluno inativo ([PEN23](../../painel.md#PEN23)).
+- **Diagramas de estados e de fluxo (comportamentais, semiformais):** representam o ciclo de vida do evento e do aluno e o fluxo da matrícula online, que o texto das fichas descreve de forma espalhada. Ao desenhar o ciclo do aluno, a equipe descobriu uma lacuna: não havia regra para reativar um aluno inativo ([PEN23](../../painel.md#PEN23)). A lacuna foi levada à coordenação, que disse em 20/11/2026 não ter interesse na reativação.
     - **Status:** realizada em 14/11/2026
     - **Evidências:** [seção 5.3](#53-representacoes-comportamentais)
 
@@ -130,7 +130,7 @@ stateDiagram-v2
 
 ### Ciclo de vida do aluno (RF21 a RF25)
 
-O aluno nunca é excluído, só inativado ([RN01](../../painel.md#RN01)). A inativação é manual e pede confirmação ([RN47](../../painel.md#RN47), [RN48](../../painel.md#RN48)). A remoção de dados (RF25, pós-MVP) apaga os documentos de identificação, mas mantém o aluno e seu histórico. Não há regra para voltar de inativo para ativo ([PEN23](../../painel.md#PEN23)).
+O aluno nunca é excluído, só inativado ([RN01](../../painel.md#RN01)). A inativação é manual e pede confirmação ([RN47](../../painel.md#RN47), [RN48](../../painel.md#RN48)). A remoção de dados (RF25, pós-MVP) apaga os documentos de identificação, mas mantém o aluno e seu histórico. Não há volta de inativo para ativo: perguntada em 20/11/2026, a coordenação disse não ter interesse em reativar alunos, e a [PEN23](../../painel.md#PEN23) foi encerrada.
 
 ```mermaid
 stateDiagram-v2
@@ -139,7 +139,6 @@ stateDiagram-v2
     [*] --> Ativo: cadastrar (RF21)
     Ativo --> Ativo: editar (RF22)
     Ativo --> Inativo: inativar, após confirmação (RF24)
-    Inativo --> Ativo: reativar? (sem regra, PEN23)
 ```
 
 ### Fluxo da matrícula online (RF35, RF41, RF42; pós-MVP)
@@ -182,3 +181,4 @@ Dizer que um requisito "deve ser claro" não basta. Cada critério abaixo vira u
 | 1.4 | 14/11/2026 | Evidências da reunião de 10/11/2026 (protótipo das demais telas do MVP e aceite de CP3 e do acesso) | Marcos Monteiro | Ana Paula Jardim |
 | 1.5 | 14/11/2026 | Alinhamento às aulas dos capítulos 10 a 12: representação além das telas (contextuais, protótipos, diagramas comportamentais e rastreabilidade), sem atribuir aos protótipos a identidade visual; novas técnicas de verificação (análise de consistência e rastreabilidade, checklists e critérios de qualidade); organização e atualização descritas por escopos, propagação de mudanças e calibragem; novas seções 5.3 (diagramas de estados e de fluxo) e 5.4 (critérios de qualidade) | Marcos Monteiro | Ana Paula Jardim |
 | 1.6 | 15/11/2026 | A evidência da rastreabilidade visual passa a apontar para a página vigente de [Rastreabilidade](8_rastreabilidade.md), e não para o documento arquivado | [Marcos Monteiro](https://github.com/montmarcos) |  |
+| 1.7 | 29/11/2026 | Ciclo de vida do aluno: PEN23 encerrada (a coordenação não quer reativar alunos), sem a transição de inativo para ativo | [Marcos Monteiro](https://github.com/montmarcos) |  |

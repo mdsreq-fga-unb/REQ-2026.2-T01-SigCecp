@@ -181,7 +181,8 @@ window.ESCOPO = {
       "ajustes": [],
       "decs": [
         "DEC03",
-        "DEC28"
+        "DEC28",
+        "DEC37"
       ],
       "pens": [],
       "its": [
@@ -279,7 +280,8 @@ window.ESCOPO = {
       "decs": [
         "DEC03",
         "DEC28",
-        "DEC29"
+        "DEC29",
+        "DEC37"
       ],
       "pens": [],
       "its": [
@@ -353,13 +355,18 @@ window.ESCOPO = {
         ],
         [
           "Teste de aceite",
-          "Pendente",
-          "Ainda não executado com o cliente",
-          []
+          "Feito",
+          "Executado com o cliente na ata de 20/11, no fluxo integrado do MVP; resultado por critério ainda não registrado",
+          [
+            {
+              "rotulo": "ata de 20/11",
+              "url": "historico/organizacao_e_planejamento/atas_reunioes/cliente/ata_reuniao_20_11.md"
+            }
+          ]
         ]
       ],
-      "andamento_data": "14/11/2026",
-      "ficha_data": "14/11/2026",
+      "andamento_data": "29/11/2026",
+      "ficha_data": "29/11/2026",
       "origem_links": [],
       "ajustes": [],
       "decs": [
@@ -576,9 +583,13 @@ window.ESCOPO = {
         ],
         [
           "Construção: implementação",
-          "Parcial",
-          "Tela de associação e serviço prontos; a gravação do aluno depende do cadastro de alunos (RF21, Iteração 10), e o RF06 termina junto com ele (DEC33). Até lá a turma usa alunos de exemplo",
+          "Feito",
+          "Concluída com o cadastro de alunos (RF21): a associação grava o aluno real na turma e mantém o histórico de turmas (PR #65). A parte da Iteração 8 dependia do RF21 (DEC33)",
           [
+            {
+              "rotulo": "PR #65",
+              "url": "https://github.com/mdsreq-fga-unb/REQ-2026.2-T01-SigCecp/pull/65"
+            },
             {
               "rotulo": "DEC33",
               "url": "painel.md#DEC33"
@@ -587,13 +598,18 @@ window.ESCOPO = {
         ],
         [
           "Teste de aceite",
-          "Pendente",
-          "Ainda não executado com o cliente",
-          []
+          "Feito",
+          "Executado com o cliente na ata de 20/11, no fluxo integrado do MVP; resultado por critério ainda não registrado",
+          [
+            {
+              "rotulo": "ata de 20/11",
+              "url": "historico/organizacao_e_planejamento/atas_reunioes/cliente/ata_reuniao_20_11.md"
+            }
+          ]
         ]
       ],
-      "andamento_data": "14/11/2026",
-      "ficha_data": "15/11/2026",
+      "andamento_data": "29/11/2026",
+      "ficha_data": "29/11/2026",
       "origem_links": [
         {
           "rotulo": "RF22",
@@ -686,13 +702,18 @@ window.ESCOPO = {
         ],
         [
           "Teste de aceite",
-          "Pendente",
-          "Ainda não executado com o cliente",
-          []
+          "Feito",
+          "Executado com o cliente na ata de 20/11, no fluxo integrado do MVP; resultado por critério ainda não registrado",
+          [
+            {
+              "rotulo": "ata de 20/11",
+              "url": "historico/organizacao_e_planejamento/atas_reunioes/cliente/ata_reuniao_20_11.md"
+            }
+          ]
         ]
       ],
-      "andamento_data": "14/11/2026",
-      "ficha_data": "14/11/2026",
+      "andamento_data": "29/11/2026",
+      "ficha_data": "29/11/2026",
       "origem_links": [],
       "ajustes": [],
       "decs": [
@@ -1334,8 +1355,8 @@ window.ESCOPO = {
           ]
         ]
       ],
-      "andamento_data": "15/11/2026",
-      "ficha_data": "14/11/2026",
+      "andamento_data": "29/11/2026",
+      "ficha_data": "29/11/2026",
       "origem_links": [],
       "ajustes": [
         {
@@ -1360,9 +1381,14 @@ window.ESCOPO = {
             ],
             [
               "Reaprovado",
-              "Pendente",
-              "No teste de aceite da Iteração 10",
-              []
+              "Feito",
+              "Aprovado pelo cliente na ata de 20/11",
+              [
+                {
+                  "rotulo": "ata de 20/11",
+                  "url": "historico/organizacao_e_planejamento/atas_reunioes/cliente/ata_reuniao_20_11.md"
+                }
+              ]
             ]
           ]
         }
@@ -1378,9 +1404,7 @@ window.ESCOPO = {
         "Iteração 5",
         "Iteração 6"
       ],
-      "lacunas": [
-        "Ajuste pedido pelo cliente aguarda reaprovação (imagem ampliada ao clicar, critério 3)"
-      ]
+      "lacunas": []
     },
     "RF16": {
       "nome": "Remover conteúdo institucional",
@@ -1903,8 +1927,8 @@ window.ESCOPO = {
           ]
         ]
       ],
-      "andamento_data": "15/11/2026",
-      "ficha_data": "14/11/2026",
+      "andamento_data": "29/11/2026",
+      "ficha_data": "29/11/2026",
       "origem_links": [],
       "ajustes": [
         {
@@ -1929,9 +1953,14 @@ window.ESCOPO = {
             ],
             [
               "Reaprovado",
-              "Pendente",
-              "No teste de aceite da Iteração 10",
-              []
+              "Feito",
+              "Aprovado pelo cliente na ata de 20/11",
+              [
+                {
+                  "rotulo": "ata de 20/11",
+                  "url": "historico/organizacao_e_planejamento/atas_reunioes/cliente/ata_reuniao_20_11.md"
+                }
+              ]
             ]
           ]
         }
@@ -1947,9 +1976,7 @@ window.ESCOPO = {
         "Iteração 5",
         "Iteração 6"
       ],
-      "lacunas": [
-        "Ajuste pedido pelo cliente aguarda reaprovação (imagem ampliada ao clicar, critério 4)"
-      ]
+      "lacunas": []
     },
     "RF21": {
       "nome": "Cadastrar aluno",
@@ -2009,7 +2036,7 @@ window.ESCOPO = {
         ],
         [
           "Construção: início",
-          "Pendente",
+          "Feito",
           "Issue #53",
           [
             {
@@ -2020,19 +2047,29 @@ window.ESCOPO = {
         ],
         [
           "Construção: implementação",
-          "Pendente",
-          "",
-          []
+          "Feito",
+          "Construído antes da validação de 20/11/2026, com testes automatizados em `tests/alunos`; integrado na `main` pelo PR #65 em 25/11/2026",
+          [
+            {
+              "rotulo": "PR #65",
+              "url": "https://github.com/mdsreq-fga-unb/REQ-2026.2-T01-SigCecp/pull/65"
+            }
+          ]
         ],
         [
           "Teste de aceite",
-          "Pendente",
-          "",
-          []
+          "Feito",
+          "Executado com o cliente na ata de 20/11, no fluxo integrado do MVP; resultado por critério ainda não registrado",
+          [
+            {
+              "rotulo": "ata de 20/11",
+              "url": "historico/organizacao_e_planejamento/atas_reunioes/cliente/ata_reuniao_20_11.md"
+            }
+          ]
         ]
       ],
-      "andamento_data": "14/11/2026",
-      "ficha_data": "14/11/2026",
+      "andamento_data": "29/11/2026",
+      "ficha_data": "29/11/2026",
       "origem_links": [],
       "ajustes": [],
       "decs": [
@@ -2040,7 +2077,8 @@ window.ESCOPO = {
         "DEC18",
         "DEC25",
         "DEC32",
-        "DEC33"
+        "DEC33",
+        "DEC36"
       ],
       "pens": [],
       "its": [
@@ -2058,7 +2096,7 @@ window.ESCOPO = {
       "pre": "Aluno cadastrado; coordenador autenticado",
       "proc": "Valida e atualiza os dados e armazena os novos anexos",
       "saidas": "Ficha atualizada; mensagem de erro se um campo obrigatório for esvaziado",
-      "origem": "Protótipo aprovado pelo cliente em 10/11/2026; o retorno das demais pessoas do CECP também foi positivo\nCritério 3 incluído pela DEC35: a retirada ou troca de turma é feita na ficha; será confirmado com o cliente no teste de aceite da Iteração 10",
+      "origem": "Protótipo aprovado pelo cliente em 10/11/2026; o retorno das demais pessoas do CECP também foi positivo\nCritério 3 incluído pela DEC35: a retirada ou troca de turma é feita na ficha; confirmado com a coordenação em 20/11/2026 (ata de 20/11)\nDEC36: a foto 3x4 deixou de ser pedida à parte, porque duplicava a foto do aluno",
       "pdf": false,
       "pendente": 0,
       "moscow": "4, Tem que ter",
@@ -2101,7 +2139,7 @@ window.ESCOPO = {
         ],
         [
           "Construção: início",
-          "Pendente",
+          "Feito",
           "Issue #54",
           [
             {
@@ -2112,29 +2150,48 @@ window.ESCOPO = {
         ],
         [
           "Construção: implementação",
-          "Pendente",
-          "",
-          []
+          "Feito",
+          "Construído antes da validação de 20/11/2026, com testes automatizados em `tests/alunos`; integrado na `main` pelo PR #65 em 25/11/2026",
+          [
+            {
+              "rotulo": "PR #65",
+              "url": "https://github.com/mdsreq-fga-unb/REQ-2026.2-T01-SigCecp/pull/65"
+            }
+          ]
         ],
         [
           "Teste de aceite",
-          "Pendente",
-          "",
-          []
+          "Feito",
+          "Executado com o cliente na ata de 20/11, no fluxo integrado do MVP; resultado por critério ainda não registrado",
+          [
+            {
+              "rotulo": "ata de 20/11",
+              "url": "historico/organizacao_e_planejamento/atas_reunioes/cliente/ata_reuniao_20_11.md"
+            }
+          ]
         ]
       ],
-      "andamento_data": "14/11/2026",
-      "ficha_data": "15/11/2026",
+      "andamento_data": "29/11/2026",
+      "ficha_data": "29/11/2026",
       "origem_links": [
         {
           "rotulo": "DEC35",
           "url": "painel.md#DEC35"
+        },
+        {
+          "rotulo": "ata de 20/11",
+          "url": "historico/organizacao_e_planejamento/atas_reunioes/cliente/ata_reuniao_20_11.md"
+        },
+        {
+          "rotulo": "DEC36",
+          "url": "painel.md#DEC36"
         }
       ],
       "ajustes": [],
       "decs": [
         "DEC03",
-        "DEC35"
+        "DEC35",
+        "DEC36"
       ],
       "pens": [],
       "its": [
@@ -2194,7 +2251,7 @@ window.ESCOPO = {
         ],
         [
           "Construção: início",
-          "Pendente",
+          "Feito",
           "Issue #55",
           [
             {
@@ -2205,24 +2262,35 @@ window.ESCOPO = {
         ],
         [
           "Construção: implementação",
-          "Pendente",
-          "",
-          []
+          "Feito",
+          "Construído antes da validação de 20/11/2026, com testes automatizados em `tests/alunos`; integrado na `main` pelo PR #65 em 25/11/2026",
+          [
+            {
+              "rotulo": "PR #65",
+              "url": "https://github.com/mdsreq-fga-unb/REQ-2026.2-T01-SigCecp/pull/65"
+            }
+          ]
         ],
         [
           "Teste de aceite",
-          "Pendente",
-          "",
-          []
+          "Feito",
+          "Executado com o cliente na ata de 20/11, no fluxo integrado do MVP; resultado por critério ainda não registrado",
+          [
+            {
+              "rotulo": "ata de 20/11",
+              "url": "historico/organizacao_e_planejamento/atas_reunioes/cliente/ata_reuniao_20_11.md"
+            }
+          ]
         ]
       ],
-      "andamento_data": "14/11/2026",
-      "ficha_data": "14/11/2026",
+      "andamento_data": "29/11/2026",
+      "ficha_data": "29/11/2026",
       "origem_links": [],
       "ajustes": [],
       "decs": [
         "DEC03",
-        "DEC29"
+        "DEC29",
+        "DEC36"
       ],
       "pens": [],
       "its": [
@@ -2281,7 +2349,7 @@ window.ESCOPO = {
         ],
         [
           "Construção: início",
-          "Pendente",
+          "Feito",
           "Issue #56",
           [
             {
@@ -2292,19 +2360,29 @@ window.ESCOPO = {
         ],
         [
           "Construção: implementação",
-          "Pendente",
-          "",
-          []
+          "Feito",
+          "Construído antes da validação de 20/11/2026, com testes automatizados em `tests/alunos`; integrado na `main` pelo PR #65 em 25/11/2026",
+          [
+            {
+              "rotulo": "PR #65",
+              "url": "https://github.com/mdsreq-fga-unb/REQ-2026.2-T01-SigCecp/pull/65"
+            }
+          ]
         ],
         [
           "Teste de aceite",
-          "Pendente",
-          "",
-          []
+          "Feito",
+          "Executado com o cliente na ata de 20/11, no fluxo integrado do MVP; resultado por critério ainda não registrado",
+          [
+            {
+              "rotulo": "ata de 20/11",
+              "url": "historico/organizacao_e_planejamento/atas_reunioes/cliente/ata_reuniao_20_11.md"
+            }
+          ]
         ]
       ],
-      "andamento_data": "14/11/2026",
-      "ficha_data": "14/11/2026",
+      "andamento_data": "29/11/2026",
+      "ficha_data": "29/11/2026",
       "origem_links": [
         {
           "rotulo": "DEC02",
@@ -2318,15 +2396,11 @@ window.ESCOPO = {
         "DEC17",
         "DEC35"
       ],
-      "pens": [
-        "PEN23"
-      ],
+      "pens": [],
       "its": [
         "Iteração 10"
       ],
-      "lacunas": [
-        "PEN23: Não há regra nem RF para reativar um aluno inativo (por exemplo, um aluno que volta ao projeto). A lacuna apareceu ao representar o ciclo de vida do aluno (seção 5.3)"
-      ]
+      "lacunas": []
     },
     "RF25": {
       "nome": "Remover dados do aluno",
@@ -2467,13 +2541,9 @@ window.ESCOPO = {
       "decs": [
         "DEC15"
       ],
-      "pens": [
-        "PEN10"
-      ],
+      "pens": [],
       "its": [],
-      "lacunas": [
-        "PEN10: Confirmar com o cliente se o acompanhamento previsto em OE2 e CP5 deve se restringir a frequência e medidas disciplinares, como premissa da equipe na DEC15. Não existe RF para registrar ou consultar informações escolares (notas, situação escolar de origem)"
-      ]
+      "lacunas": []
     },
     "RF27": {
       "nome": "Consultar frequência",
@@ -2539,13 +2609,9 @@ window.ESCOPO = {
       "decs": [
         "DEC15"
       ],
-      "pens": [
-        "PEN10"
-      ],
+      "pens": [],
       "its": [],
-      "lacunas": [
-        "PEN10: Confirmar com o cliente se o acompanhamento previsto em OE2 e CP5 deve se restringir a frequência e medidas disciplinares, como premissa da equipe na DEC15. Não existe RF para registrar ou consultar informações escolares (notas, situação escolar de origem)"
-      ]
+      "lacunas": []
     },
     "RF28": {
       "nome": "Emitir alerta de faltas críticas",
@@ -2612,12 +2678,10 @@ window.ESCOPO = {
         "DEC15"
       ],
       "pens": [
-        "PEN10",
         "PEN15"
       ],
       "its": [],
       "lacunas": [
-        "PEN10: Confirmar com o cliente se o acompanhamento previsto em OE2 e CP5 deve se restringir a frequência e medidas disciplinares, como premissa da equipe na DEC15. Não existe RF para registrar ou consultar informações escolares (notas, situação escolar de origem)",
         "PEN15: Definir a regra de contagem de faltas do alerta: período (mês, semestre), reinício da contagem e tratamento de faltas justificadas"
       ]
     },
@@ -2694,12 +2758,10 @@ window.ESCOPO = {
         "DEC17"
       ],
       "pens": [
-        "PEN10",
         "PEN13"
       ],
       "its": [],
       "lacunas": [
-        "PEN10: Confirmar com o cliente se o acompanhamento previsto em OE2 e CP5 deve se restringir a frequência e medidas disciplinares, como premissa da equipe na DEC15. Não existe RF para registrar ou consultar informações escolares (notas, situação escolar de origem)",
         "PEN13: Definir quem registra uma medida disciplinar, se a data é a da ocorrência ou a do registro, e o efeito de suspensão e desligamento sobre a matrícula e a turma"
       ]
     },
@@ -3642,7 +3704,7 @@ window.ESCOPO = {
     "RN38": "Ao marcar \"sim\" para problema de saúde, o sistema exibe campos para descrição e anexo de laudos; ao marcar \"não\", segue o fluxo normal.",
     "RN39": "O cadastro pode ser concluído com documentos faltantes, desde que os campos obrigatórios estejam preenchidos.",
     "RN40": "O uso de imagem deve aparecer com destaque, conforme a LGPD, e o cliente quer o termo de responsabilidade, de imagem e de dados juntos em um único termo. O cliente enviará o modelo ou pedirá a remodelagem ao time.",
-    "RN41": "A edição serve principalmente para completar documentos pendentes (laudo, certificado, atestado, foto 3x4, comprovante).",
+    "RN41": "A edição serve principalmente para completar documentos pendentes (laudo, certificado, atestado, foto do aluno, comprovante).",
     "RN42": "Os documentos podem ser anexados como imagem digitalizada ou pdf.",
     "RN43": "A edição preserva as regras de obrigatoriedade do cadastro (RF21).",
     "RN44": "A consulta serve, por exemplo, para checar a documentação na época da graduação.",
@@ -3924,15 +3986,19 @@ window.ESCOPO = {
     {
       "id": "DEC15",
       "data": "14/11/2026",
-      "texto": "Premissa assumida pela equipe, ainda pendente de confirmação com o cliente: restringir OE2 e CP5 à frequência nas aulas do CECP e às medidas disciplinares, mantendo o acompanhamento do desempenho na escola de origem (RN15) fora do sistema, sem registro de notas nem situação escolar. Não há evidência de confirmação do cliente registrada para essa restrição; a PEN10 permanece aberta",
+      "texto": "Restringir OE2 e CP5 à frequência nas aulas do CECP e às medidas disciplinares, mantendo o acompanhamento do desempenho na escola de origem (RN15) fora do sistema, sem registro de notas nem situação escolar. Era uma premissa da equipe; a coordenação a confirmou em 20/11/2026, porque o CECP não faz esse acompanhamento escolar. Encerra a PEN10",
       "rfs": [
         "RF26",
         "RF27",
         "RF28",
         "RF29"
       ],
-      "fonte": "Decisão da equipe sobre as issues #24 e #27; solução proposta",
+      "fonte": "Decisão da equipe sobre as issues #24 e #27, confirmada pelo cliente na ata de 20/11; solução proposta",
       "links": [
+        {
+          "rotulo": "ata de 20/11",
+          "url": "historico/organizacao_e_planejamento/atas_reunioes/cliente/ata_reuniao_20_11.md"
+        },
         {
           "rotulo": "solução proposta",
           "url": "visao/contexto/2_solucao_proposta.md"
@@ -4070,7 +4136,7 @@ window.ESCOPO = {
     {
       "id": "DEC28",
       "data": "14/11/2026",
-      "texto": "Os usuários da coordenação continuam sendo criados pelo terminal (RN21). A tela de gestão de coordenadores, aprovada no protótipo de 10/11, fica fora do MVP e não vira RF agora. Encerra a PEN20",
+      "texto": "Os usuários da coordenação continuam sendo criados pelo terminal (RN21). A tela de gestão de coordenadores, aprovada no protótipo de 10/11, fica fora do MVP e não vira RF agora. Encerra a PEN20. Revista pela DEC37",
       "rfs": [
         "RF01",
         "RF02"
@@ -4093,7 +4159,7 @@ window.ESCOPO = {
     {
       "id": "DEC31",
       "data": "14/11/2026, prazo definido em 15/11/2026",
-      "texto": "Backup/recuperação e comunicação segura (HTTPS) foram adiados porque o ambiente de hospedagem e operação ainda não estava definido, impedindo especificar e verificar essas medidas. Na Iteração 10, a equipe detalhará e consolidará os requisitos, incluindo critérios verificáveis para backup e restauração (como frequência, retenção e prazo de recuperação) e para HTTPS. Os requisitos confirmados serão implementados na Iteração 11, antes da entrada em produção com dados reais. Os controles de autenticação e proteção de dados existentes não substituem essas medidas",
+      "texto": "Backup/recuperação e comunicação segura (HTTPS) foram adiados porque o ambiente de hospedagem e operação ainda não estava definido, impedindo especificar e verificar essas medidas. Na Iteração 10, a equipe detalhará e consolidará os requisitos, incluindo critérios verificáveis para backup e restauração (como frequência, retenção e prazo de recuperação) e para HTTPS. Os requisitos confirmados serão implementados na Iteração 11, antes da entrada em produção com dados reais. Os controles de autenticação e proteção de dados existentes não substituem essas medidas. Atualização em 29/11/2026: backup e HTTPS foram implementados e verificados antes, na Iteração 10 (25 e 26/11/2026), antes do uso com dados reais (implantação). Backup diário com 7 cópias locais e cópia cifrada no Google Drive da ONG por 30 dias; procedimento de restauração documentado; HTTPS pela Cloudflare",
       "rfs": [],
       "fonte": "Decisão da equipe em 14/11/2026; prazo definido para a issue #29 em 15/11/2026",
       "links": []
@@ -4101,7 +4167,7 @@ window.ESCOPO = {
     {
       "id": "DEC32",
       "data": "14/11/2026",
-      "texto": "Não haverá migração em lote dos dados existentes. Depois da entrega, a coordenação cadastra aos poucos os alunos ativos pelo próprio sistema (RF21), usando as fichas em papel, com apoio da equipe na primeira semana. Encerra a PEN19",
+      "texto": "Não haverá migração em lote dos dados existentes. Depois da entrega, a coordenação cadastra aos poucos os alunos ativos pelo próprio sistema (RF21), usando as fichas em papel, com apoio da equipe na primeira semana. Encerra a PEN19. Detalhamento em 29/11/2026: o volume previsto é de mais de 100 alunos ativos. A coordenação é a responsável pelo cadastro, e a equipe apoia; o uso foi liberado na entrega de 26/11/2026 (ata de 26/11). Cada cadastro é conferido pelo processo combinado em 20/11: a ficha é impressa e conferida com o responsável, assinada por ele e pela coordenação e anexada ao aluno. As pendências de documentos ficam visíveis na ficha até serem completadas (ata de 20/11)",
       "rfs": [
         "RF21"
       ],
@@ -4111,7 +4177,7 @@ window.ESCOPO = {
     {
       "id": "DEC33",
       "data": "14/11/2026",
-      "texto": "Turmas (RF03, RF06 e RF07) foram construídas na Iteração 8, e alunos (RF21 a RF24) ficam para a Iteração 10. RF03 e RF07 estão prontos; RF06 tem a tela e o serviço prontos, mas só termina com o RF21, porque a associação precisa de aluno cadastrado. Até lá, as turmas usam alunos de exemplo. O teste de aceite de RF03, RF06 e RF07 com o cliente passa para a Iteração 10. A equipe chegou a decidir construir turmas e alunos juntos, no mesmo incremento, mas construiu turmas primeiro. Encerra a PEN11",
+      "texto": "Turmas (RF03, RF06 e RF07) foram construídas na Iteração 8, e alunos (RF21 a RF24) ficam para a Iteração 10. RF03 e RF07 estão prontos; RF06 tem a tela e o serviço prontos, mas só termina com o RF21, porque a associação precisa de aluno cadastrado. Até lá, as turmas usam alunos de exemplo. O teste de aceite de RF03, RF06 e RF07 com o cliente passa para a Iteração 10. A equipe chegou a decidir construir turmas e alunos juntos, no mesmo incremento, mas construiu turmas primeiro. Encerra a PEN11. Atualização em 29/11/2026: a construção dos alunos foi adiantada para a Iteração 9, e o aceite de RF03, RF06 e RF07 com o cliente aconteceu em 20/11/2026, junto com o de RF21 a RF24, no fluxo integrado (ata de 20/11)",
       "rfs": [
         "RF03",
         "RF06",
@@ -4136,7 +4202,7 @@ window.ESCOPO = {
     {
       "id": "DEC35",
       "data": "15/11/2026",
-      "texto": "Retirar um aluno de uma turma ou trocá-lo de turma é feito pela edição da ficha do aluno (RF22), porque a turma faz parte da ficha (RN23); o RF06 trata só da associação. A saída do aluno do projeto continua sendo a inativação (RF24), que preserva o histórico. Por isso a sugestão da Unidade 2 de criar um RF \"Remover aluno da turma\" não foi adotada. O novo critério do RF22 será confirmado com o cliente no teste de aceite da ficha do aluno, na Iteração 10",
+      "texto": "Retirar um aluno de uma turma ou trocá-lo de turma é feito pela edição da ficha do aluno (RF22), porque a turma faz parte da ficha (RN23); o RF06 trata só da associação. A saída do aluno do projeto continua sendo a inativação (RF24), que preserva o histórico. Por isso a sugestão da Unidade 2 de criar um RF \"Remover aluno da turma\" não foi adotada. O novo critério do RF22 foi mostrado e confirmado com a coordenação em 20/11/2026 (ata de 20/11)",
       "rfs": [
         "RF06",
         "RF22",
@@ -4144,20 +4210,37 @@ window.ESCOPO = {
       ],
       "fonte": "Decisão da equipe em 15/11/2026, issue #28",
       "links": []
+    },
+    {
+      "id": "DEC36",
+      "data": "25/11/2026",
+      "texto": "A foto 3x4 deixa de ser um documento à parte na ficha do aluno: o sistema pedia a foto duas vezes, como \"foto do aluno\" e como \"foto 3x4\". Fica só a foto do aluno, que sai na ficha impressa. Correção feita depois da validação de 20/11, sem mudar o que o cliente aprovou",
+      "rfs": [
+        "RF21",
+        "RF22",
+        "RF23"
+      ],
+      "fonte": "Decisão da equipe em 25/11/2026, código da Iteração 10",
+      "links": []
+    },
+    {
+      "id": "DEC37",
+      "data": "20/11/2026",
+      "texto": "Revisa a DEC28: a tela de gestão de coordenadores foi construída na Iteração 10. A conta criada pelo terminal (RN21) tem o perfil Root, e só ela cria contas de coordenador pela tela; um coordenador não acessa essa área. O terminal continua servindo para criar a conta Root e para trocar a senha dela. A tela foi mostrada e usada pela coordenação em 20/11/2026, quando foi criada a conta da Sandra",
+      "rfs": [
+        "RF01",
+        "RF02"
+      ],
+      "fonte": "ata de 20/11",
+      "links": [
+        {
+          "rotulo": "ata de 20/11",
+          "url": "historico/organizacao_e_planejamento/atas_reunioes/cliente/ata_reuniao_20_11.md"
+        }
+      ]
     }
   ],
   "pen": [
-    {
-      "id": "PEN10",
-      "texto": "Confirmar com o cliente se o acompanhamento previsto em OE2 e CP5 deve se restringir a frequência e medidas disciplinares, como premissa da equipe na DEC15. Não existe RF para registrar ou consultar informações escolares (notas, situação escolar de origem)",
-      "rfs": [
-        "RF26",
-        "RF27",
-        "RF28",
-        "RF29"
-      ],
-      "acao": "Aberta: confirmar com o cliente a premissa da equipe registrada na DEC15 e registrar a evidência da resposta; a alteração de OE2 e CP5 na solução proposta não constitui validação do cliente"
-    },
     {
       "id": "PEN12",
       "texto": "Definir o que a aprovação de uma solicitação de matrícula gera: reserva de vaga na turma, prazo para a confirmação presencial e documentos que ficam pendentes. Afeta só a matrícula online (pós-MVP); o cadastro definitivo continua sendo feito pelo RF21",
@@ -4190,17 +4273,28 @@ window.ESCOPO = {
         "RF28"
       ],
       "acao": "Aberta de propósito: o RF28 é pós-MVP (DEC03). Será resolvida com o cliente no detalhamento de frequência (CP5), depois da entrega do MVP; até lá não bloqueia nenhum requisito do MVP"
-    },
-    {
-      "id": "PEN23",
-      "texto": "Não há regra nem RF para reativar um aluno inativo (por exemplo, um aluno que volta ao projeto). A lacuna apareceu ao representar o ciclo de vida do aluno (seção 5.3)",
-      "rfs": [
-        "RF24"
-      ],
-      "acao": "Perguntar ao cliente se o aluno que volta é reativado ou cadastrado de novo"
     }
   ],
   "pen_enc": [
+    {
+      "id": "PEN23",
+      "texto": "Não há regra nem RF para reativar um aluno inativo (por exemplo, um aluno que volta ao projeto). A lacuna apareceu ao representar o ciclo de vida do aluno",
+      "rfs": [
+        "RF24"
+      ],
+      "acao": "Encerrada em 29/11/2026: perguntada em 20/11/2026, a coordenação disse não ter interesse em reativar alunos (ata de 20/11). Não será criado RF de reativação, e o RF24 não muda"
+    },
+    {
+      "id": "PEN10",
+      "texto": "Confirmar com o cliente se o acompanhamento previsto em OE2 e CP5 deve se restringir a frequência e medidas disciplinares, como premissa da equipe na DEC15",
+      "rfs": [
+        "RF26",
+        "RF27",
+        "RF28",
+        "RF29"
+      ],
+      "acao": "Encerrada em 29/11/2026: a coordenação confirmou a DEC15 em 20/11/2026: o CECP não acompanha o desempenho na escola de origem, e o acompanhamento fica na frequência e nas medidas disciplinares (ata de 20/11)"
+    },
     {
       "id": "PEN05",
       "texto": "Data da reunião de priorização (08/10 no texto, 09/10 nos arquivos)",
@@ -4321,7 +4415,7 @@ window.ESCOPO = {
         "RF23",
         "RF24"
       ],
-      "acao": "Encerrada em 14/11/2026: não houve gravação nem ata do detalhamento; o resultado foi validado pelo cliente no protótipo aprovado em 10/11 (confirmado pela equipe)"
+      "acao": "Encerrada em 14/11/2026: não houve gravação nem ata do detalhamento; o resultado foi validado pelo cliente no protótipo aprovado em 10/11 (confirmado pela equipe). O protótipo foi apresentado tela a tela, explicando o fluxo que a coordenação faria em cada uma"
     },
     {
       "id": "PEN18",
@@ -4357,7 +4451,7 @@ window.ESCOPO = {
   "its": [
     {
       "nome": "Iteração 0",
-      "periodo": "",
+      "periodo": "28/08/2026 - 19/09/2026",
       "foco": "Entrega unidade 1 (08/09)",
       "entregas": "Documento de visão versão 1.1 e git pages",
       "rfs": [],
@@ -4439,7 +4533,7 @@ window.ESCOPO = {
         "RF01",
         "RF02"
       ],
-      "situacao": "Concluída. RF00 a RF02 e RF13 a RF20 construídos; o cliente testou e aceitou RF00 a RF02 e RF13 a RF20 em 10/11 (ata)"
+      "situacao": "Concluída.\nConstruído: RF00 a RF02 (e RF13 a RF20, vindos da Iteração 6).\nTestado internamente: testes automatizados de autenticação e de conteúdo e eventos.\nAceito pelo cliente: RF00 a RF02 e RF13 a RF20 em 10/11, já no início da Iteração 8 (ata de 10/11).\nTransferido: nada"
     },
     {
       "nome": "Iteração 8",
@@ -4451,7 +4545,7 @@ window.ESCOPO = {
         "RF06",
         "RF07"
       ],
-      "situacao": "Concluída. Design do Usuário: o protótipo de turmas (RF03, RF06 e RF07) e de alunos (RF21 a RF24) foi aprovado pelo cliente em 10/11 (ata). Construção: RF03 e RF07 implementados, com testes automatizados; RF06 implementado em parte, pois a gravação do aluno depende do cadastro de alunos (RF21), que fica para a Iteração 10 (DEC33). Não há registro de reunião com o cliente em 12/11 ou 13/11. Ajustes de 15/11: imagem em tela cheia nos detalhes de conteúdo e de evento (RF15 e RF20, pedido do cliente em 10/11), menu de áreas em todas as telas da coordenação e correção do envio de mídias na edição de evento (RF18). Pendentes: teste de aceite com o cliente, inclusive dos ajustes de 15/11, e capacitação inicial da ONG, que passam para a Iteração 10"
+      "situacao": "Concluída em parte.\nDesign do Usuário: protótipo de turmas (RF03, RF06 e RF07) e de alunos (RF21 a RF24) aprovado em 10/11 (ata de 10/11).\nConstruído: RF03 e RF07; RF06 em parte, porque a gravação do aluno dependia do RF21 (DEC33). Ajustes de 15/11: imagem em tela cheia (RF15 e RF20, pedido de 10/11), menu da coordenação e correção da edição de evento (RF18).\nTestado internamente: testes automatizados de turmas.\nAceito pelo cliente: nada nas datas previstas (12/11 e 13/11).\nTransferido: teste de aceite de RF03, RF06 e RF07, reaprovação dos ajustes de 15/11 e capacitação da ONG; foram feitos em 20/11, na Iteração 9"
     },
     {
       "nome": "Iteração 9",
@@ -4459,7 +4553,7 @@ window.ESCOPO = {
       "foco": "Entrega da unidade 3 (17/11)\n\nConstrução: sem requisitos novos do MVP; a matrícula online (RF35, RF38 e RF39) é incremento pós-MVP e só entra se houver capacidade e validação do cliente (DEC03)",
       "entregas": "Nova versão do documento de visão 1.3; issues anteriores fechadas",
       "rfs": [],
-      "situacao": "Planejada"
+      "situacao": "Concluída, com mudança no plano. Unidade 3 entregue em 17/11.\nConstruído: RF21 a RF24 e conclusão do RF06, adiantados da Iteração 10.\nTestado internamente: testes automatizados de alunos e de turmas.\nAceito pelo cliente: o MVP completo em 20/11, sem pedidos de ajuste, incluindo o termo único e os ajustes de 15/11. O sistema rodava no computador da equipe, por um túnel (ata de 20/11).\nCapacitação: a coordenação criou uma turma e cadastrou uma aluna sozinha, na mesma reunião.\nTransferido: nada. A matrícula online não entrou, como previsto"
     },
     {
       "nome": "Iteração 10",
@@ -4472,7 +4566,7 @@ window.ESCOPO = {
         "RF23",
         "RF24"
       ],
-      "situacao": "Planejada"
+      "situacao": "Concluída, com mudança no plano: a validação já tinha sido feita em 20/11, e a iteração ficou para a implantação.\nConstruído: código integrado na `main` em 25/11 (PR #65); publicação em `sistema.centroesportivocecp.org` com HTTPS; correções de produção (issues #81 a #85 e #87, PRs #86 e #88); backup diário com cópia cifrada no Google Drive da ONG.\nTestado internamente: 517 testes automatizados; teste de carga em 25 e 26/11; testes de reinício e de desligamento (implantação).\nAceito pelo cliente: entrega do servidor na sede da ONG e dos acessos em 26/11, com orientações de uso (ata de 26/11).\nTransferido: o cadastro dos alunos ativos pela coordenação (DEC32) e o retorno de uso, que leva à fase 2, ficam para depois da entrega"
     },
     {
       "nome": "Iteração 11",
@@ -4480,10 +4574,10 @@ window.ESCOPO = {
       "foco": "Entrega da unidade 4 (01/12)\n\nTransição: correções a partir da validação de 26/11 ou 27/11, nova execução dos testes afetados e confirmação dos ajustes com o cliente por WhatsApp ou reunião curta; último deploy; finalização do projeto. A janela é curta (28/11 a 01/12): só entram correções, sem funcionalidade nova",
       "entregas": "Última versão do documento de visão 1.4; projeto entregue",
       "rfs": [],
-      "situacao": "Planejada"
+      "situacao": "Em andamento.\nCorreções: como o MVP foi validado em 20/11 sem pedidos de ajuste, a janela de correções prevista não precisou ser usada.\nBackup e HTTPS: a DEC31 os previa para esta iteração, mas foram feitos na Iteração 10 (implantação).\nFalta: documentação final e entrega da Unidade 4 em 01/12"
     }
   ],
   "cron_nota": "Critério de transição entre fases: as macrofases de Design, Construção e Transição do RAD só entram em foco a partir da Iteração 5, após a validação formal dos requisitos, priorização via matriz 4×4, definição do MVP e formalização do backlog/DoR/DoD na Entrega da Unidade 2 (13/10). Até lá, o esforço da equipe está inteiramente concentrado em Planejamento de Requisitos. O cronograma é uma previsão e que pode sofrer mudanças no decorrer do desenvolvimento para melhor adequação do projeto.",
-  "cron_data": "14/11/2026",
+  "cron_data": "29/11/2026",
   "alertas": []
 };
