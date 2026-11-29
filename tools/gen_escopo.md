@@ -31,7 +31,7 @@ O gerador também verifica se existe `visao/escopo/pdf/RFxx.pdf`, só para mostr
 ## Como atualizar (tarefas comuns)
 
 1. **Mudar o estado de um requisito** (por exemplo, validar): na ficha, altere a linha `Estado e versão` (valores: `Rascunho`, `Detalhado`, `Validado`, seguidos da versão) e acrescente uma linha na tabela `Histórico de mudanças` da própria ficha, citando a ata ou a decisão.
-2. **Atualizar o andamento**: na tabela `Andamento` da ficha, escreva o status começando por `Feito`, `Em Andamento` ou `Pendente`.
+2. **Atualizar o andamento**: na tabela `Andamento` da ficha, escreva o status começando por `Feito`, `Em Andamento`, `Parcial` ou `Pendente`. Registre a atualização no `Histórico de mudanças`, com data completa, a palavra `Andamento` na descrição e a fonte. Preserve as datas de eventos anteriores nas observações.
 3. **Registrar uma decisão**: acrescente uma linha na tabela de decisões de `decisoes.md` (ID, data, decisão, RFs afetados, fonte). Informe a data e a fonte (ata) para não gerar alerta.
 4. **Abrir uma pendência**: acrescente uma linha na tabela de pendências de `decisoes.md`, com os RFs afetados e o próximo passo.
 5. **Encerrar uma pendência**: mova a linha para `Pendências encerradas` e diga como foi resolvida. Não apague: o histórico é parte do escopo.
@@ -61,6 +61,12 @@ Antes de cada `mkdocs serve`, `build` ou `gh-deploy`, o hook `tools/mkdocs_hook.
 **Use `--livereload`.** Com o MkDocs 1.6.1 e o click 8.2 ou mais novo, o `mkdocs serve` sem essa opção inicia sem monitorar os arquivos: editar uma ficha não reconstrói o site e o painel fica com os dados antigos. Para conferir, a saída do serve deve mostrar a linha `Watching paths for changes: 'docs', 'mkdocs.yml'`. Outra saída é instalar `click<8.2`.
 
 O hook também acrescenta `?v=<hash>` à URL do `escopo.js`, do `painel.js` e do `painel.css`, para o navegador não usar uma cópia antiga em cache.
+
+## Leitura dos indicadores e datas
+
+O total do MVP soma as linhas principais de `Andamento` das fichas classificadas como MVP. Cada status que começa por `Feito` soma uma etapa concluída, sem peso por esforço ou valor. O ciclo de ajustes do cliente é exibido separadamente e não entra nesse total. A validação do requisito/protótipo, a implementação e o teste de aceite são dimensões distintas; o indicador não mede percentual de funcionalidades entregues ou aceitas.
+
+A referência por requisito é a maior data completa presente nas observações de `Andamento` (inclusive ajustes) ou nas linhas do histórico cuja descrição menciona `Andamento`. É o último registro datado, não uma confirmação de todas as etapas nessa data. Sem esse registro, o painel informa a ausência e mostra apenas a data da última versão da ficha, sem usá-la como atualização do andamento. Datas do build, do Git e de alterações de critérios não atualizam os estados. O resumo mostra as referências encontradas nas fichas do MVP; a coluna de situação do cronograma conserva a data declarada em seu cabeçalho. Os links de evidência são extraídos das próprias fontes.
 
 ## Se algo der errado
 
