@@ -21,7 +21,7 @@
       
       
       <link rel="icon" href="../../assets/images/favicon.png">
-      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.7">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
     
     
       
@@ -29,10 +29,10 @@
       
     
     
-      <link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+      <link rel="stylesheet" href="../../assets/stylesheets/main.57a0d79d.min.css">
       
         
-        <link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+        <link rel="stylesheet" href="../../assets/stylesheets/palette.fb2fffe2.min.css">
       
       
 
@@ -53,7 +53,7 @@
     
       <link rel="stylesheet" href="../../stylesheets/extra.css">
     
-      <link rel="stylesheet" href="../../assets/painel.css?v=bd4a8a4a">
+      <link rel="stylesheet" href="../../assets/painel.css?v=1a96313f">
     
     <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
     
@@ -3112,7 +3112,7 @@
 <p><strong>Por que alguns RFs ficaram com esforço alto.</strong> Na votação de 26/09/2026, as notas de esforço consideraram principalmente a tela de cada requisito. Ao montar a matriz final, em 30/10/2026, depois do detalhamento com o cliente de 21/10, a equipe reavaliou o esforço considerando todo o trabalho de um requisito pronto: persistência dos dados, validação das entradas, segurança e controle de acesso, testes automatizados e dependências de outros requisitos. Com isso, RF29, RF35 (com RF36 e RF37, depois incorporados a ele), RF38, RF39, RF41 e RF42, que pela média das notas (ET de 1,0 a 2,0) entrariam no MVP, passaram para esforço 3. A matrícula online (RF35 a RF42) recebe dados pessoais de crianças e adolescentes por um formulário público, o que exige validação e proteção dos dados exigidas pela LGPD, além do registro dos consentimentos com a versão vigente dos termos (<a href="../../painel/#PEN14">PEN14</a>), e só se completa com o cadastro do aluno (RF21, <a href="../../painel/#DEC18">DEC18</a>). O registro de medida disciplinar (RF29) ainda tem regras a definir com o cliente, como quem registra e o efeito sobre a matrícula (<a href="../../painel/#PEN13">PEN13</a>). A posição de cada RF na matriz e a diferença em relação ao ET estão na seção 5 da <a href="../priorizacao_geral_e_mvp/">comprovação de evidência</a>.</p>
 <p><strong>Viabilidade.</strong> As estimativas de esforço da matriz cobrem a implementação completa de cada requisito: interface, persistência, validação, segurança e testes automatizados. Pela escala da seção 10.2.1, os 18 RFs do MVP somam até cerca de 45 horas de implementação (15 RFs com esforço 1, até 2 horas cada, e 3 com esforço 2, até 5 horas cada). A capacidade da equipe é de cerca de 168 horas nas seis semanas de design e construção (Iterações 5 a 10): sete membros com cerca de 4 horas semanais cada. A implementação estimada ocupa cerca de um quarto dessa capacidade; o restante cobre prototipação, reuniões com o cliente, testes de aceite, documentação e correções. Por isso o MVP de 18 RFs cabe no prazo, enquanto os RFs de valor alto e esforço alto ficam para depois dele.</p>
 <h2 id="103-backlog-do-mvp-ordem-de-construcao-e-acompanhamento">10.3 Backlog do MVP: ordem de construção e acompanhamento</h2>
-<p>A ordem segue as dependências: nenhuma ação da coordenação funciona sem autenticação, e as consultas dependem de existir o que consultar. O estado vem da seção <em>Andamento</em> de cada ficha, atualizada em 14/11/2026 com a <a href="../organizacao_e_planejamento/atas_reunioes/cliente/ata_reuniao_10_11/">reunião de 10/11</a>. As issues de construção estão no GitHub, e nenhuma tem responsável atribuído até esta data.</p>
+<p>A ordem segue as dependências: nenhuma ação da coordenação funciona sem autenticação, e as consultas dependem de existir o que consultar. <strong>Situação vigente em 29/11/2026:</strong> a coluna "Estado em 29/11" vem da seção <em>Andamento</em> de cada ficha, revista nessa data. Os 18 RFs do MVP foram aceitos pelo cliente e estão na versão publicada em 25/11/2026 e entregue à ONG em 26/11/2026 (<a href="../../visao/contexto/12_implantacao/">implantação</a>). Não há bloqueio; falta registrar o resultado por critério dos testes de aceite (issue #73). <strong>Registro de 14/11/2026 (histórico):</strong> as colunas "Estado em 14/11" e "Pendência ou bloqueio em 14/11" mostram a situação na entrega da Unidade 3, com base na <a href="../organizacao_e_planejamento/atas_reunioes/cliente/ata_reuniao_10_11/">reunião de 10/11</a>. A coluna "Iteração prevista" é o plano; a "Iteração da construção" é onde o RF foi de fato construído. Os responsáveis são os da tabela "Lógica de execução do RAD" do <a href="../../cronograma/6_cronograma/">cronograma</a>.</p>
 <table>
 <thead>
 <tr>
@@ -3120,6 +3120,7 @@
 <th style="text-align: left;">RF</th>
 <th style="text-align: left;">Depende de</th>
 <th style="text-align: center;">Iteração prevista</th>
+<th style="text-align: center;">Iteração da construção</th>
 <th style="text-align: center;">Issue</th>
 <th style="text-align: left;">Responsável</th>
 <th style="text-align: left;">Estado em 14/11</th>
@@ -3133,8 +3134,9 @@
 <td style="text-align: left;"><a href="../../visao/escopo/requisitos/RF01/">RF01</a> Autenticar usuário</td>
 <td style="text-align: left;">—</td>
 <td style="text-align: center;">7</td>
+<td style="text-align: center;">7</td>
 <td style="text-align: center;"><a href="https://github.com/mdsreq-fga-unb/REQ-2026.2-T01-SigCecp/issues/48">#48</a></td>
-<td style="text-align: left;">não atribuído</td>
+<td style="text-align: left;">Rafael Melatti, com ajustes de Marcos Monteiro e Ana Paula Jardim</td>
 <td style="text-align: left;">Aceito pelo cliente em 10/11</td>
 <td style="text-align: left;">—</td>
 <td style="text-align: left;">Aceito pelo cliente em 10/11</td>
@@ -3144,8 +3146,9 @@
 <td style="text-align: left;"><a href="../../visao/escopo/requisitos/RF02/">RF02</a> Controlar acesso</td>
 <td style="text-align: left;">RF01</td>
 <td style="text-align: center;">7</td>
+<td style="text-align: center;">7</td>
 <td style="text-align: center;"><a href="https://github.com/mdsreq-fga-unb/REQ-2026.2-T01-SigCecp/issues/49">#49</a></td>
-<td style="text-align: left;">não atribuído</td>
+<td style="text-align: left;">Rafael Melatti, com ajustes de Marcos Monteiro e Ana Paula Jardim</td>
 <td style="text-align: left;">Aceito pelo cliente em 10/11</td>
 <td style="text-align: left;">—</td>
 <td style="text-align: left;">Aceito pelo cliente em 10/11</td>
@@ -3155,8 +3158,9 @@
 <td style="text-align: left;"><a href="../../visao/escopo/requisitos/RF00/">RF00</a> Encerrar sessão</td>
 <td style="text-align: left;">RF01</td>
 <td style="text-align: center;">7</td>
+<td style="text-align: center;">7</td>
 <td style="text-align: center;"><a href="https://github.com/mdsreq-fga-unb/REQ-2026.2-T01-SigCecp/issues/47">#47</a></td>
-<td style="text-align: left;">não atribuído</td>
+<td style="text-align: left;">Rafael Melatti, com ajustes de Marcos Monteiro e Ana Paula Jardim</td>
 <td style="text-align: left;">Aceito pelo cliente em 10/11</td>
 <td style="text-align: left;">—</td>
 <td style="text-align: left;">Aceito pelo cliente em 10/11</td>
@@ -3166,8 +3170,9 @@
 <td style="text-align: left;"><a href="../../visao/escopo/requisitos/RF13/">RF13</a> Publicar conteúdo institucional</td>
 <td style="text-align: left;">RF02</td>
 <td style="text-align: center;">5 e 6</td>
+<td style="text-align: center;">6 e 7</td>
 <td style="text-align: center;"><a href="https://github.com/mdsreq-fga-unb/REQ-2026.2-T01-SigCecp/issues/39">#39</a></td>
-<td style="text-align: left;">não atribuído</td>
+<td style="text-align: left;">Marcos Monteiro e Ana Paula Jardim, em par, com Renato Gameiro, Alexandre Henrique, Maria Eduarda e Enzo Costa</td>
 <td style="text-align: left;">Aceito pelo cliente em 10/11</td>
 <td style="text-align: left;">—</td>
 <td style="text-align: left;">Aceito pelo cliente em 10/11</td>
@@ -3177,8 +3182,9 @@
 <td style="text-align: left;"><a href="../../visao/escopo/requisitos/RF15/">RF15</a> Consultar conteúdo institucional</td>
 <td style="text-align: left;">RF13</td>
 <td style="text-align: center;">5 e 6</td>
+<td style="text-align: center;">6 e 7</td>
 <td style="text-align: center;"><a href="https://github.com/mdsreq-fga-unb/REQ-2026.2-T01-SigCecp/issues/41">#41</a></td>
-<td style="text-align: left;">não atribuído</td>
+<td style="text-align: left;">Marcos Monteiro e Ana Paula Jardim, em par, com Renato Gameiro, Alexandre Henrique, Maria Eduarda e Enzo Costa</td>
 <td style="text-align: left;">Aceito pelo cliente em 10/11</td>
 <td style="text-align: left;">—</td>
 <td style="text-align: left;">Aceito em 10/11; ajuste da imagem ampliada reaprovado em 20/11</td>
@@ -3188,8 +3194,9 @@
 <td style="text-align: left;"><a href="../../visao/escopo/requisitos/RF14/">RF14</a> Editar conteúdo institucional</td>
 <td style="text-align: left;">RF13</td>
 <td style="text-align: center;">5 e 6</td>
+<td style="text-align: center;">6 e 7</td>
 <td style="text-align: center;"><a href="https://github.com/mdsreq-fga-unb/REQ-2026.2-T01-SigCecp/issues/40">#40</a></td>
-<td style="text-align: left;">não atribuído</td>
+<td style="text-align: left;">Marcos Monteiro e Ana Paula Jardim, em par, com Renato Gameiro, Alexandre Henrique, Maria Eduarda e Enzo Costa</td>
 <td style="text-align: left;">Aceito pelo cliente em 10/11</td>
 <td style="text-align: left;">—</td>
 <td style="text-align: left;">Aceito pelo cliente em 10/11</td>
@@ -3199,8 +3206,9 @@
 <td style="text-align: left;"><a href="../../visao/escopo/requisitos/RF16/">RF16</a> Remover conteúdo institucional</td>
 <td style="text-align: left;">RF13</td>
 <td style="text-align: center;">5 e 6</td>
+<td style="text-align: center;">6 e 7</td>
 <td style="text-align: center;"><a href="https://github.com/mdsreq-fga-unb/REQ-2026.2-T01-SigCecp/issues/42">#42</a></td>
-<td style="text-align: left;">não atribuído</td>
+<td style="text-align: left;">Marcos Monteiro e Ana Paula Jardim, em par, com Renato Gameiro, Alexandre Henrique, Maria Eduarda e Enzo Costa</td>
 <td style="text-align: left;">Aceito pelo cliente em 10/11</td>
 <td style="text-align: left;">—</td>
 <td style="text-align: left;">Aceito pelo cliente em 10/11</td>
@@ -3210,8 +3218,9 @@
 <td style="text-align: left;"><a href="../../visao/escopo/requisitos/RF17/">RF17</a> Publicar evento</td>
 <td style="text-align: left;">RF02</td>
 <td style="text-align: center;">5 e 6</td>
+<td style="text-align: center;">6 e 7</td>
 <td style="text-align: center;"><a href="https://github.com/mdsreq-fga-unb/REQ-2026.2-T01-SigCecp/issues/43">#43</a></td>
-<td style="text-align: left;">não atribuído</td>
+<td style="text-align: left;">Marcos Monteiro e Ana Paula Jardim, em par, com Renato Gameiro, Alexandre Henrique, Maria Eduarda e Enzo Costa</td>
 <td style="text-align: left;">Aceito pelo cliente em 10/11</td>
 <td style="text-align: left;">—</td>
 <td style="text-align: left;">Aceito pelo cliente em 10/11</td>
@@ -3221,8 +3230,9 @@
 <td style="text-align: left;"><a href="../../visao/escopo/requisitos/RF20/">RF20</a> Consultar eventos</td>
 <td style="text-align: left;">RF17</td>
 <td style="text-align: center;">5 e 6</td>
+<td style="text-align: center;">6 e 7</td>
 <td style="text-align: center;"><a href="https://github.com/mdsreq-fga-unb/REQ-2026.2-T01-SigCecp/issues/46">#46</a></td>
-<td style="text-align: left;">não atribuído</td>
+<td style="text-align: left;">Marcos Monteiro e Ana Paula Jardim, em par, com Renato Gameiro, Alexandre Henrique, Maria Eduarda e Enzo Costa</td>
 <td style="text-align: left;">Aceito pelo cliente em 10/11</td>
 <td style="text-align: left;">—</td>
 <td style="text-align: left;">Aceito em 10/11; ajuste da imagem ampliada reaprovado em 20/11</td>
@@ -3232,8 +3242,9 @@
 <td style="text-align: left;"><a href="../../visao/escopo/requisitos/RF18/">RF18</a> Editar evento</td>
 <td style="text-align: left;">RF17</td>
 <td style="text-align: center;">5 e 6</td>
+<td style="text-align: center;">6 e 7</td>
 <td style="text-align: center;"><a href="https://github.com/mdsreq-fga-unb/REQ-2026.2-T01-SigCecp/issues/44">#44</a></td>
-<td style="text-align: left;">não atribuído</td>
+<td style="text-align: left;">Marcos Monteiro e Ana Paula Jardim, em par, com Renato Gameiro, Alexandre Henrique, Maria Eduarda e Enzo Costa</td>
 <td style="text-align: left;">Aceito pelo cliente em 10/11</td>
 <td style="text-align: left;">—</td>
 <td style="text-align: left;">Aceito pelo cliente em 10/11</td>
@@ -3243,8 +3254,9 @@
 <td style="text-align: left;"><a href="../../visao/escopo/requisitos/RF19/">RF19</a> Remover evento</td>
 <td style="text-align: left;">RF17</td>
 <td style="text-align: center;">5 e 6</td>
+<td style="text-align: center;">6 e 7</td>
 <td style="text-align: center;"><a href="https://github.com/mdsreq-fga-unb/REQ-2026.2-T01-SigCecp/issues/45">#45</a></td>
-<td style="text-align: left;">não atribuído</td>
+<td style="text-align: left;">Marcos Monteiro e Ana Paula Jardim, em par, com Renato Gameiro, Alexandre Henrique, Maria Eduarda e Enzo Costa</td>
 <td style="text-align: left;">Aceito pelo cliente em 10/11</td>
 <td style="text-align: left;">—</td>
 <td style="text-align: left;">Aceito pelo cliente em 10/11</td>
@@ -3254,8 +3266,9 @@
 <td style="text-align: left;"><a href="../../visao/escopo/requisitos/RF03/">RF03</a> Cadastrar turma</td>
 <td style="text-align: left;">RF02</td>
 <td style="text-align: center;">8</td>
+<td style="text-align: center;">8</td>
 <td style="text-align: center;"><a href="https://github.com/mdsreq-fga-unb/REQ-2026.2-T01-SigCecp/issues/50">#50</a></td>
-<td style="text-align: left;">não atribuído</td>
+<td style="text-align: left;">Marcos Monteiro e Ana Paula Jardim, em par, com Renato Gameiro, Alexandre Henrique, Maria Eduarda e Enzo Costa</td>
 <td style="text-align: left;">Construído na Iteração 8; teste de aceite pendente</td>
 <td style="text-align: left;">—</td>
 <td style="text-align: left;">Aceito pelo cliente em 20/11 (<a href="../organizacao_e_planejamento/atas_reunioes/cliente/ata_reuniao_20_11/">ata</a>)</td>
@@ -3265,8 +3278,9 @@
 <td style="text-align: left;"><a href="../../visao/escopo/requisitos/RF21/">RF21</a> Cadastrar aluno</td>
 <td style="text-align: left;">RF02, RF03</td>
 <td style="text-align: center;">10</td>
+<td style="text-align: center;">9</td>
 <td style="text-align: center;"><a href="https://github.com/mdsreq-fga-unb/REQ-2026.2-T01-SigCecp/issues/53">#53</a></td>
-<td style="text-align: left;">não atribuído</td>
+<td style="text-align: left;">Rafael Melatti (construção) e Marcos Monteiro (correções e testes)</td>
 <td style="text-align: left;">Protótipo aprovado; construção pendente</td>
 <td style="text-align: left;">—</td>
 <td style="text-align: left;">Aceito pelo cliente em 20/11 (<a href="../organizacao_e_planejamento/atas_reunioes/cliente/ata_reuniao_20_11/">ata</a>)</td>
@@ -3276,8 +3290,9 @@
 <td style="text-align: left;"><a href="../../visao/escopo/requisitos/RF06/">RF06</a> Associar aluno à turma</td>
 <td style="text-align: left;">RF03, RF21</td>
 <td style="text-align: center;">8</td>
+<td style="text-align: center;">8 (em parte) e 9</td>
 <td style="text-align: center;"><a href="https://github.com/mdsreq-fga-unb/REQ-2026.2-T01-SigCecp/issues/51">#51</a></td>
-<td style="text-align: left;">não atribuído</td>
+<td style="text-align: left;">Marcos Monteiro e Ana Paula Jardim, em par, com Renato Gameiro, Alexandre Henrique, Maria Eduarda e Enzo Costa</td>
 <td style="text-align: left;">Construído em parte na Iteração 8 (tela pronta; gravação depende de RF21)</td>
 <td style="text-align: left;">Termina junto com RF21 (<a href="../../painel/#DEC33">DEC33</a>)</td>
 <td style="text-align: left;">Aceito pelo cliente em 20/11 (<a href="../organizacao_e_planejamento/atas_reunioes/cliente/ata_reuniao_20_11/">ata</a>)</td>
@@ -3287,8 +3302,9 @@
 <td style="text-align: left;"><a href="../../visao/escopo/requisitos/RF07/">RF07</a> Consultar alunos de uma turma</td>
 <td style="text-align: left;">RF06</td>
 <td style="text-align: center;">8</td>
+<td style="text-align: center;">8</td>
 <td style="text-align: center;"><a href="https://github.com/mdsreq-fga-unb/REQ-2026.2-T01-SigCecp/issues/52">#52</a></td>
-<td style="text-align: left;">não atribuído</td>
+<td style="text-align: left;">Marcos Monteiro e Ana Paula Jardim, em par, com Renato Gameiro, Alexandre Henrique, Maria Eduarda e Enzo Costa</td>
 <td style="text-align: left;">Construído na Iteração 8; teste de aceite pendente</td>
 <td style="text-align: left;">—</td>
 <td style="text-align: left;">Aceito pelo cliente em 20/11 (<a href="../organizacao_e_planejamento/atas_reunioes/cliente/ata_reuniao_20_11/">ata</a>)</td>
@@ -3298,8 +3314,9 @@
 <td style="text-align: left;"><a href="../../visao/escopo/requisitos/RF23/">RF23</a> Consultar ficha do aluno</td>
 <td style="text-align: left;">RF21</td>
 <td style="text-align: center;">10</td>
+<td style="text-align: center;">9</td>
 <td style="text-align: center;"><a href="https://github.com/mdsreq-fga-unb/REQ-2026.2-T01-SigCecp/issues/55">#55</a></td>
-<td style="text-align: left;">não atribuído</td>
+<td style="text-align: left;">Rafael Melatti (construção) e Marcos Monteiro (correções e testes)</td>
 <td style="text-align: left;">Protótipo aprovado; construção pendente</td>
 <td style="text-align: left;">—</td>
 <td style="text-align: left;">Aceito pelo cliente em 20/11 (<a href="../organizacao_e_planejamento/atas_reunioes/cliente/ata_reuniao_20_11/">ata</a>)</td>
@@ -3309,8 +3326,9 @@
 <td style="text-align: left;"><a href="../../visao/escopo/requisitos/RF22/">RF22</a> Editar aluno</td>
 <td style="text-align: left;">RF21</td>
 <td style="text-align: center;">10</td>
+<td style="text-align: center;">9</td>
 <td style="text-align: center;"><a href="https://github.com/mdsreq-fga-unb/REQ-2026.2-T01-SigCecp/issues/54">#54</a></td>
-<td style="text-align: left;">não atribuído</td>
+<td style="text-align: left;">Rafael Melatti (construção) e Marcos Monteiro (correções e testes)</td>
 <td style="text-align: left;">Protótipo aprovado; construção pendente</td>
 <td style="text-align: left;">—</td>
 <td style="text-align: left;">Aceito pelo cliente em 20/11 (<a href="../organizacao_e_planejamento/atas_reunioes/cliente/ata_reuniao_20_11/">ata</a>)</td>
@@ -3320,15 +3338,16 @@
 <td style="text-align: left;"><a href="../../visao/escopo/requisitos/RF24/">RF24</a> Inativar aluno</td>
 <td style="text-align: left;">RF21</td>
 <td style="text-align: center;">10</td>
+<td style="text-align: center;">9</td>
 <td style="text-align: center;"><a href="https://github.com/mdsreq-fga-unb/REQ-2026.2-T01-SigCecp/issues/56">#56</a></td>
-<td style="text-align: left;">não atribuído</td>
+<td style="text-align: left;">Rafael Melatti (construção) e Marcos Monteiro (correções e testes)</td>
 <td style="text-align: left;">Protótipo aprovado; construção pendente</td>
 <td style="text-align: left;">—</td>
 <td style="text-align: left;">Aceito pelo cliente em 20/11 (<a href="../organizacao_e_planejamento/atas_reunioes/cliente/ata_reuniao_20_11/">ata</a>)</td>
 </tr>
 </tbody>
 </table>
-<p><strong>Ordem de turmas e alunos:</strong> RF06 e RF07 dependem de aluno cadastrado (RF21). Turmas foram construídas na Iteração 8 e alunos ficam para a Iteração 10; o RF06 só termina junto com o RF21, e até lá as turmas usam alunos de exemplo (<a href="../../painel/#DEC33">DEC33</a>). O conflito entre CP3 e a autenticação deixou de bloquear: as duas partes foram construídas e aceitas juntas em 10/11. <strong>Em 29/11:</strong> a construção dos alunos foi adiantada para a Iteração 9, e os sete RFs de turmas e alunos foram aceitos juntos em 20/11.</p>
+<p><strong>Ordem de turmas e alunos:</strong> RF06 e RF07 dependem de aluno cadastrado (RF21). <strong>Situação vigente (29/11/2026):</strong> a construção dos alunos foi adiantada para a Iteração 9, o RF06 foi concluído junto com o RF21, e os sete RFs de turmas e alunos foram aceitos juntos em 20/11 (<a href="../../painel/#DEC33">DEC33</a>). <strong>Registro original (14/11/2026):</strong> turmas foram construídas na Iteração 8 e alunos ficam para a Iteração 10; o RF06 só termina junto com o RF21, e até lá as turmas usam alunos de exemplo. O conflito entre CP3 e a autenticação deixou de bloquear: as duas partes foram construídas e aceitas juntas em 10/11.</p>
 <h2 id="104-dependencias-dos-itens-pos-mvp">10.4 Dependências dos itens pós-MVP</h2>
 <table>
 <thead>
@@ -3483,6 +3502,13 @@
 <td style="text-align: left;"><a href="https://github.com/montmarcos">Marcos Monteiro</a></td>
 <td style="text-align: left;"></td>
 </tr>
+<tr>
+<td style="text-align: left;">1.6</td>
+<td style="text-align: left;">29/11/2026</td>
+<td style="text-align: left;">Issue #74: texto da seção 10.3 separa a situação vigente (29/11) do registro de 14/11; nova coluna "Iteração da construção"; responsáveis conforme o cronograma; ordem de turmas e alunos com a situação vigente primeiro</td>
+<td style="text-align: left;"><a href="https://github.com/enzocostaj">Enzo Costa</a></td>
+<td style="text-align: left;"></td>
+</tr>
 </tbody>
 </table></div>
 
@@ -3540,14 +3566,14 @@
     
       
       
-      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.tabs", "navigation.sections", "navigation.expand", "navigation.top", "search.highlight", "content.code.copy", "content.code.annotate"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.tabs", "navigation.sections", "navigation.expand", "navigation.top", "search.highlight", "content.code.copy", "content.code.annotate"], "search": "../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
     
     
-      <script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+      <script src="../../assets/javascripts/bundle.a5f9d56c.min.js"></script>
       
-        <script src="../../assets/escopo.js?v=7e7058be"></script>
+        <script src="../../assets/escopo.js?v=4856fe6d"></script>
       
-        <script src="../../assets/painel.js?v=d91f95ac"></script>
+        <script src="../../assets/painel.js?v=684a71bb"></script>
       
     
   </body>

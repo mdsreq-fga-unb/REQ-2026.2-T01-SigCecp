@@ -17,7 +17,7 @@
       
       
       <link rel="icon" href="../../../../assets/images/favicon.png">
-      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.7">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
     
     
       
@@ -25,10 +25,10 @@
       
     
     
-      <link rel="stylesheet" href="../../../../assets/stylesheets/main.ec1eaa64.min.css">
+      <link rel="stylesheet" href="../../../../assets/stylesheets/main.57a0d79d.min.css">
       
         
-        <link rel="stylesheet" href="../../../../assets/stylesheets/palette.ab4e12ef.min.css">
+        <link rel="stylesheet" href="../../../../assets/stylesheets/palette.fb2fffe2.min.css">
       
       
 
@@ -49,7 +49,7 @@
     
       <link rel="stylesheet" href="../../../../stylesheets/extra.css">
     
-      <link rel="stylesheet" href="../../../../assets/painel.css?v=bd4a8a4a">
+      <link rel="stylesheet" href="../../../../assets/painel.css?v=1a96313f">
     
     <script>__md_scope=new URL("../../../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
     
@@ -2314,7 +2314,7 @@
 <tbody>
 <tr>
 <td style="text-align: left;"><strong>Estado e versão</strong></td>
-<td style="text-align: left;">Validado, v1.1</td>
+<td style="text-align: left;">Validado, v1.2</td>
 </tr>
 <tr>
 <td style="text-align: left;"><strong>CP de origem</strong></td>
@@ -2338,7 +2338,7 @@
 </tr>
 <tr>
 <td style="text-align: left;"><strong>Pré-condições</strong></td>
-<td style="text-align: left;">Usuário previamente cadastrado ou usuário administrador padrão</td>
+<td style="text-align: left;">Conta criada pelo terminal (Root) ou pela tela de coordenadores (<a href="../../../../painel/#DEC37">DEC37</a>)</td>
 </tr>
 <tr>
 <td style="text-align: left;"><strong>Processamento</strong></td>
@@ -2350,7 +2350,7 @@
 </tr>
 <tr>
 <td style="text-align: left;"><strong>Regras de negócio</strong></td>
-<td style="text-align: left;"><a href="../../../../painel/#RN19">RN19</a>: não há autocadastro; a tela de login não oferece opção de cadastro.<br><a href="../../../../painel/#RN20">RN20</a>: existe um único nível de acesso (coordenador).<br><a href="../../../../painel/#RN21">RN21</a>: o acesso inicial é feito por um usuário administrador padrão, entregue ao responsável do projeto, que repassa aos demais.</td>
+<td style="text-align: left;"><a href="../../../../painel/#RN19">RN19</a>: não há autocadastro; a tela de login não oferece opção de cadastro.<br><a href="../../../../painel/#RN20">RN20</a>: existe um único nível de acesso às funcionalidades da coordenação; desde a <a href="../../../../painel/#DEC37">DEC37</a>, a conta Root também cria as contas de coordenador pela tela.<br><a href="../../../../painel/#RN21">RN21</a>: o acesso inicial é feito por um usuário administrador padrão (a conta Root), entregue ao responsável do projeto, que cria as contas dos demais pela tela.</td>
 </tr>
 <tr>
 <td style="text-align: left;"><strong>RNFs aplicáveis</strong></td>
@@ -2358,11 +2358,11 @@
 </tr>
 <tr>
 <td style="text-align: left;"><strong>Critérios de aceitação</strong></td>
-<td style="text-align: left;">1. Dados usuário e senha válidos, quando o coordenador se autentica, então o sistema libera a área de coordenação.<br>2. Dadas credenciais inválidas, quando tenta autenticar, então o sistema nega o acesso e informa o erro.<br>3. Dada a tela de login, então ela não apresenta opção de cadastro.</td>
+<td style="text-align: left;">1. Dados usuário e senha válidos, quando o coordenador se autentica, então o sistema libera a área de coordenação.<br>2. Dadas credenciais inválidas, quando tenta autenticar, então o sistema nega o acesso e informa o erro.<br>3. Dada a tela de login, então ela não apresenta opção de cadastro. <br>4. Dadas cinco tentativas seguidas com senha errada, quando tenta autenticar de novo, então o sistema bloqueia a conta por 15 minutos, mesmo que a senha certa seja digitada.</td>
 </tr>
 <tr>
 <td style="text-align: left;"><strong>Origem e decisões</strong></td>
-<td style="text-align: left;">Protótipo aprovado pelo cliente em 10/11/2026; o retorno das demais pessoas do CECP também foi positivo<br>Testado e aceito pelo cliente em 10/11/2026</td>
+<td style="text-align: left;">Protótipo aprovado pelo cliente em 10/11/2026; o retorno das demais pessoas do CECP também foi positivo<br>Testado e aceito pelo cliente em 10/11/2026<br>Conta Root, criação de coordenador pela tela e bloqueio por tentativas demonstrados ao cliente em 20/11/2026 (<a href="../../../../historico/organizacao_e_planejamento/atas_reunioes/cliente/ata_reuniao_20_11/">ata de 20/11</a>, <a href="../../../../painel/#DEC37">DEC37</a>)</td>
 </tr>
 </tbody>
 </table>
@@ -2394,7 +2394,7 @@
 <tr>
 <td style="text-align: left;">Construção: implementação</td>
 <td style="text-align: left;">Feito</td>
-<td style="text-align: left;"></td>
+<td style="text-align: left;">Testes automatizados de login em <code>tests/auth</code>; versão final integrada na <code>main</code> pelo PR #65 em 25/11/2026</td>
 </tr>
 <tr>
 <td style="text-align: left;">Teste de aceite</td>
@@ -2431,6 +2431,18 @@
 <td style="text-align: left;">14/11/2026</td>
 <td style="text-align: left;">Estado passa a Validado: protótipo aprovado e funcionalidade aceita pelo cliente; formato do usuário corrigido para CECP, como no protótipo</td>
 <td style="text-align: left;"><a href="../../../../historico/organizacao_e_planejamento/atas_reunioes/cliente/ata_reuniao_10_11/">ata de 10/11</a></td>
+</tr>
+<tr>
+<td style="text-align: left;">—</td>
+<td style="text-align: left;">29/11/2026</td>
+<td style="text-align: left;">Andamento atualizado: evidência da implementação (testes em <code>tests/auth</code>) e versão final integrada na <code>main</code> pelo PR #65, publicada em 25/11/2026 e entregue à ONG em 26/11/2026</td>
+<td style="text-align: left;"><a href="../../../contexto/12_implantacao/">implantação</a>, <a href="../../../../historico/organizacao_e_planejamento/atas_reunioes/cliente/ata_reuniao_26_11/">ata de 26/11</a></td>
+</tr>
+<tr>
+<td style="text-align: left;">1.2</td>
+<td style="text-align: left;">29/11/2026</td>
+<td style="text-align: left;">Conta Root e contas de coordenador criadas pela tela (<a href="../../../../painel/#DEC37">DEC37</a>); critério 4: bloqueio por 15 minutos depois de cinco senhas erradas, comportamento já implementado e demonstrado ao cliente</td>
+<td style="text-align: left;"><a href="../../../../historico/organizacao_e_planejamento/atas_reunioes/cliente/ata_reuniao_20_11/">ata de 20/11</a></td>
 </tr>
 </tbody>
 </table></div>
@@ -2489,14 +2501,14 @@
     
       
       
-      <script id="__config" type="application/json">{"annotate": null, "base": "../../../..", "features": ["navigation.tabs", "navigation.sections", "navigation.expand", "navigation.top", "search.highlight", "content.code.copy", "content.code.annotate"], "search": "../../../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+      <script id="__config" type="application/json">{"annotate": null, "base": "../../../..", "features": ["navigation.tabs", "navigation.sections", "navigation.expand", "navigation.top", "search.highlight", "content.code.copy", "content.code.annotate"], "search": "../../../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
     
     
-      <script src="../../../../assets/javascripts/bundle.d7400e89.min.js"></script>
+      <script src="../../../../assets/javascripts/bundle.a5f9d56c.min.js"></script>
       
-        <script src="../../../../assets/escopo.js?v=7e7058be"></script>
+        <script src="../../../../assets/escopo.js?v=4856fe6d"></script>
       
-        <script src="../../../../assets/painel.js?v=d91f95ac"></script>
+        <script src="../../../../assets/painel.js?v=684a71bb"></script>
       
     
   </body>

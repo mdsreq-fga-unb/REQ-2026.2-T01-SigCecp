@@ -69,11 +69,16 @@
   }
 
   function referenciaMvp() {
-    const datas = [...new Set(Object.values(RF).filter((r) => r.entrega === 'MVP').map((r) => r.andamento_data))];
-    datas.sort((a, b) => a.split('/').reverse().join('').localeCompare(b.split('/').reverse().join('')));
-    return 'Referência dos registros de andamento do MVP: ' + datas.filter(Boolean).join(' e ') +
-      (datas.includes('') ? ' (há itens sem data comprovada)' : '') +
-      '. São registros históricos; o estado posterior a essas datas não está comprovado neste painel.';
+    const mvp = Object.entries(RF).filter(([, r]) => r.entrega === 'MVP');
+    const chave = (d) => d.split('/').reverse().join('');
+    const datas = [...new Set(mvp.map(([, r]) => r.andamento_data).filter(Boolean))].sort((a, b) => chave(a).localeCompare(chave(b)));
+    const ultima = datas[datas.length - 1];
+    if (!ultima) return 'As fichas do MVP ainda não têm data de atualização do andamento.';
+    const anteriores = mvp.filter(([, r]) => r.andamento_data !== ultima).map(([cod]) => cod);
+    return 'Situação do MVP atualizada em ' + ultima + ': ' +
+      (anteriores.length ? 'as fichas ' + anteriores.join(', ') + ' têm último registro anterior a essa data. '
+        : 'as ' + mvp.length + ' fichas foram revistas nessa data. ') +
+      'É a data do último registro de andamento nas fichas; o que acontecer depois dela só aparece aqui quando for registrado.';
   }
 
   // Botão em forma de pílula, usado para ligar um item a outro
@@ -136,16 +141,24 @@
   /* ================= 4. Resumo da Home ================= */
 
   function renderResumo(alvo) {
-    const it = D.its.find(emAndamento);
+    // Iteração cujo período inclui hoje; depois do fim do cronograma, a última iteração
+    const atual = D.its.find(emAndamento);
+    const it = atual || D.its[D.its.length - 1];
+    const comPend = Object.values(RF).filter((r) => r.lacunas.length);
+    const posMvp = comPend.filter((r) => r.entrega !== 'MVP').length;
     alvo.innerHTML =
       '<p><b id="pr-a"></b> <span id="pr-b"></span></p>' +
-      '<p>' + barraProgresso('accent-color:#c1121f') + '. ' + comPendencias() +
-      ' requisitos com pendências e ' + D.alertas.length +
-      ' alertas no <a href="painel/">painel do escopo</a>.</p>' +
+      '<p>' + barraProgresso('accent-color:#c1121f') + '.</p>' +
+      '<p>' + D.pen.length + ' pendências abertas, em ' + comPend.length + ' requisitos' +
+      (comPend.length && posMvp === comPend.length ? ' (todos pós-MVP)' : posMvp ? ' (' + posMvp + ' pós-MVP)' : '') +
+      '. ' + D.alertas.length + ' alertas de consistência: os alertas verificam só regras automáticas do <a href="painel/">painel do escopo</a> e não substituem a lista de pendências.</p>' +
       '<p>' + esc(referenciaMvp()) + '</p><p>O indicador soma etapas de preparação e construção; não representa percentual de funcionalidades entregues, aceitas ou de valor validado. <a href="painel/#indicador">Entenda o cálculo e consulte as evidências</a>.</p>';
     // textContent: o texto vem das fontes e não deve ser interpretado como HTML
-    alvo.querySelector('#pr-a').textContent = it ? 'Janela prevista no cronograma: ' + it.nome + ' (' + it.periodo + ')' : 'Fora das datas previstas no cronograma';
-    alvo.querySelector('#pr-b').textContent = it ? it.foco.replace(/\s+/g, ' ').slice(0, 240) : '';
+    const resumo = (txt) => { const t = txt.replace(/\s+/g, ' ').trim(); return t.length > 300 ? t.slice(0, 300) + '…' : t; };
+    alvo.querySelector('#pr-a').textContent = it ? (atual ? 'Iteração atual no calendário: ' : 'Última iteração do cronograma: ') + it.nome + ' (' + it.periodo + ').' : '';
+    alvo.querySelector('#pr-b').textContent = !it ? '' : it.situacao
+      ? 'Situação registrada em ' + D.cron_data + ': ' + resumo(it.situacao)
+      : 'Plano (ainda sem situação registrada): ' + resumo(it.foco);
   }
 
   /* ================= 5. Painel: estrutura ================= */
@@ -349,8 +362,8 @@
   /* ---- Cronograma ---- */
   function viewCronograma() {
     const caixa = el('div');
-    caixa.append(el('p', 'pn-leg', 'Planejamento e registros históricos. A coluna de situação da fonte tem referência em ' + esc(D.cron_data) +
-      '; há observações posteriores com suas próprias datas. A janela do calendário não comprova execução. <a href="' + urlFonte('cronograma/6_cronograma.md') + '">Abrir cronograma completo e versionamento</a>.'));
+    caixa.append(el('p', 'pn-leg', 'Plano e situação de cada iteração. A situação vigente foi registrada em ' + esc(D.cron_data) +
+      '; a situação registrada na entrega da Unidade 3 está preservada e tem link no cronograma completo. A janela do calendário não comprova execução. <a href="' + urlFonte('cronograma/6_cronograma.md') + '">Abrir cronograma completo e versionamento</a>.'));
     if (D.cron_nota) caixa.append(el('p', 'pn-vazio', esc(D.cron_nota)));
     D.its.forEach((it) => {
       const concluida = /^Concluída/.test(it.situacao || '');
@@ -363,7 +376,7 @@
         (it.entregas ? '<p><b>Entrega:</b> ' + esc(it.entregas) + '</p>' : '') +
         (it.situacao ? '<p><b>Situação registrada na fonte:</b> ' + esc(it.situacao) + '</p>' : ''),
         atual ? 'hoje' : '');
-      acrescentarChipsRF(c, it.rfs);
+      if (it.rfs.length) c.append(el('small', 'pn-vazio', 'RFs previstos no plano: '));      acrescentarChipsRF(c, it.rfs);
       caixa.append(c);
     });
     return caixa;
@@ -371,8 +384,13 @@
 
   /* ---- Alertas de consistência ---- */
   function viewAlertas() {
-    if (!D.alertas.length) return el('p', 'pn-vazio', 'Nenhuma inconsistência encontrada.');
     const caixa = el('div');
+    caixa.append(el('p', 'pn-leg', 'Os alertas verificam só 4 regras de consistência: regra de negócio citada que não existe, RF do MVP fora do cronograma, RF pós-MVP agendado em uma iteração e decisão sem data ou fonte. ' +
+      'Eles não mostram as pendências abertas (' + D.pen.length + ', na aba Decisões e pendências) nem as observações das fichas, como o resultado por critério do teste de aceite ainda não registrado.'));
+    if (!D.alertas.length) {
+      caixa.append(el('p', 'pn-vazio', 'Nenhum alerta nessas 4 regras.'));
+      return caixa;
+    }
     caixa.append(el('p', 'pn-vazio', 'Gerados automaticamente a cada build. Corrija na fonte (ficha, decisões ou cronograma) e o alerta some.'));
     D.alertas.forEach((a) => {
       const c = cartao(null, '<h4>' + esc(a.tipo) + '</h4><p>' + esc(a.texto) + '</p>');
@@ -453,7 +471,7 @@
       r.pens.forEach((id) => bloco.append(chip(id, '', () => ir('dec', 'pen-' + id))));
     }
 
-    bloco.append(el('h5', '', 'Iteração'));
+    bloco.append(el('h5', '', 'Iteração prevista no cronograma'));
     r.its.forEach((nome) => bloco.append(chip(nome, '', () => ir('cron', idIteracao(nome)))));
     if (!r.its.length) bloco.append(el('span', 'pn-vazio', 'Fora do cronograma atual.'));
     return bloco;

@@ -21,7 +21,7 @@
       
       
       <link rel="icon" href="../../../assets/images/favicon.png">
-      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.7">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
     
     
       
@@ -29,10 +29,10 @@
       
     
     
-      <link rel="stylesheet" href="../../../assets/stylesheets/main.ec1eaa64.min.css">
+      <link rel="stylesheet" href="../../../assets/stylesheets/main.57a0d79d.min.css">
       
         
-        <link rel="stylesheet" href="../../../assets/stylesheets/palette.ab4e12ef.min.css">
+        <link rel="stylesheet" href="../../../assets/stylesheets/palette.fb2fffe2.min.css">
       
       
 
@@ -53,7 +53,7 @@
     
       <link rel="stylesheet" href="../../../stylesheets/extra.css">
     
-      <link rel="stylesheet" href="../../../assets/painel.css?v=bd4a8a4a">
+      <link rel="stylesheet" href="../../../assets/painel.css?v=1a96313f">
     
     <script>__md_scope=new URL("../../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
     
@@ -2384,76 +2384,76 @@
 <p>Os vínculos de cada requisito com regras de negócio, RNFs, decisões e pendências estão nas fichas e no <a href="../../../painel/">painel do escopo</a>; esta página mostra a cadeia completa, do objetivo até o RNF. Quando a ficha de um RF muda, a matriz abaixo é atualizada junto.</p>
 <h2 id="81-matriz-sintese-de-rastreabilidade">8.1 Matriz-síntese de rastreabilidade</h2>
 <p>A matriz apresenta a rastreabilidade entre os Objetivos Específicos (OE), as Características do Produto (CP), os Requisitos Funcionais (RF) e os Requisitos Não Funcionais (RNF), conforme a <a href="../2_solucao_proposta/#23-caracteristicas-de-produto-mapeadas-com-os-objetivos-especificos-do-produto">tabela 2.3</a> e o campo <em>RNFs aplicáveis</em> de cada ficha. RF36, RF37 e RF40 foram incorporados ao RF35 (<a href="../../../painel/#DEC16">DEC16</a>), e RNF04 e RNF05 foram retirados (<a href="../../../painel/#DEC17">DEC17</a>).</p>
-<div class="highlight"><pre><span></span><code>OE1
- ├- CP4
- │    ├- RF21 - RNF01, RNF03, RNF11, RNF12, RNF13
- │    ├- RF22 - RNF03, RNF06, RNF10, RNF11, RNF12, RNF13
- │    ├- RF23 - RNF01, RNF06, RNF11, RNF13
- │    ├- RF24 - RNF03, RNF10, RNF11, RNF13
- │    └- RF25 - RNF03, RNF10, RNF11, RNF13
+<div class="highlight"><pre><span></span><code>OE1 (atendido em parte no MVP)
+ ├- CP4 (parcial)
+ │    ├- RF21 [MVP] - RNF01, RNF03, RNF11, RNF12, RNF13
+ │    ├- RF22 [MVP] - RNF03, RNF06, RNF10, RNF11, RNF12, RNF13
+ │    ├- RF23 [MVP] - RNF01, RNF06, RNF11, RNF13
+ │    ├- RF24 [MVP] - RNF03, RNF10, RNF11, RNF13
+ │    └- RF25 [pós-MVP] - RNF03, RNF10, RNF11, RNF13
  │
- ├- CP1
- │    ├- RF06 - RNF03, RNF06, RNF11
- │    └- RF07 - RNF01, RNF06, RNF11
+ ├- CP1 (parcial)
+ │    ├- RF06 [MVP] - RNF03, RNF06, RNF11
+ │    └- RF07 [MVP] - RNF01, RNF06, RNF11
  │
- └- CP7
-      ├- RF35 - RNF01, RNF02, RNF03, RNF09, RNF13
-      ├- RF38 - RNF03, RNF10, RNF13
-      ├- RF39 - RNF03, RNF10, RNF13
-      ├- RF41 - RNF03, RNF06
-      └- RF42 - RNF03, RNF10, RNF11, RNF13
+ └- CP7 (pós-MVP)
+      ├- RF35 [pós-MVP] - RNF01, RNF02, RNF03, RNF09, RNF13
+      ├- RF38 [pós-MVP] - RNF03, RNF10, RNF13
+      ├- RF39 [pós-MVP] - RNF03, RNF10, RNF13
+      ├- RF41 [pós-MVP] - RNF03, RNF06
+      └- RF42 [pós-MVP] - RNF03, RNF10, RNF11, RNF13
 
 
-OE2
- ├- CP1
- │    ├- RF03 - RNF01, RNF03, RNF06, RNF11
- │    ├- RF04 - RNF03, RNF06, RNF10, RNF11
- │    └- RF05 - RNF03, RNF10, RNF11
+OE2 (não atendido no MVP)
+ ├- CP1 (parcial)
+ │    ├- RF03 [MVP] - RNF01, RNF03, RNF06, RNF11
+ │    ├- RF04 [pós-MVP] - RNF03, RNF06, RNF10, RNF11
+ │    └- RF05 [pós-MVP] - RNF03, RNF10, RNF11
  │
- └- CP5
-      ├- RF26 - RNF01, RNF03, RNF06, RNF11, RNF13
-      ├- RF27 - RNF01, RNF06, RNF11, RNF13
-      └- RF28 - RNF03, RNF06, RNF11, RNF13
+ └- CP5 (pós-MVP)
+      ├- RF26 [pós-MVP] - RNF01, RNF03, RNF06, RNF11, RNF13
+      ├- RF27 [pós-MVP] - RNF01, RNF06, RNF11, RNF13
+      └- RF28 [pós-MVP] - RNF03, RNF06, RNF11, RNF13
 
 
-OE3
- └- CP5
-      └- RF29 - RNF03, RNF10, RNF11, RNF13
+OE3 (não atendido no MVP)
+ └- CP5 (pós-MVP)
+      └- RF29 [pós-MVP] - RNF03, RNF10, RNF11, RNF13
 
 
-OE4
- ├- CP3
- │    ├- RF13 - RNF01, RNF02, RNF07, RNF09
- │    ├- RF14 - RNF01, RNF02, RNF07, RNF09, RNF10
- │    ├- RF15 - RNF02, RNF07, RNF09
- │    ├- RF16 - RNF02, RNF07, RNF09, RNF10
- │    ├- RF17 - RNF01, RNF02, RNF07, RNF09
- │    ├- RF18 - RNF01, RNF02, RNF07, RNF09, RNF10
- │    ├- RF19 - RNF02, RNF07, RNF09, RNF10
- │    └- RF20 - RNF02, RNF07, RNF09
+OE4 (atendido em parte no MVP)
+ ├- CP3 (MVP)
+ │    ├- RF13 [MVP] - RNF01, RNF02, RNF07, RNF09
+ │    ├- RF14 [MVP] - RNF01, RNF02, RNF07, RNF09, RNF10
+ │    ├- RF15 [MVP] - RNF02, RNF07, RNF09
+ │    ├- RF16 [MVP] - RNF02, RNF07, RNF09, RNF10
+ │    ├- RF17 [MVP] - RNF01, RNF02, RNF07, RNF09
+ │    ├- RF18 [MVP] - RNF01, RNF02, RNF07, RNF09, RNF10
+ │    ├- RF19 [MVP] - RNF02, RNF07, RNF09, RNF10
+ │    └- RF20 [MVP] - RNF02, RNF07, RNF09
  │
- └- CP6
-      ├- RF30 - RNF01, RNF03, RNF11, RNF13
-      ├- RF31 - RNF01, RNF06, RNF11, RNF13
-      ├- RF32 - RNF03, RNF11, RNF13
-      ├- RF33 - RNF03, RNF11, RNF13
-      └- RF34 - RNF01, RNF06, RNF10, RNF11, RNF13
+ └- CP6 (pós-MVP)
+      ├- RF30 [pós-MVP] - RNF01, RNF03, RNF11, RNF13
+      ├- RF31 [pós-MVP] - RNF01, RNF06, RNF11, RNF13
+      ├- RF32 [pós-MVP] - RNF03, RNF11, RNF13
+      ├- RF33 [pós-MVP] - RNF03, RNF11, RNF13
+      └- RF34 [pós-MVP] - RNF01, RNF06, RNF10, RNF11, RNF13
 
 
-OE5
- └- CP2
-      ├- RF08 - RNF03, RNF10, RNF11, RNF13
-      ├- RF09 - RNF03, RNF06, RNF10, RNF11, RNF13
-      ├- RF10 - RNF03, RNF10, RNF11, RNF13
-      ├- RF11 - RNF03, RNF06, RNF10, RNF11, RNF13
-      └- RF12 - RNF06, RNF11, RNF13
+OE5 (não atendido no MVP)
+ └- CP2 (pós-MVP)
+      ├- RF08 [pós-MVP] - RNF03, RNF10, RNF11, RNF13
+      ├- RF09 [pós-MVP] - RNF03, RNF06, RNF10, RNF11, RNF13
+      ├- RF10 [pós-MVP] - RNF03, RNF10, RNF11, RNF13
+      ├- RF11 [pós-MVP] - RNF03, RNF06, RNF10, RNF11, RNF13
+      └- RF12 [pós-MVP] - RNF06, RNF11, RNF13
 
 
 Transversal
- └- Acesso
-      ├- RF01 - RNF11, RNF12, RNF13
-      ├- RF02 - RNF11, RNF13, RNF08
-      └- RF00 - RNF11, RNF13
+ └- Acesso (MVP)
+      ├- RF01 [MVP] - RNF11, RNF12, RNF13
+      ├- RF02 [MVP] - RNF11, RNF13, RNF08
+      └- RF00 [MVP] - RNF11, RNF13
 </code></pre></div>
 <h2 id="82-grafo-de-rastreabilidade">8.2 Grafo de rastreabilidade</h2>
 <p>O grafo abaixo representa a cadeia de rastreabilidade do CECP — do problema central até cada Requisito Funcional — com a situação de cada item por cor, conforme o <em>Andamento</em> das fichas em 15/11/2026. Passe o mouse em um nó para ver a descrição.</p>
@@ -2800,14 +2800,14 @@ Transversal
     
       
       
-      <script id="__config" type="application/json">{"annotate": null, "base": "../../..", "features": ["navigation.tabs", "navigation.sections", "navigation.expand", "navigation.top", "search.highlight", "content.code.copy", "content.code.annotate"], "search": "../../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+      <script id="__config" type="application/json">{"annotate": null, "base": "../../..", "features": ["navigation.tabs", "navigation.sections", "navigation.expand", "navigation.top", "search.highlight", "content.code.copy", "content.code.annotate"], "search": "../../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
     
     
-      <script src="../../../assets/javascripts/bundle.d7400e89.min.js"></script>
+      <script src="../../../assets/javascripts/bundle.a5f9d56c.min.js"></script>
       
-        <script src="../../../assets/escopo.js?v=7e7058be"></script>
+        <script src="../../../assets/escopo.js?v=4856fe6d"></script>
       
-        <script src="../../../assets/painel.js?v=d91f95ac"></script>
+        <script src="../../../assets/painel.js?v=684a71bb"></script>
       
     
   </body>

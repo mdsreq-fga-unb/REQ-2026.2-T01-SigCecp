@@ -17,7 +17,7 @@
       
       
       <link rel="icon" href="../../../../assets/images/favicon.png">
-      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.7">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
     
     
       
@@ -25,10 +25,10 @@
       
     
     
-      <link rel="stylesheet" href="../../../../assets/stylesheets/main.ec1eaa64.min.css">
+      <link rel="stylesheet" href="../../../../assets/stylesheets/main.57a0d79d.min.css">
       
         
-        <link rel="stylesheet" href="../../../../assets/stylesheets/palette.ab4e12ef.min.css">
+        <link rel="stylesheet" href="../../../../assets/stylesheets/palette.fb2fffe2.min.css">
       
       
 
@@ -49,7 +49,7 @@
     
       <link rel="stylesheet" href="../../../../stylesheets/extra.css">
     
-      <link rel="stylesheet" href="../../../../assets/painel.css?v=bd4a8a4a">
+      <link rel="stylesheet" href="../../../../assets/painel.css?v=1a96313f">
     
     <script>__md_scope=new URL("../../../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
     
@@ -2314,7 +2314,7 @@
 <tbody>
 <tr>
 <td style="text-align: left;"><strong>Estado e versão</strong></td>
-<td style="text-align: left;">Validado, v1.2</td>
+<td style="text-align: left;">Validado, v1.3</td>
 </tr>
 <tr>
 <td style="text-align: left;"><strong>CP de origem</strong></td>
@@ -2322,11 +2322,11 @@
 </tr>
 <tr>
 <td style="text-align: left;"><strong>Declaração</strong></td>
-<td style="text-align: left;">O sistema deve disponibilizar as funcionalidades administrativas exclusivamente para usuários autenticados com perfil de coordenador.</td>
+<td style="text-align: left;">O sistema deve disponibilizar as funcionalidades administrativas exclusivamente para usuários autenticados; a gestão das contas de coordenador é exclusiva do perfil Root (<a href="../../../../painel/#DEC37">DEC37</a>).</td>
 </tr>
 <tr>
 <td style="text-align: left;"><strong>Ator principal</strong></td>
-<td style="text-align: left;">Sistema (aplica o perfil de coordenador)</td>
+<td style="text-align: left;">Sistema (aplica o perfil do usuário: Coordenador ou Root)</td>
 </tr>
 <tr>
 <td style="text-align: left;"><strong>Valor de negócio (MoSCoW)</strong></td>
@@ -2342,7 +2342,7 @@
 </tr>
 <tr>
 <td style="text-align: left;"><strong>Processamento</strong></td>
-<td style="text-align: left;">Verifica se há sessão autenticada com perfil de coordenador; se houver, libera a funcionalidade; caso contrário, nega a requisição</td>
+<td style="text-align: left;">Verifica se há sessão autenticada; se houver, libera a funcionalidade; na gestão de coordenadores, exige também o perfil Root; caso contrário, nega a requisição</td>
 </tr>
 <tr>
 <td style="text-align: left;"><strong>Saídas</strong></td>
@@ -2350,7 +2350,7 @@
 </tr>
 <tr>
 <td style="text-align: left;"><strong>Regras de negócio</strong></td>
-<td style="text-align: left;"><a href="../../../../painel/#RN20">RN20</a>: existe um único nível de acesso (coordenador).</td>
+<td style="text-align: left;"><a href="../../../../painel/#RN20">RN20</a>: existe um único nível de acesso às funcionalidades da coordenação; desde a <a href="../../../../painel/#DEC37">DEC37</a>, a conta Root também cria as contas de coordenador pela tela.</td>
 </tr>
 <tr>
 <td style="text-align: left;"><strong>RNFs aplicáveis</strong></td>
@@ -2358,7 +2358,7 @@
 </tr>
 <tr>
 <td style="text-align: left;"><strong>Critérios de aceitação</strong></td>
-<td style="text-align: left;">Dado um usuário autenticado com perfil de coordenador, quando acessa uma funcionalidade administrativa, então o sistema a libera.<br>Dada uma requisição sem autenticação ou sem o perfil de coordenador, quando tenta acessar uma funcionalidade administrativa, então o sistema nega o acesso.</td>
+<td style="text-align: left;">Dado um usuário autenticado com perfil de coordenador, quando acessa uma funcionalidade administrativa, então o sistema a libera.<br>Dada uma requisição sem autenticação ou sem o perfil de coordenador, quando tenta acessar uma funcionalidade administrativa, então o sistema nega o acesso.<br>Dado um usuário com perfil Coordenador, quando tenta acessar a gestão de coordenadores, então o sistema nega o acesso; só o perfil Root a acessa.</td>
 </tr>
 <tr>
 <td style="text-align: left;"><strong>Origem e decisões</strong></td>
@@ -2394,7 +2394,7 @@
 <tr>
 <td style="text-align: left;">Construção: implementação</td>
 <td style="text-align: left;">Feito</td>
-<td style="text-align: left;"></td>
+<td style="text-align: left;">Testes automatizados em <code>tests/auth</code> (rotas da coordenação recusam acesso sem login); versão final integrada na <code>main</code> pelo PR #65 em 25/11/2026</td>
 </tr>
 <tr>
 <td style="text-align: left;">Teste de aceite</td>
@@ -2437,6 +2437,18 @@
 <td style="text-align: left;">15/11/2026</td>
 <td style="text-align: left;">Justificativa de o controle de acesso ser um requisito separado da autenticação</td>
 <td style="text-align: left;">issue #28</td>
+</tr>
+<tr>
+<td style="text-align: left;">—</td>
+<td style="text-align: left;">29/11/2026</td>
+<td style="text-align: left;">Andamento atualizado: evidência da implementação (testes em <code>tests/auth</code>) e versão final integrada na <code>main</code> pelo PR #65, publicada em 25/11/2026 e entregue à ONG em 26/11/2026</td>
+<td style="text-align: left;"><a href="../../../contexto/12_implantacao/">implantação</a>, <a href="../../../../historico/organizacao_e_planejamento/atas_reunioes/cliente/ata_reuniao_26_11/">ata de 26/11</a></td>
+</tr>
+<tr>
+<td style="text-align: left;">1.3</td>
+<td style="text-align: left;">29/11/2026</td>
+<td style="text-align: left;">Perfil Root: a gestão das contas de coordenador é exclusiva dele (<a href="../../../../painel/#DEC37">DEC37</a>); declaração, ator, processamento, RN20 e critério 3 ajustados</td>
+<td style="text-align: left;"><a href="../../../../historico/organizacao_e_planejamento/atas_reunioes/cliente/ata_reuniao_20_11/">ata de 20/11</a></td>
 </tr>
 </tbody>
 </table></div>
@@ -2495,14 +2507,14 @@
     
       
       
-      <script id="__config" type="application/json">{"annotate": null, "base": "../../../..", "features": ["navigation.tabs", "navigation.sections", "navigation.expand", "navigation.top", "search.highlight", "content.code.copy", "content.code.annotate"], "search": "../../../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+      <script id="__config" type="application/json">{"annotate": null, "base": "../../../..", "features": ["navigation.tabs", "navigation.sections", "navigation.expand", "navigation.top", "search.highlight", "content.code.copy", "content.code.annotate"], "search": "../../../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
     
     
-      <script src="../../../../assets/javascripts/bundle.d7400e89.min.js"></script>
+      <script src="../../../../assets/javascripts/bundle.a5f9d56c.min.js"></script>
       
-        <script src="../../../../assets/escopo.js?v=7e7058be"></script>
+        <script src="../../../../assets/escopo.js?v=4856fe6d"></script>
       
-        <script src="../../../../assets/painel.js?v=d91f95ac"></script>
+        <script src="../../../../assets/painel.js?v=684a71bb"></script>
       
     
   </body>
