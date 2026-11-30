@@ -1,4 +1,3 @@
-
 # 9 DoR e DoD
 
 Esta seção é a **fonte única** dos dois acordos. A [seção 7.3](7_interacao_equipe_e_cliente.md#73-processo-de-validacao) explica em que momento do fluxo cada um é aplicado, sem repetir os critérios.
@@ -12,7 +11,9 @@ O **Definition of Ready (DoR)** é o conjunto de critérios que um requisito dev
 | 1 | O requisito está claro e detalhado o suficiente para ser construído | A ficha está em estado *Detalhado* ou *Validado*, sem campos "(a detalhar)" nem marcas [PENDENTE], com entradas, regras de negócio e critérios de aceitação em Dado/Quando/Então, e sem pendência aberta no painel. Ser um requisito de produto não basta: ele também precisa ser inequívoco, completo, viável e verificável (ISO/IEC/IEEE 29148). |
 | 2 | O protótipo foi aprovado pelo cliente | Ata ou gravação da avaliação com a aprovação do cliente, citada na linha *Design do usuário* do *Andamento* da ficha. |
 | 3 | O requisito cabe na capacidade efetiva da iteração | Na reunião de planejamento, cada membro informa as horas que tem disponíveis na iteração. A soma das estimativas dos itens selecionados, incluindo este, não ultrapassa essa capacidade, já descontadas as demais atividades da disciplina. |
-| 4 | Nenhuma dependência bloqueia o requisito | Os requisitos de que ele depende (ver *Dependências* no [backlog](../../historico/10_backlog_produto.md)) estão concluídos ou entram antes na mesma iteração. |
+| 4 | Nenhuma dependência bloqueia o requisito | Os requisitos de que ele depende (ver *Dependências* no [backlog](../../historico/10_backlog_produto.md)) estão concluídos ou entram antes na mesma iteração. Quando requisitos dependentes forem construídos na mesma iteração, a equipe registra a ordem de implementação e os resultados mínimos que precisam estar disponíveis antes do início de cada etapa. |
+
+A aplicação do DoR deve ocorrer durante o planejamento, antes do início da construção. Para cada iteração, a equipe deve registrar as horas disponíveis informadas individualmente pelos integrantes e comparar a capacidade resultante com as estimativas dos requisitos selecionados. Quando requisitos dependentes forem construídos juntos, devem ser definidos e registrados a ordem de implementação e os resultados necessários para que um requisito não comece sem as condições fornecidas pelo anterior.
 
 ## 9.2 Definition of Done (DoD)
 
@@ -20,16 +21,16 @@ O **Definition of Done (DoD)** é o conjunto de critérios para que um requisito
 
 | # | Critério | Como verificar |
 |---|---|---|
-| 1 | Testes automatizados cobrem o backend | O relatório de cobertura gerado no CI (por exemplo, pytest-cov) mostra cobertura de linhas ≥ 80% no código do backend. Medida separada: 100% dos testes passam. |
+| 1 | Testes automatizados cobrem o backend | O relatório de cobertura gerado no CI (por exemplo, pytest-cov) mostra cobertura de linhas ≥ 80% no código do backend. A aprovação da suíte de testes é verificada separadamente. |
 | 2 | Testes e verificação de estilo rodam no CI | O GitHub Actions executa testes e linters em cada PR, e o PR só é integrado com a execução aprovada. |
 | 3 | Os critérios de aceitação da ficha foram executados e aprovados | Cada critério é executado no ambiente de homologação. O resultado (aprovado ou reprovado, data e responsável) é registrado na linha *Teste de aceite* do *Andamento* da ficha, com link para a evidência. |
 | 4 | O código foi revisado | O PR foi aprovado por ao menos um membro além do autor. |
 | 5 | O código segue os padrões da equipe | Python: ruff check sem erros (regras padrão do Ruff: subconjunto do pycodestyle E4, E7, E9 e Pyflakes F, que detectam erros de sintaxe, imports não usados ou inválidos, variáveis indefinidas ou não usadas e comparações incorretas). HTML, CSS e JavaScript: linter e formatador definidos pela equipe (por exemplo, ESLint e Prettier). |
-| 6 | A funcionalidade está documentada | A forma de uso está descrita na documentação do produto. |
-
-Cada verificação do DoR e do DoD é registrada aqui, por incremento, com evidência. Um critério sem evidência é marcado como tal, e não como cumprido. Só se indica cumprimento integral do DoD quando todos os critérios e suas evidências estão disponíveis. Quando houver exceção, ela deve ser registrada e seu tratamento justificado.
+| 6 | A funcionalidade está documentada | A documentação deve contemplar tanto os aspectos técnicos necessários à manutenção quanto as orientações de uso da funcionalidade destinadas aos usuários, incluindo a coordenação do CECP. |
 
 ## 9.3 Aplicação registrada
+
+Cada verificação do DoR e do DoD é registrada aqui, por incremento, com evidência. Um critério sem evidência é marcado como tal, e não como cumprido. Só se indica cumprimento integral do DoD quando todos os critérios e suas evidências estão disponíveis. Quando houver exceção, ela deve ser registrada e seu tratamento justificado.
 
 ### DoR: conteúdo institucional e eventos (RF13 a RF20)
 
@@ -37,12 +38,12 @@ Verificação feita a partir das evidências publicadas até 14/11/2026. A const
 
 | # | Critério | Situação | Evidência |
 |---|---|---|---|
-| 1 | Claro e detalhado | Cumprido para RF13 a RF16, RF19 e RF20. Para RF17 e RF18, cumprido depois do encerramento da [PEN01](../../painel.md#PEN01). | Fichas em estado *Validado*; [detalhamento de 21/10](../../historico/detalhamento_iteracao5.md); [DEC27](../../painel.md#DEC27). |
+| 1 | Claro e detalhado | Em parte: cumprido para RF13 a RF16, RF19 e RF20. Para RF17 e RF18, o detalhamento foi concluído depois do encerramento da [PEN01](../../painel.md#PEN01). | Fichas em estado *Validado*; [detalhamento de 21/10](../../historico/detalhamento_iteracao5.md); [DEC27](../../painel.md#DEC27). |
 | 2 | Protótipo aprovado | Cumprido | [Ata 30/10](../../historico/organizacao_e_planejamento/atas_reunioes/cliente/ata_reuniao_30_10.md), [design do usuário](../../historico/designUser_iteracao5.md). |
-| 3 | Cabe na capacidade | Cumprido. Capacidade: cerca de 28 horas por semana (sete membros, cerca de 4 horas cada). Estimativa: RF13 a RF20 têm esforço 1 na matriz, até 2 horas cada, no total até 16 horas; somados à autenticação construída junto (RF00 a RF02, até 6 horas), chegam a até 22 horas. As horas restantes cobrem protótipos, reuniões e documentação. Verificação registrada depois da construção, com a capacidade média da equipe, e não com as horas informadas em cada planejamento. | [Backlog, seção 10.2.3](../../historico/10_backlog_produto.md#1023-justificativa-da-matriz-e-viabilidade-do-mvp). |
-| 4 | Sem dependência bloqueante | **Não cumprido para as ações da coordenação** (RF13, RF14, RF16 a RF19): elas exigem coordenador autenticado, mas RF01 e RF02 estão previstos só para a Iteração 7. RF15 e RF20 (consulta pública) não têm esse bloqueio. | Pré-condições das fichas; [cronograma](../../cronograma/6_cronograma.md). |
+| 3 | Cabe na capacidade | Em parte: a estimativa total foi de até 22 horas, considerando RF13 a RF20 e a autenticação construída junto (RF00 a RF02). A capacidade foi estimada em cerca de 28 horas por semana (sete membros, cerca de 4 horas cada). A verificação foi retrospectiva, baseada na capacidade média da equipe, e não em horas individuais registradas no planejamento. | [Backlog, seção 10.2.3](../../historico/10_backlog_produto.md#1023-justificativa-da-matriz-e-viabilidade-do-mvp). |
+| 4 | Sem dependência bloqueante | Em parte: RF13, RF14 e RF16 a RF19 exigem coordenador autenticado, mas RF01 e RF02 estavam previstos somente para a Iteração 7. RF15 e RF20 (consulta pública) não tinham esse bloqueio. | Pré-condições das fichas; [cronograma](../../cronograma/6_cronograma.md). |
 
-A dependência do critério 4 foi tratada construindo a autenticação (RF00 a RF02) junto com CP3.
+A dependência do critério 4 foi tratada durante a execução, com a construção da autenticação (RF00 a RF02) junto com CP3. Entretanto, não foi localizada evidência de que a ordem de implementação exigida pela regra atual tenha sido previamente definida e registrada no planejamento. Portanto, a execução conjunta não comprova o atendimento ao requisito de planejamento preventivo.
 
 ### DoD: acesso, conteúdo institucional e eventos (RF00 a RF02, RF13 a RF20)
 
@@ -50,14 +51,14 @@ Verificação feita a partir das evidências publicadas até 14/11/2026. Nesta i
 
 | # | Critério | Situação | Evidência |
 |---|---|---|---|
-| 1 | Testes automatizados cobrem o backend | Cumprido: 289 testes passaram e houve 7 erros esperados. | [PR #63](https://github.com/mdsreq-fga-unb/REQ-2026.2-T01-SigCecp/pull/63/checks) / [Execução CI](https://github.com/mdsreq-fga-unb/REQ-2026.2-T01-SigCecp/actions/runs/43797081941). |
-| 2 | Testes e linters rodam no CI | Cumprido: suíte de testes e verificação PEP 8 executadas e aprovadas no GitHub Actions. | [PR #63](https://github.com/mdsreq-fga-unb/REQ-2026.2-T01-SigCecp/pull/63/checks) / [Execução CI](https://github.com/mdsreq-fga-unb/REQ-2026.2-T01-SigCecp/actions/runs/43797081941). |
+| 1 | Testes automatizados cobrem o backend | Não cumprido: a medição da cobertura do backend na versão do PR #63 (commit `fce8ec2`) foi de 74%, abaixo do mínimo de 80%. A quantidade de testes aprovados não substitui a medição de cobertura. | [PR #63 — verificações](https://github.com/mdsreq-fga-unb/REQ-2026.2-T01-SigCecp/pull/63/checks). |
+| 2 | Testes e linters rodam no CI | Cumprido: suíte de testes e verificação PEP 8 executadas e aprovadas no GitHub Actions. | [PR #63 — verificações](https://github.com/mdsreq-fga-unb/REQ-2026.2-T01-SigCecp/pull/63/checks) / [Execução CI](https://github.com/mdsreq-fga-unb/REQ-2026.2-T01-SigCecp/actions/runs/43797081941). |
 | 3 | Critérios de aceitação executados e aprovados | Cumprido (atualizado em 30/11/2026). Executados com o cliente em 10/11; o resultado de cada critério está registrado nas fichas. **Alcance do aceite de 10/11:** os comportamentos da seção 4 da ata, na versão daquele dia (RF00 a RF02 e RF13 a RF20). A expansão da imagem ao clicar (RF15 e RF20), pedida em 10/11 e construída em 15/11, ficou fora desse aceite e foi aprovada em 20/11. Critérios não mostrados ao cliente aparecem nas fichas como verificados só pelos testes. Testes da versão entregue (commit `f212829`) reexecutados em 30/11/2026: 523 passaram e 4 são falhas esperadas. | [Ata 10/11](../../historico/organizacao_e_planejamento/atas_reunioes/cliente/ata_reuniao_10_11.md), seção 4; [ata 20/11](../../historico/organizacao_e_planejamento/atas_reunioes/cliente/ata_reuniao_20_11.md); seção *Resultado por critério* das fichas, por exemplo [RF13](../escopo/requisitos/RF13.md#resultado-por-criterio). |
 | 4 | Código revisado | Cumprido: PR revisado e aprovado por [Alexandre](https://github.com/El-flipante), [Enzo](https://github.com/enzocostaj) e [Marcos](https://github.com/MontMarcos). Também foi produzido em pair programming com [Ana Paula](https://github.com/beibeharry). | [PR #63](https://github.com/mdsreq-fga-unb/REQ-2026.2-T01-SigCecp/pull/63). |
-| 5 | Padrões de código | Cumprido: linter PEP 8 (ruff) aprovado sem erros na pipeline do PR. | [Execução CI](https://github.com/mdsreq-fga-unb/REQ-2026.2-T01-SigCecp/actions/runs/43797081941). |
-| 6 | Funcionalidade documentada | Cumprido: configuração, rotas e regras de autenticação (seção 13), eventos (seções 6 a 8) e conteúdo institucional (seção 14) descritas. | Seções 6–8, 13 e 14 do `read.me` na branch `iteração_oito`. |
+| 5 | Padrões de código | Cumprido: linter PEP 8 (Ruff) aprovado sem erros na pipeline do PR. | [Execução CI](https://github.com/mdsreq-fga-unb/REQ-2026.2-T01-SigCecp/actions/runs/43797081941). |
+| 6 | Funcionalidade documentada | Em parte: configuração, rotas e regras de autenticação (seção 13), eventos (seções 6 a 8) e conteúdo institucional (seção 14) estão descritos tecnicamente, mas não há evidência suficiente de documentação de uso destinada à coordenação. | Seções 6–8, 13 e 14 do `read.me` na branch `iteração_oito`. |
 
-**Pendências para fechar o DoD desta entrega:** relatório de cobertura, execução do CI, aprovação do PR, saída dos linters e link da documentação de uso.
+**Pendências para fechar o DoD desta entrega:** elevar a cobertura do backend ao mínimo de 80% e disponibilizar documentação de uso destinada à coordenação.
 
 ### DoR: turmas (RF03, RF06 e RF07)
 
@@ -67,10 +68,10 @@ Verificação feita em 14/11/2026, depois da construção da Iteração 8. Como 
 |---|---|---|---|
 | 1 | Claro e detalhado | Cumprido. As pendências desses RFs foram encerradas pela [DEC23](../../painel.md#DEC23), pela [DEC24](../../painel.md#DEC24) e pela [DEC33](../../painel.md#DEC33). | Fichas em estado *Validado*. |
 | 2 | Protótipo aprovado | Cumprido | [Ata 10/11](../../historico/organizacao_e_planejamento/atas_reunioes/cliente/ata_reuniao_10_11.md). |
-| 3 | Cabe na capacidade | Cumprido. Capacidade: cerca de 28 horas na Iteração 8 (sete membros, cerca de 4 horas cada). Estimativa: RF03 tem esforço 2 na matriz (até 5 horas) e RF06 e RF07 têm esforço 1 (até 2 horas cada), no total até 9 horas. As horas restantes cobrem o protótipo de turmas e alunos, reuniões e documentação. Verificação registrada depois da construção, com a capacidade média da equipe, e não com as horas informadas no planejamento. | [Backlog, seção 10.2.3](../../historico/10_backlog_produto.md#1023-justificativa-da-matriz-e-viabilidade-do-mvp). |
-| 4 | Sem dependência bloqueante | Cumprido para RF03. **Não cumprido para RF06**, que depende do cadastro de alunos (RF21), previsto para a Iteração 10, nem para RF07, que depende do RF06. | [Backlog](../../historico/10_backlog_produto.md), seção 10.3. |
+| 3 | Cabe na capacidade | Em parte: a estimativa foi de até 9 horas (RF03 com esforço 2, até 5 horas; RF06 e RF07 com esforço 1, até 2 horas cada). A capacidade foi estimada em cerca de 28 horas na Iteração 8 (sete membros, cerca de 4 horas cada). A verificação foi retrospectiva, baseada na capacidade média da equipe, e não em horas individuais registradas no planejamento. | [Backlog, seção 10.2.3](../../historico/10_backlog_produto.md#1023-justificativa-da-matriz-e-viabilidade-do-mvp). |
+| 4 | Sem dependência bloqueante | Em parte: RF03 não tinha dependência bloqueante. RF06 dependia do cadastro de alunos (RF21), previsto para a Iteração 10, e RF07 dependia do RF06. | [Backlog](../../historico/10_backlog_produto.md), seção 10.3. |
 
-A dependência do critério 4 foi tratada assim: RF03 e RF07 foram concluídos com alunos de exemplo, e o RF06 só termina junto com o RF21 ([DEC33](../../painel.md#DEC33)).
+A dependência do critério 4 foi viabilizada durante a execução: RF03 e RF07 foram concluídos com alunos de exemplo, e o RF06 só termina junto com o RF21 ([DEC33](../../painel.md#DEC33)). Essa solução permitiu avançar na implementação, mas não comprova que a ordem de implementação tenha sido planejada e registrada previamente, conforme exige a regra atual.
 
 ### DoD: turmas (RF03, RF06 e RF07)
 
@@ -78,14 +79,14 @@ Verificação feita em 14/11/2026, antes da validação com o cliente, como prev
 
 | # | Critério | Situação | Evidência |
 |---|---|---|---|
-| 1 | Testes automatizados cobrem o backend | **Em parte:** há testes automatizados de turmas, e toda a suíte passa; a cobertura de linhas não foi medida. | [PR #63](https://github.com/mdsreq-fga-unb/REQ-2026.2-T01-SigCecp/pull/63/checks) / [Execução CI](https://github.com/mdsreq-fga-unb/REQ-2026.2-T01-SigCecp/actions/runs/43797081941). |
-| 2 | Testes e linters rodam no CI | Cumprido: suíte de testes e verificação PEP 8 executadas e aprovadas no GitHub Actions. | [PR #63](https://github.com/mdsreq-fga-unb/REQ-2026.2-T01-SigCecp/pull/63/checks) / [Execução CI](https://github.com/mdsreq-fga-unb/REQ-2026.2-T01-SigCecp/actions/runs/43797081941). |
+| 1 | Testes automatizados cobrem o backend | Não cumprido: a medição da cobertura do backend na versão do PR #63 (commit `fce8ec2`) foi de 74%, abaixo do mínimo de 80%. | [PR #63 — verificações](https://github.com/mdsreq-fga-unb/REQ-2026.2-T01-SigCecp/pull/63/checks). |
+| 2 | Testes e linters rodam no CI | Cumprido: suíte de testes e verificação PEP 8 executadas e aprovadas no GitHub Actions. | [PR #63 — verificações](https://github.com/mdsreq-fga-unb/REQ-2026.2-T01-SigCecp/pull/63/checks) / [Execução CI](https://github.com/mdsreq-fga-unb/REQ-2026.2-T01-SigCecp/actions/runs/43797081941). |
 | 3 | Critérios de aceitação executados e aprovados | Cumprido (atualizado em 30/11/2026). Executados com o cliente em 20/11, junto com o cadastro de alunos (RF21 a RF24), como previsto na [DEC33](../../painel.md#DEC33). O fluxo foi avaliado integrado, e não em telas isoladas: cadastro da turma, cadastro do aluno, associação e consulta pela turma e pela ficha, feito também pela própria coordenação na capacitação. O resultado de cada critério está registrado nas fichas. Testes da versão entregue (commit `f212829`) reexecutados em 30/11/2026: 523 passaram e 4 são falhas esperadas. | [Ata 20/11](../../historico/organizacao_e_planejamento/atas_reunioes/cliente/ata_reuniao_20_11.md); seção *Resultado por critério* das fichas, por exemplo [RF03](../escopo/requisitos/RF03.md#resultado-por-criterio). |
 | 4 | Código revisado | Cumprido: PR revisado e aprovado por [Alexandre](https://github.com/El-flipante), [Enzo](https://github.com/enzocostaj) e [Marcos](https://github.com/MontMarcos). Também foi produzido em pair programming com [Ana Paula](https://github.com/beibeharry). | [PR #63](https://github.com/mdsreq-fga-unb/REQ-2026.2-T01-SigCecp/pull/63). |
-| 5 | Padrões de código | Cumprido: linter PEP 8 (ruff) aprovado sem erros na pipeline do PR. | [Execução CI](https://github.com/mdsreq-fga-unb/REQ-2026.2-T01-SigCecp/actions/runs/43797081941). |
-| 6 | Funcionalidade documentada | Cumprido: rotas, regras e pendências de turmas descritas. | Seção 9 do `readme.md` na branch `iteracao_oito`. |
+| 5 | Padrões de código | Cumprido: linter PEP 8 (Ruff) aprovado sem erros na pipeline do PR. | [Execução CI](https://github.com/mdsreq-fga-unb/REQ-2026.2-T01-SigCecp/actions/runs/43797081941). |
+| 6 | Funcionalidade documentada | Em parte: rotas, regras e pendências de turmas estão descritas tecnicamente, mas não há evidência suficiente de documentação de uso destinada à coordenação. | Seção 9 do `readme.md` na branch `iteracao_oito`. |
 
-**Pendências para fechar o DoD desta entrega:** relatório de cobertura, execução do CI, aprovação do PR e saída dos linters.
+**Pendências para fechar o DoD desta entrega:** elevar a cobertura do backend ao mínimo de 80% e disponibilizar documentação de uso destinada à coordenação.
 
 ### DoR: cadastro e histórico de alunos (RF21 a RF24)
 
@@ -93,10 +94,10 @@ Verificação retrospectiva realizada em 30/11/2026, com base nas fichas dos req
 
 | # | Critério | Situação | Evidência |
 |---|---|---|---|
-| 1 | Claro e detalhado | Evidenciado retrospectivamente | Fichas RF21, RF22, RF23 e RF24, com regras de negócio e critérios de aceitação. |
-| 2 | Protótipo aprovado | Evidenciado | Aprovação registrada na reunião com o cliente de 10/11/2026 e nas fichas dos requisitos. |
-| 3 | Cabe na capacidade | Sem evidência suficiente | Não foi localizado registro das horas disponíveis informadas individualmente pelos integrantes no planejamento da iteração. |
-| 4 | Sem dependência bloqueante | Parcialmente evidenciado | As fichas registram dependências e decisões. A PEN23, relacionada à reativação de alunos, foi encerrada em 20/11, quando a coordenação informou que não desejava reativar alunos. Essa decisão ocorreu após o início da construção e não comprova uma análise preventiva. |
+| 1 | Claro e detalhado | Cumprido: as fichas contêm regras de negócio e critérios de aceitação para os requisitos. A verificação foi retrospectiva. | Fichas RF21, RF22, RF23 e RF24. |
+| 2 | Protótipo aprovado | Cumprido | Aprovação registrada na reunião com o cliente de 10/11/2026 e nas fichas dos requisitos. |
+| 3 | Cabe na capacidade | Não cumprido: não foi localizado registro das horas disponíveis informadas individualmente pelos integrantes no planejamento da iteração. | Não foi localizada evidência documental do registro de capacidade individual da Iteração 10. |
+| 4 | Sem dependência bloqueante | Em parte: a PEN23, relacionada à reativação de alunos, foi encerrada em 29/11/2026. Em 20/11, a coordenação havia sido apenas consultada sobre o assunto. Como o encerramento ocorreu após o início da construção, não comprova uma análise preventiva das dependências no planejamento. | Registro de encerramento da [PEN23](../../painel.md#PEN23). |
 
 **Avaliação:** há evidências de detalhamento e aprovação dos protótipos, mas não é possível comprovar a aplicação preventiva e integral do DoR no planejamento da Iteração 10. A ausência de registro da capacidade individual e da análise prévia das dependências é mantida como limitação documental.
 
@@ -106,12 +107,12 @@ A avaliação considera os testes automatizados executados na versão entregue, 
 
 | # | Critério | Situação | Evidência |
 |---|---|---|---|
-| 1 | Testes automatizados cobrem o backend | Sem evidência suficiente | Não foi localizado relatório que comprove cobertura mínima de 80% das linhas do backend. |
-| 2 | Testes e linters rodam no CI | Parcialmente evidenciado | A suíte da versão entregue (commit `f212829`) foi executada em 30/11/2026, com 523 testes aprovados e 4 resultados `xfail` (falhas esperadas). Esse resultado não comprova a cobertura de linhas nem, isoladamente, a execução dos linters no CI. |
-| 3 | Critérios de aceitação executados e aprovados | Parcialmente evidenciado | As fichas RF21 a RF24 registram verificações internas e a avaliação do cliente. Os critérios não demonstrados ao cliente estão identificados individualmente nas fichas. Não foi localizada evidência temporal suficiente para afirmar que todas as verificações internas ocorreram antes da validação com o cliente. |
-| 4 | Código revisado | Sem evidência suficiente | O PR #65 integrou os requisitos à branch `main`, mas a integração, isoladamente, não comprova a aprovação por um revisor diferente do autor. |
-| 5 | Padrões de código | Sem evidência suficiente para a iteração | É necessário associar os resultados de lint e formatação à execução correspondente aos requisitos desta iteração. |
-| 6 | Funcionalidade documentada | Parcialmente evidenciado | As fichas e a documentação técnica descrevem os comportamentos implementados. Não foi localizada evidência suficiente de documentação de uso destinada à coordenação. |
+| 1 | Testes automatizados cobrem o backend | Cumprido: o CI executou `pytest --cov` e a medição específica do backend na versão entregue (commit `f212829`) foi de 95%, acima do mínimo de 80%. | [CI do PR #88](https://github.com/mdsreq-fga-unb/REQ-2026.2-T01-SigCecp/pull/88/checks). |
+| 2 | Testes e linters rodam no CI | Cumprido: no PR #65, as verificações "Testes e Ruff (Python)" e "ESLint (JavaScript)" foram aprovadas, com 517 testes aprovados e Ruff sem erros. | [PR #65 — verificações](https://github.com/mdsreq-fga-unb/REQ-2026.2-T01-SigCecp/pull/65/checks). |
+| 3 | Critérios de aceitação executados e aprovados | Em parte: as fichas RF21 a RF24 registram verificações internas e a avaliação do cliente. Os critérios não demonstrados ao cliente estão identificados individualmente nas fichas. Não foi localizada evidência temporal suficiente para afirmar que todas as verificações internas ocorreram antes da validação com o cliente. | Fichas RF21 a RF24 e [ata 20/11](../../historico/organizacao_e_planejamento/atas_reunioes/cliente/ata_reuniao_20_11.md). |
+| 4 | Código revisado | Não cumprido: o PR #65 integrou os requisitos à branch `main`, mas não há evidência de aprovação por um revisor diferente do autor. | [PR #65](https://github.com/mdsreq-fga-unb/REQ-2026.2-T01-SigCecp/pull/65). |
+| 5 | Padrões de código | Cumprido: Ruff (Python) e ESLint (JavaScript) foram executados e aprovados no CI do PR #65. | [PR #65 — verificações](https://github.com/mdsreq-fga-unb/REQ-2026.2-T01-SigCecp/pull/65/checks). |
+| 6 | Funcionalidade documentada | Em parte: as fichas e a documentação técnica descrevem os comportamentos implementados. Não foi localizada evidência suficiente de documentação de uso destinada à coordenação. | Fichas RF21 a RF24 e documentação técnica do projeto. |
 
 **Resultados da aceitação por requisito:**
 
@@ -120,7 +121,7 @@ A avaliação considera os testes automatizados executados na versão entregue, 
 - **RF23 — Consultar ficha do aluno:** ficha, anexos, histórico e impressão demonstrados ao cliente em 20/11. Em 30/11, durante a preparação da homologação, foi identificado que o bloco “Graduação e vínculo atual” exibia sempre “Sem turma atual”. O histórico de turmas estava correto. A correção foi realizada na homologação, mas permanecia pendente na versão `main` identificada pelo commit `f212829`.
 - **RF24 — Inativar aluno:** inativação com confirmação e preservação dos dados demonstradas ao cliente. O cancelamento da ação e a exibição da data de inativação foram verificados internamente, sem avaliação específica do cliente.
 
-**Avaliação:** não é possível declarar cumprimento integral do DoD para a versão entregue. Não foi localizada evidência do percentual mínimo de cobertura e foi identificada uma pendência funcional no RF23. Os critérios sem evidência suficiente permanecem identificados como tal, sem serem considerados cumpridos apenas pela aprovação da suíte de testes ou pela validação geral do MVP.
+**Avaliação:** não é possível declarar cumprimento integral do DoD para a versão entregue. A cobertura do backend foi comprovada em 95%, e os testes e linters foram aprovados no CI. Entretanto, permanece sem comprovação a revisão do código por integrante diferente do autor, a documentação de uso destinada à coordenação e a correção do problema funcional identificado no RF23 na versão `main` do commit `f212829`.
 
 ## Versionamento
 
@@ -138,3 +139,4 @@ A avaliação considera os testes automatizados executados na versão entregue, 
 | 1.9 | 16/11/2026 | Atualização do tópico 5 do DoD | [Rafael Melatti](https://github.com/Romm-0) | - |
 | 1.10 | 30/11/2026 | Issue #73: DoD 3 cumprido nas duas entregas, com o resultado por critério registrado nas fichas, o alcance do aceite de 10/11, o ajuste de 15/11 aprovado em 20/11, a validação integrada de turmas e alunos e a reexecução dos testes | [Marcos Monteiro](https://github.com/montmarcos) | |
 | 1.11 | 30/11/2026 | Issues #75 e #76: registro da avaliação do DoR e DoD da Iteração 10 (RF21 a RF24), com identificação das evidências disponíveis, limitações documentais, ausência de comprovação da cobertura mínima e pendência funcional identificada no RF23. | [Maria Eduarda](https://github.com/Mariaeduardara) | |
+| 1.12 | 30/11/2026 | Issues #75 e #76: revisão das evidências de cobertura, CI, linters e documentação em CP3, turmas e Iteração 10; registro das regras de aplicação preventiva do DoR e atualização das situações dos critérios. | [Maria Eduarda](https://github.com/Mariaeduardara) | |
