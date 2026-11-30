@@ -85,7 +85,7 @@ O ciclo prototipar → avaliar → ajustar → construir → verificar e validar
 | Detalhar | Regras de negócio levantadas com o cliente (RN25 a RN34) | 21/10/2026 | [Detalhamento](../../historico/detalhamento_iteracao5.md), [ata 21/10](../../historico/organizacao_e_planejamento/atas_reunioes/cliente/ata_reuniao_21_10.md), DEC06 a DEC08 |
 | Prototipar | 18 telas no Figma, com PDF por requisito | até 30/10/2026 | [Design do usuário](../../historico/designUser_iteracao5.md) |
 | Avaliar | Protótipo apresentado e aprovado pelo cliente | 30/10/2026 | [Ata 30/10](../../historico/organizacao_e_planejamento/atas_reunioes/cliente/ata_reuniao_30_10.md) |
-| Ajustar | Ajustes pedidos na avaliação do protótipo: telas da coordenação só para computador e botão de publicar desabilitado enquanto faltar campo obrigatório | 30/10/2026 | [DEC13](../../painel.md#DEC13); pendência [PEN01](../../painel.md#PEN01) (subtítulo do evento), encerrada em 14/11/2026 pela [DEC27](../../painel.md#DEC27) |
+| Ajustar | Ajustes pedidos na avaliação do protótipo: telas da coordenação só para computador e botão de publicar desabilitado enquanto faltar campo obrigatório | 30/10/2026 | [DEC13](../../painel.md#DEC13); pendência [PEN01](../../painel.md#PEN01) (subtítulo do evento), encerrada pela [DEC27](../../painel.md#DEC27): subtítulo obrigatório |
 | Construir | RF13 a RF20 construídos, junto com a autenticação (RF00 a RF02) | 02/11 a 10/11/2026 | Issues IT05 e IT07 no GitHub; sistema demonstrado rodando na [reunião de 10/11](../../historico/organizacao_e_planejamento/atas_reunioes/cliente/ata_reuniao_10_11.md). Ainda sem ambiente publicado |
 | Verificar e validar | O cliente usou o sistema, executou as operações de RF13 a RF20 e de acesso e aceitou o incremento | 10/11/2026 | [Ata 10/11](../../historico/organizacao_e_planejamento/atas_reunioes/cliente/ata_reuniao_10_11.md). A verificação pelo [DoD](9_dor_e_dod.md) está na seção 9.3 |
 
@@ -104,3 +104,4 @@ O andamento de cada requisito também aparece na seção *Andamento* da sua fich
 | 1.4 | 14/11/2026 | Seção 4.4: construção e validação de CP3 com evidência da reunião de 10/11/2026 | [Marcos Monteiro](https://github.com/montmarcos) |
 | 1.5 | 15/11/2026 | Seção 4.4: expansão da imagem ao clicar construída, aguardando a validação do cliente | [Marcos Monteiro](https://github.com/montmarcos) |
 | 1.6 | 30/11/2026 | Issue #67: seção 4.4 registra a reaprovação da imagem ampliada em 20/11/2026 | [Marcos Monteiro](https://github.com/montmarcos) |  |
+| 1.7 | 30/11/2026 | Seção 4.4: a PEN01 foi encerrada pela DEC27, com o subtítulo do evento obrigatório | [Marcos Monteiro](https://github.com/montmarcos) |  |
