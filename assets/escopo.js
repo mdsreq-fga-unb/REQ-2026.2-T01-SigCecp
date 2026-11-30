@@ -4375,7 +4375,7 @@ window.ESCOPO = {
         "RF17",
         "RF18"
       ],
-      "acao": "Encerrada em 14/11/2026 pela DEC27: subtítulo opcional no RF17 e no RF18"
+      "acao": "Encerrada pela DEC27: subtítulo obrigatório no RF17 e no RF18, como na versão entregue"
     },
     {
       "id": "PEN08",
