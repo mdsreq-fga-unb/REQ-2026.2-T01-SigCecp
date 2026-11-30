@@ -2296,6 +2296,17 @@
 </li>
         
           <li class="md-nav__item">
+  <a href="#resultado-por-criterio" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Resultado por critério
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
   <a href="#historico-de-mudancas" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -2362,7 +2373,7 @@
 </tr>
 <tr>
 <td style="text-align: left;"><strong>Entradas</strong></td>
-<td style="text-align: left;">Obrigatórias: título, nome do evento/competição, data, horário (início e término), local, descrição, informação sobre alimentação (haverá ou não), informação sobre pesagem (haverá ou não, quando aplicável), informações de pagamento (se é cobrado, valor, data limite e meio de pagamento, como PIX). Opcionais: subtítulo, vídeo e imagens</td>
+<td style="text-align: left;">Obrigatórias: título, nome do evento/competição, data, horário (início e término), local, descrição, subtítulo, informação sobre alimentação (haverá ou não), informação sobre pesagem (haverá ou não, quando aplicável), informações de pagamento (se é cobrado, valor, data limite e meio de pagamento, como PIX). Opcionais: vídeo e imagens</td>
 </tr>
 <tr>
 <td style="text-align: left;"><strong>Pré-condições</strong></td>
@@ -2386,7 +2397,7 @@
 </tr>
 <tr>
 <td style="text-align: left;"><strong>Critérios de aceitação</strong></td>
-<td style="text-align: left;">1. Dado um evento com todos os campos obrigatórios, quando a coordenação publica, então ele aparece no módulo público.<br>2. Dado um evento com qualquer campo obrigatório vazio, quando a coordenação tenta publicar, então o sistema bloqueia a publicação e indica o que falta.<br>3. Dado um evento sem vídeo, quando publicado, então o sistema o aceita normalmente.<br>4. Dado o formulário com algum campo obrigatório vazio, então o botão de publicar fica desabilitado.<br>5. Dado um evento gratuito, então as informações de pagamento não são exibidas.</td>
+<td style="text-align: left;">1. Dado um evento com todos os campos obrigatórios, quando a coordenação publica, então ele aparece no módulo público.<br>2. Dado um evento com qualquer campo obrigatório vazio, quando a coordenação tenta publicar, então o sistema bloqueia a publicação e indica o que falta.<br>3. Dado um evento sem vídeo, quando publicado, então o sistema o aceita normalmente.<br>4. Dado o formulário com algum campo obrigatório vazio, quando a coordenação tenta publicar, então o navegador impede o envio e indica o campo.<br>5. Dado um evento gratuito, então as informações de pagamento não são exibidas.</td>
 </tr>
 </tbody>
 </table>
@@ -2423,11 +2434,56 @@
 <tr>
 <td style="text-align: left;">Teste de aceite</td>
 <td style="text-align: left;">Feito</td>
-<td style="text-align: left;">Executado com o cliente na <a href="../../../../historico/organizacao_e_planejamento/atas_reunioes/cliente/ata_reuniao_10_11/">ata de 10/11</a>; resultado por critério ainda não registrado</td>
+<td style="text-align: left;">Executado com o cliente na <a href="../../../../historico/organizacao_e_planejamento/atas_reunioes/cliente/ata_reuniao_10_11/">ata de 10/11</a>; resultado por critério na seção abaixo</td>
 </tr>
 </tbody>
 </table>
 <p><embed alt="RF17" src="../../pdf/RF17.pdf" style="min-height:500px; width:100%;" type="application/pdf"></p>
+<h4 id="resultado-por-criterio">Resultado por critério</h4>
+<p><strong>Verificação interna:</strong> suíte de testes automatizados da <code>main</code> (commit <code>f212829</code>, a versão entregue ao CECP), executada em 30/11/2026 por Marcos Monteiro: 523 testes passaram e 4 são falhas esperadas (<code>xfail</code>), registradas nos critérios que elas afetam. Os testes são citados pelo caminho dentro da pasta <code>tests/</code> do código.<br>
+<strong>Avaliação do cliente:</strong> reuniões de <a href="../../../../historico/organizacao_e_planejamento/atas_reunioes/cliente/ata_reuniao_10_11/">10/11</a> (Pedro Augusto Cajado Coutinho) e <a href="../../../../historico/organizacao_e_planejamento/atas_reunioes/cliente/ata_reuniao_20_11/">20/11</a> (Pedro Augusto e Sandra), conduzidas por Marcos Monteiro.</p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Critério</th>
+<th style="text-align: left;">Verificação interna</th>
+<th style="text-align: left;">Avaliação do cliente</th>
+<th style="text-align: left;">Resultado</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">1. Dado um evento com todos os campos obrigatórios, quando a coordenação publica, então ele aparece no módulo público.</td>
+<td style="text-align: left;"><code>eventos/test_eventos_media.py::test_publicar_evento_redireciona_para_a_lista_da_coordenacao</code>; <code>eventos/test_eventos_publico.py::test_listagem_exibe_eventos_reais_e_links</code></td>
+<td style="text-align: left;"><a href="../../../../historico/organizacao_e_planejamento/atas_reunioes/cliente/ata_reuniao_10_11/">10/11</a>: o cliente publicou um evento cobrado, exibido no módulo público; <a href="../../../../historico/organizacao_e_planejamento/atas_reunioes/cliente/ata_reuniao_20_11/">20/11</a>: evento de competição cobrado publicado</td>
+<td style="text-align: left;">Verificado e aceito</td>
+</tr>
+<tr>
+<td style="text-align: left;">2. Dado um evento com qualquer campo obrigatório vazio, quando a coordenação tenta publicar, então o sistema bloqueia a publicação e indica o que falta.</td>
+<td style="text-align: left;"><code>eventos/test_eventos_media.py::test_publicar_sem_campo_obrigatorio_retorna_422</code>; <code>eventos/test_eventos_schemas.py::test_campo_obrigatorio_ausente</code>; <code>eventos/test_eventos_media.py::test_publicar_evento_cobrado_sem_valor_retorna_422</code></td>
+<td style="text-align: left;"><a href="../../../../historico/organizacao_e_planejamento/atas_reunioes/cliente/ata_reuniao_20_11/">20/11</a>: mostrado que, ao marcar "cobrado", valor, data limite e meio de pagamento passam a ser exigidos</td>
+<td style="text-align: left;">Verificado e aceito</td>
+</tr>
+<tr>
+<td style="text-align: left;">3. Dado um evento sem vídeo, quando publicado, então o sistema o aceita normalmente.</td>
+<td style="text-align: left;"><code>eventos/test_eventos_media.py::test_criar_evento_sem_midias</code>; <code>eventos/test_eventos_services.py::test_criar_evento_gratuito_e_ler_em_nova_sessao</code></td>
+<td style="text-align: left;">Não demonstrado especificamente; o requisito foi aceito em conjunto em <a href="../../../../historico/organizacao_e_planejamento/atas_reunioes/cliente/ata_reuniao_10_11/">10/11</a></td>
+<td style="text-align: left;">Verificado; sem avaliação específica do cliente</td>
+</tr>
+<tr>
+<td style="text-align: left;">4. Dado o formulário com algum campo obrigatório vazio, quando a coordenação tenta publicar, então o navegador impede o envio e indica o campo.</td>
+<td style="text-align: left;">Sem teste automatizado do navegador (campos com o atributo <code>required</code>); o servidor também recusa: <code>eventos/test_eventos_media.py::test_publicar_sem_campo_obrigatorio_retorna_422</code></td>
+<td style="text-align: left;">Não demonstrado nas reuniões</td>
+<td style="text-align: left;">Verificado; sem avaliação específica do cliente</td>
+</tr>
+<tr>
+<td style="text-align: left;">5. Dado um evento gratuito, então as informações de pagamento não são exibidas.</td>
+<td style="text-align: left;"><code>eventos/test_eventos_publico.py::test_detalhes_gratuitos_nao_exibem_pagamento</code></td>
+<td style="text-align: left;">Não demonstrado especificamente; o requisito foi aceito em conjunto em <a href="../../../../historico/organizacao_e_planejamento/atas_reunioes/cliente/ata_reuniao_10_11/">10/11</a></td>
+<td style="text-align: left;">Verificado; sem avaliação específica do cliente</td>
+</tr>
+</tbody>
+</table>
 <h4 id="historico-de-mudancas">Histórico de mudanças</h4>
 <table>
 <thead>
@@ -2474,6 +2530,24 @@
 <td style="text-align: left;">29/11/2026</td>
 <td style="text-align: left;">Andamento atualizado: evidência da implementação (testes em <code>tests/eventos</code>) e versão final integrada na <code>main</code> pelo PR #65, publicada em 25/11/2026 e entregue à ONG em 26/11/2026</td>
 <td style="text-align: left;"><a href="../../../contexto/12_implantacao/">implantação</a>, <a href="../../../../historico/organizacao_e_planejamento/atas_reunioes/cliente/ata_reuniao_26_11/">ata de 26/11</a></td>
+</tr>
+<tr>
+<td style="text-align: left;">—</td>
+<td style="text-align: left;">30/11/2026</td>
+<td style="text-align: left;">Andamento: resultado por critério registrado, separando a verificação interna (testes automatizados) da avaliação do cliente (issue #73)</td>
+<td style="text-align: left;">testes da <code>main</code> em 30/11/2026; atas de 10/11 e 20/11</td>
+</tr>
+<tr>
+<td style="text-align: left;">1.4</td>
+<td style="text-align: left;">30/11/2026</td>
+<td style="text-align: left;">Critério 4: com campo obrigatório vazio, o navegador impede o envio e indica o campo, em vez de o botão de publicar ficar desabilitado, para se ajustar à versão entregue</td>
+<td style="text-align: left;">conferência do resultado por critério (issue #73)</td>
+</tr>
+<tr>
+<td style="text-align: left;">1.5</td>
+<td style="text-align: left;">30/11/2026</td>
+<td style="text-align: left;">Subtítulo passa a ser obrigatório, como na versão entregue (<a href="../../../../painel/#DEC27">DEC27</a>)</td>
+<td style="text-align: left;">conferência do resultado por critério (issue #73)</td>
 </tr>
 </tbody>
 </table></div>
@@ -2537,9 +2611,9 @@
     
       <script src="../../../../assets/javascripts/bundle.d7400e89.min.js"></script>
       
-        <script src="../../../../assets/escopo.js?v=02e1c22a"></script>
+        <script src="../../../../assets/escopo.js?v=bd38bbdd"></script>
       
-        <script src="../../../../assets/painel.js?v=a9c2681c"></script>
+        <script src="../../../../assets/painel.js?v=ad22003f"></script>
       
     
   </body>

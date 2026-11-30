@@ -386,7 +386,7 @@
   function viewAlertas() {
     const caixa = el('div');
     caixa.append(el('p', 'pn-leg', 'Os alertas verificam só 4 regras de consistência: regra de negócio citada que não existe, RF do MVP fora do cronograma, RF pós-MVP agendado em uma iteração e decisão sem data ou fonte. ' +
-      'Eles não mostram as pendências abertas (' + D.pen.length + ', na aba Decisões e pendências) nem as observações das fichas, como o resultado por critério do teste de aceite ainda não registrado.'));
+      'Eles não mostram as pendências abertas (' + D.pen.length + ', na aba Decisões e pendências) nem o resultado por critério do teste de aceite, registrado em cada ficha do MVP.'));
     if (!D.alertas.length) {
       caixa.append(el('p', 'pn-vazio', 'Nenhum alerta nessas 4 regras.'));
       return caixa;

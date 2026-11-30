@@ -2296,6 +2296,17 @@
 </li>
         
           <li class="md-nav__item">
+  <a href="#resultado-por-criterio" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Resultado por critério
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
   <a href="#historico-de-mudancas" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -2427,7 +2438,40 @@
 <tr>
 <td style="text-align: left;">Teste de aceite</td>
 <td style="text-align: left;">Feito</td>
-<td style="text-align: left;">Executado com o cliente na <a href="../../../../historico/organizacao_e_planejamento/atas_reunioes/cliente/ata_reuniao_20_11/">ata de 20/11</a>, no fluxo integrado do MVP; resultado por critério ainda não registrado</td>
+<td style="text-align: left;">Executado com o cliente na <a href="../../../../historico/organizacao_e_planejamento/atas_reunioes/cliente/ata_reuniao_20_11/">ata de 20/11</a>, no fluxo integrado do MVP; resultado por critério na seção abaixo</td>
+</tr>
+</tbody>
+</table>
+<h4 id="resultado-por-criterio">Resultado por critério</h4>
+<p><strong>Verificação interna:</strong> suíte de testes automatizados da <code>main</code> (commit <code>f212829</code>, a versão entregue ao CECP), executada em 30/11/2026 por Marcos Monteiro: 523 testes passaram e 4 são falhas esperadas (<code>xfail</code>), registradas nos critérios que elas afetam. Os testes são citados pelo caminho dentro da pasta <code>tests/</code> do código.<br>
+<strong>Avaliação do cliente:</strong> reuniões de <a href="../../../../historico/organizacao_e_planejamento/atas_reunioes/cliente/ata_reuniao_10_11/">10/11</a> (Pedro Augusto Cajado Coutinho) e <a href="../../../../historico/organizacao_e_planejamento/atas_reunioes/cliente/ata_reuniao_20_11/">20/11</a> (Pedro Augusto e Sandra), conduzidas por Marcos Monteiro.</p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Critério</th>
+<th style="text-align: left;">Verificação interna</th>
+<th style="text-align: left;">Avaliação do cliente</th>
+<th style="text-align: left;">Resultado</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">1. Dado um aluno ativo, quando a coordenação confirma a inativação, então ele passa a inativo com histórico preservado.</td>
+<td style="text-align: left;"><code>alunos/test_alunos_router.py::test_criterio_1_e_3_inativar_preserva_dados_e_mostra_a_data</code></td>
+<td style="text-align: left;"><a href="../../../../historico/organizacao_e_planejamento/atas_reunioes/cliente/ata_reuniao_20_11/">20/11</a>: inativação com confirmação; o aluno continua com a ficha e os dados acessíveis</td>
+<td style="text-align: left;">Verificado e aceito</td>
+</tr>
+<tr>
+<td style="text-align: left;">2. Dada a ação cancelada na confirmação, então o status não muda.</td>
+<td style="text-align: left;"><code>alunos/test_alunos_router.py::test_criterio_2_cancelar_nao_muda_o_status</code></td>
+<td style="text-align: left;">Não demonstrado nas reuniões</td>
+<td style="text-align: left;">Verificado; sem avaliação específica do cliente</td>
+</tr>
+<tr>
+<td style="text-align: left;">3. Dado um aluno inativado, então a ficha mostra a data em que ele foi inativado.</td>
+<td style="text-align: left;"><code>alunos/test_alunos_router.py::test_criterio_1_e_3_inativar_preserva_dados_e_mostra_a_data</code></td>
+<td style="text-align: left;"><a href="../../../../historico/organizacao_e_planejamento/atas_reunioes/cliente/ata_reuniao_20_11/">20/11</a>: a data da inativação não é citada na ata</td>
+<td style="text-align: left;">Verificado; sem avaliação específica do cliente</td>
 </tr>
 </tbody>
 </table>
@@ -2483,6 +2527,12 @@
 <td style="text-align: left;">29/11/2026</td>
 <td style="text-align: left;">PEN23 encerrada: a coordenação não quer reativar alunos; o requisito não muda</td>
 <td style="text-align: left;"><a href="../../../../historico/organizacao_e_planejamento/atas_reunioes/cliente/ata_reuniao_20_11/">ata de 20/11</a></td>
+</tr>
+<tr>
+<td style="text-align: left;">—</td>
+<td style="text-align: left;">30/11/2026</td>
+<td style="text-align: left;">Andamento: resultado por critério registrado, separando a verificação interna (testes automatizados) da avaliação do cliente (issue #73)</td>
+<td style="text-align: left;">testes da <code>main</code> em 30/11/2026; atas de 10/11 e 20/11</td>
 </tr>
 </tbody>
 </table></div>
@@ -2546,9 +2596,9 @@
     
       <script src="../../../../assets/javascripts/bundle.d7400e89.min.js"></script>
       
-        <script src="../../../../assets/escopo.js?v=02e1c22a"></script>
+        <script src="../../../../assets/escopo.js?v=bd38bbdd"></script>
       
-        <script src="../../../../assets/painel.js?v=a9c2681c"></script>
+        <script src="../../../../assets/painel.js?v=ad22003f"></script>
       
     
   </body>

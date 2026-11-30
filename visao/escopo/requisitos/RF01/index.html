@@ -2296,6 +2296,17 @@
 </li>
         
           <li class="md-nav__item">
+  <a href="#resultado-por-criterio" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Resultado por critério
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
   <a href="#historico-de-mudancas" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -2427,7 +2438,46 @@
 <tr>
 <td style="text-align: left;">Teste de aceite</td>
 <td style="text-align: left;">Feito</td>
-<td style="text-align: left;">Executado com o cliente na <a href="../../../../historico/organizacao_e_planejamento/atas_reunioes/cliente/ata_reuniao_10_11/">ata de 10/11</a>; resultado por critério ainda não registrado</td>
+<td style="text-align: left;">Executado com o cliente na <a href="../../../../historico/organizacao_e_planejamento/atas_reunioes/cliente/ata_reuniao_10_11/">ata de 10/11</a>; resultado por critério na seção abaixo</td>
+</tr>
+</tbody>
+</table>
+<h4 id="resultado-por-criterio">Resultado por critério</h4>
+<p><strong>Verificação interna:</strong> suíte de testes automatizados da <code>main</code> (commit <code>f212829</code>, a versão entregue ao CECP), executada em 30/11/2026 por Marcos Monteiro: 523 testes passaram e 4 são falhas esperadas (<code>xfail</code>), registradas nos critérios que elas afetam. Os testes são citados pelo caminho dentro da pasta <code>tests/</code> do código.<br>
+<strong>Avaliação do cliente:</strong> reuniões de <a href="../../../../historico/organizacao_e_planejamento/atas_reunioes/cliente/ata_reuniao_10_11/">10/11</a> (Pedro Augusto Cajado Coutinho) e <a href="../../../../historico/organizacao_e_planejamento/atas_reunioes/cliente/ata_reuniao_20_11/">20/11</a> (Pedro Augusto e Sandra), conduzidas por Marcos Monteiro.</p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Critério</th>
+<th style="text-align: left;">Verificação interna</th>
+<th style="text-align: left;">Avaliação do cliente</th>
+<th style="text-align: left;">Resultado</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">1. Dados usuário e senha válidos, quando o coordenador se autentica, então o sistema libera a área de coordenação.</td>
+<td style="text-align: left;"><code>auth/test_auth_fluxo.py::test_login_ok_define_cookies_seguros</code></td>
+<td style="text-align: left;"><a href="../../../../historico/organizacao_e_planejamento/atas_reunioes/cliente/ata_reuniao_10_11/">10/11</a>: o cliente entrou com o usuário dele; <a href="../../../../historico/organizacao_e_planejamento/atas_reunioes/cliente/ata_reuniao_20_11/">20/11</a>: a Sandra entrou com a conta criada para ela</td>
+<td style="text-align: left;">Verificado e aceito</td>
+</tr>
+<tr>
+<td style="text-align: left;">2. Dadas credenciais inválidas, quando tenta autenticar, então o sistema nega o acesso e informa o erro.</td>
+<td style="text-align: left;"><code>auth/test_auth_fluxo.py::test_login_falho_nao_revela_o_motivo_nem_define_cookies</code></td>
+<td style="text-align: left;"><a href="../../../../historico/organizacao_e_planejamento/atas_reunioes/cliente/ata_reuniao_10_11/">10/11</a>: tentativas com usuário ou senha errados foram recusadas</td>
+<td style="text-align: left;">Verificado e aceito</td>
+</tr>
+<tr>
+<td style="text-align: left;">3. Dada a tela de login, então ela não apresenta opção de cadastro.</td>
+<td style="text-align: left;">Sem teste automatizado</td>
+<td style="text-align: left;"><a href="../../../../historico/organizacao_e_planejamento/atas_reunioes/cliente/ata_reuniao_20_11/">20/11</a>: mostrado que o site não tem link de cadastro</td>
+<td style="text-align: left;">Aceito pelo cliente; sem teste automatizado</td>
+</tr>
+<tr>
+<td style="text-align: left;">4. Dadas cinco tentativas seguidas com senha errada, quando tenta autenticar de novo, então o sistema bloqueia a conta por 15 minutos, mesmo que a senha certa seja digitada.</td>
+<td style="text-align: left;"><code>auth/test_auth_fluxo.py::test_bloqueio_apos_tentativas_e_liberacao_por_tempo</code></td>
+<td style="text-align: left;"><a href="../../../../historico/organizacao_e_planejamento/atas_reunioes/cliente/ata_reuniao_20_11/">20/11</a>: demonstrado o bloqueio por 15 minutos depois de cinco tentativas erradas</td>
+<td style="text-align: left;">Verificado e aceito</td>
 </tr>
 </tbody>
 </table>
@@ -2471,6 +2521,12 @@
 <td style="text-align: left;">29/11/2026</td>
 <td style="text-align: left;">Conta Root e contas de coordenador criadas pela tela (<a href="../../../../painel/#DEC37">DEC37</a>); critério 4: bloqueio por 15 minutos depois de cinco senhas erradas, comportamento já implementado e demonstrado ao cliente</td>
 <td style="text-align: left;"><a href="../../../../historico/organizacao_e_planejamento/atas_reunioes/cliente/ata_reuniao_20_11/">ata de 20/11</a></td>
+</tr>
+<tr>
+<td style="text-align: left;">—</td>
+<td style="text-align: left;">30/11/2026</td>
+<td style="text-align: left;">Andamento: resultado por critério registrado, separando a verificação interna (testes automatizados) da avaliação do cliente (issue #73)</td>
+<td style="text-align: left;">testes da <code>main</code> em 30/11/2026; atas de 10/11 e 20/11</td>
 </tr>
 </tbody>
 </table></div>
@@ -2534,9 +2590,9 @@
     
       <script src="../../../../assets/javascripts/bundle.d7400e89.min.js"></script>
       
-        <script src="../../../../assets/escopo.js?v=02e1c22a"></script>
+        <script src="../../../../assets/escopo.js?v=bd38bbdd"></script>
       
-        <script src="../../../../assets/painel.js?v=a9c2681c"></script>
+        <script src="../../../../assets/painel.js?v=ad22003f"></script>
       
     
   </body>

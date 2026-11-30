@@ -2296,6 +2296,17 @@
 </li>
         
           <li class="md-nav__item">
+  <a href="#resultado-por-criterio" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Resultado por critério
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
   <a href="#historico-de-mudancas" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -2362,7 +2373,7 @@
 </tr>
 <tr>
 <td style="text-align: left;"><strong>Entradas</strong></td>
-<td style="text-align: left;"><strong>Obrigatórios:</strong> nome completo; data de início; documento de identificação; nome da mãe; telefone da mãe; celular; tipo de escola; informação se há problema de saúde (sim/não); questionário de liberação respondido por completo; aceite do termo único (responsabilidade, uso de imagem e política de dados); graduação; modalidade, dias e horário.<br><strong>Opcionais:</strong> telefone do pai; telefone de emergência; nome da escola; foto do aluno; foto 3x4; atestado para prática de esporte; comprovante de residência; certificado de graduação; laudo.</td>
+<td style="text-align: left;"><strong>Obrigatórios:</strong> nome completo; data de início; documento de identificação; nome da mãe; telefone da mãe; celular; tipo de escola; informação se há problema de saúde (sim/não); questionário de liberação respondido por completo; aceite do termo único (responsabilidade, uso de imagem e política de dados); graduação; modalidade, dias e horário.<br><strong>Opcionais:</strong> telefone do pai; telefone de emergência; nome da escola; foto do aluno; atestado para prática de esporte; comprovante de residência; certificado de graduação; laudo.</td>
 </tr>
 <tr>
 <td style="text-align: left;"><strong>Pré-condições</strong></td>
@@ -2386,7 +2397,7 @@
 </tr>
 <tr>
 <td style="text-align: left;"><strong>Critérios de aceitação</strong></td>
-<td style="text-align: left;">1. Dado o preenchimento de todos os obrigatórios, quando a coordenação salva, então o aluno é cadastrado.<br>2. Dado um campo obrigatório vazio, quando tenta salvar, então o sistema bloqueia e indica o campo.<br>3. Dado o questionário incompleto, então o sistema não libera o cadastro.<br>4. Dado problema de saúde = sim, então o sistema exibe descrição e anexo de laudos, sem exigir o laudo na hora.<br>5. Dado um aluno sem laudo, certificado, foto 3x4 ou atestado, quando salva, então o cadastro é aceito.</td>
+<td style="text-align: left;">1. Dado o preenchimento de todos os obrigatórios, quando a coordenação salva, então o aluno é cadastrado.<br>2. Dado um campo obrigatório vazio, quando tenta salvar, então o sistema bloqueia e indica o campo.<br>3. Dado o questionário incompleto, então o sistema não libera o cadastro.<br>4. Dado problema de saúde = sim, então o sistema exibe descrição e anexo de laudos, sem exigir o laudo na hora.<br>5. Dado um aluno sem laudo, certificado, foto do aluno ou atestado, quando salva, então o cadastro é aceito.</td>
 </tr>
 <tr>
 <td style="text-align: left;"><strong>Origem e decisões</strong></td>
@@ -2427,7 +2438,52 @@
 <tr>
 <td style="text-align: left;">Teste de aceite</td>
 <td style="text-align: left;">Feito</td>
-<td style="text-align: left;">Executado com o cliente na <a href="../../../../historico/organizacao_e_planejamento/atas_reunioes/cliente/ata_reuniao_20_11/">ata de 20/11</a>, no fluxo integrado do MVP; resultado por critério ainda não registrado</td>
+<td style="text-align: left;">Executado com o cliente na <a href="../../../../historico/organizacao_e_planejamento/atas_reunioes/cliente/ata_reuniao_20_11/">ata de 20/11</a>, no fluxo integrado do MVP; resultado por critério na seção abaixo</td>
+</tr>
+</tbody>
+</table>
+<h4 id="resultado-por-criterio">Resultado por critério</h4>
+<p><strong>Verificação interna:</strong> suíte de testes automatizados da <code>main</code> (commit <code>f212829</code>, a versão entregue ao CECP), executada em 30/11/2026 por Marcos Monteiro: 523 testes passaram e 4 são falhas esperadas (<code>xfail</code>), registradas nos critérios que elas afetam. Os testes são citados pelo caminho dentro da pasta <code>tests/</code> do código.<br>
+<strong>Avaliação do cliente:</strong> reuniões de <a href="../../../../historico/organizacao_e_planejamento/atas_reunioes/cliente/ata_reuniao_10_11/">10/11</a> (Pedro Augusto Cajado Coutinho) e <a href="../../../../historico/organizacao_e_planejamento/atas_reunioes/cliente/ata_reuniao_20_11/">20/11</a> (Pedro Augusto e Sandra), conduzidas por Marcos Monteiro.</p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Critério</th>
+<th style="text-align: left;">Verificação interna</th>
+<th style="text-align: left;">Avaliação do cliente</th>
+<th style="text-align: left;">Resultado</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">1. Dado o preenchimento de todos os obrigatórios, quando a coordenação salva, então o aluno é cadastrado.</td>
+<td style="text-align: left;"><code>alunos/test_alunos_router.py::test_criterio_1_cadastra_com_todos_os_obrigatorios</code></td>
+<td style="text-align: left;"><a href="../../../../historico/organizacao_e_planejamento/atas_reunioes/cliente/ata_reuniao_20_11/">20/11</a>: cadastro demonstrado e feito pela coordenação na capacitação</td>
+<td style="text-align: left;">Verificado e aceito</td>
+</tr>
+<tr>
+<td style="text-align: left;">2. Dado um campo obrigatório vazio, quando tenta salvar, então o sistema bloqueia e indica o campo.</td>
+<td style="text-align: left;"><code>alunos/test_alunos_router.py::test_criterio_2_campo_obrigatorio_vazio_bloqueia_e_indica</code>; <code>alunos/test_alunos_router.py::test_criterio_2_sem_turma_bloqueia</code></td>
+<td style="text-align: left;"><a href="../../../../historico/organizacao_e_planejamento/atas_reunioes/cliente/ata_reuniao_20_11/">20/11</a>: na capacitação apareceram mensagens como nome incompleto e CPF sem 11 dígitos, e a coordenação corrigiu os campos</td>
+<td style="text-align: left;">Verificado e aceito</td>
+</tr>
+<tr>
+<td style="text-align: left;">3. Dado o questionário incompleto, então o sistema não libera o cadastro.</td>
+<td style="text-align: left;"><code>alunos/test_alunos_router.py::test_criterio_3_questionario_incompleto_nao_libera</code></td>
+<td style="text-align: left;"><a href="../../../../historico/organizacao_e_planejamento/atas_reunioes/cliente/ata_reuniao_20_11/">20/11</a>: questionário mostrado, com detalhes pedidos quando a resposta é "sim"; o bloqueio com questionário incompleto não foi demonstrado</td>
+<td style="text-align: left;">Verificado; sem avaliação específica do cliente</td>
+</tr>
+<tr>
+<td style="text-align: left;">4. Dado problema de saúde = sim, então o sistema exibe descrição e anexo de laudos, sem exigir o laudo na hora.</td>
+<td style="text-align: left;"><code>alunos/test_alunos_router.py::test_criterio_4_problema_de_saude_aceita_descricao_sem_exigir_laudo</code></td>
+<td style="text-align: left;"><a href="../../../../historico/organizacao_e_planejamento/atas_reunioes/cliente/ata_reuniao_20_11/">20/11</a>: mostrado que o problema de saúde precisa ser descrito e que o laudo é opcional no cadastro</td>
+<td style="text-align: left;">Verificado e aceito</td>
+</tr>
+<tr>
+<td style="text-align: left;">5. Dado um aluno sem laudo, certificado, foto do aluno ou atestado, quando salva, então o cadastro é aceito.</td>
+<td style="text-align: left;"><code>alunos/test_alunos_router.py::test_criterio_5_cadastro_sem_documentos_e_aceito_com_pendencias</code></td>
+<td style="text-align: left;"><a href="../../../../historico/organizacao_e_planejamento/atas_reunioes/cliente/ata_reuniao_20_11/">20/11</a>: mostrado que os documentos podem ser anexados depois</td>
+<td style="text-align: left;">Verificado e aceito</td>
 </tr>
 </tbody>
 </table>
@@ -2488,6 +2544,18 @@
 <td style="text-align: left;">—</td>
 <td style="text-align: left;">29/11/2026</td>
 <td style="text-align: left;">A foto 3x4 deixa de ser pedida à parte, porque duplicava a foto do aluno</td>
+<td style="text-align: left;"><a href="../../../../painel/#DEC36">DEC36</a></td>
+</tr>
+<tr>
+<td style="text-align: left;">—</td>
+<td style="text-align: left;">30/11/2026</td>
+<td style="text-align: left;">Andamento: resultado por critério registrado, separando a verificação interna (testes automatizados) da avaliação do cliente (issue #73)</td>
+<td style="text-align: left;">testes da <code>main</code> em 30/11/2026; atas de 10/11 e 20/11</td>
+</tr>
+<tr>
+<td style="text-align: left;">—</td>
+<td style="text-align: left;">30/11/2026</td>
+<td style="text-align: left;">Entradas e critério 5: a "foto 3x4" que restou no texto passa a ser a foto do aluno, como já decidido</td>
 <td style="text-align: left;"><a href="../../../../painel/#DEC36">DEC36</a></td>
 </tr>
 </tbody>
@@ -2552,9 +2620,9 @@
     
       <script src="../../../../assets/javascripts/bundle.d7400e89.min.js"></script>
       
-        <script src="../../../../assets/escopo.js?v=02e1c22a"></script>
+        <script src="../../../../assets/escopo.js?v=bd38bbdd"></script>
       
-        <script src="../../../../assets/painel.js?v=a9c2681c"></script>
+        <script src="../../../../assets/painel.js?v=ad22003f"></script>
       
     
   </body>

@@ -2296,6 +2296,17 @@
 </li>
         
           <li class="md-nav__item">
+  <a href="#resultado-por-criterio" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Resultado por critério
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
   <a href="#historico-de-mudancas" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -2423,11 +2434,44 @@
 <tr>
 <td style="text-align: left;">Teste de aceite</td>
 <td style="text-align: left;">Feito</td>
-<td style="text-align: left;">Executado com o cliente na <a href="../../../../historico/organizacao_e_planejamento/atas_reunioes/cliente/ata_reuniao_10_11/">ata de 10/11</a>; resultado por critério ainda não registrado</td>
+<td style="text-align: left;">Executado com o cliente na <a href="../../../../historico/organizacao_e_planejamento/atas_reunioes/cliente/ata_reuniao_10_11/">ata de 10/11</a>; resultado por critério na seção abaixo</td>
 </tr>
 </tbody>
 </table>
 <p><embed alt="RF14" src="../../pdf/RF14.pdf" style="min-height:500px; width:100%;" type="application/pdf"></p>
+<h4 id="resultado-por-criterio">Resultado por critério</h4>
+<p><strong>Verificação interna:</strong> suíte de testes automatizados da <code>main</code> (commit <code>f212829</code>, a versão entregue ao CECP), executada em 30/11/2026 por Marcos Monteiro: 523 testes passaram e 4 são falhas esperadas (<code>xfail</code>), registradas nos critérios que elas afetam. Os testes são citados pelo caminho dentro da pasta <code>tests/</code> do código.<br>
+<strong>Avaliação do cliente:</strong> reuniões de <a href="../../../../historico/organizacao_e_planejamento/atas_reunioes/cliente/ata_reuniao_10_11/">10/11</a> (Pedro Augusto Cajado Coutinho) e <a href="../../../../historico/organizacao_e_planejamento/atas_reunioes/cliente/ata_reuniao_20_11/">20/11</a> (Pedro Augusto e Sandra), conduzidas por Marcos Monteiro.</p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Critério</th>
+<th style="text-align: left;">Verificação interna</th>
+<th style="text-align: left;">Avaliação do cliente</th>
+<th style="text-align: left;">Resultado</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">1. Dado um conteúdo publicado, quando a coordenação altera o texto e salva, então a nova versão é exibida no módulo público.</td>
+<td style="text-align: left;"><code>conteudo/test_publicacoes_router.py::test_editar_atualiza_titulo_e_texto_e_redireciona</code></td>
+<td style="text-align: left;"><a href="../../../../historico/organizacao_e_planejamento/atas_reunioes/cliente/ata_reuniao_10_11/">10/11</a>: o cliente editou um conteúdo pelo celular</td>
+<td style="text-align: left;">Verificado e aceito</td>
+</tr>
+<tr>
+<td style="text-align: left;">2. Dado um conteúdo com vídeo ou foto, quando a coordenação os remove ou substitui, então o módulo público exibe apenas a mídia atual.</td>
+<td style="text-align: left;"><code>conteudo/test_publicacoes_router.py::test_editar_remove_imagem_marcada</code>; <code>conteudo/test_publicacoes_router.py::test_editar_remove_video_pelo_checkbox</code>; <code>conteudo/test_publicacoes_router.py::test_editar_adiciona_imagem_e_substitui_video</code></td>
+<td style="text-align: left;">Não demonstrado especificamente; o requisito foi aceito em conjunto em <a href="../../../../historico/organizacao_e_planejamento/atas_reunioes/cliente/ata_reuniao_10_11/">10/11</a></td>
+<td style="text-align: left;">Verificado; sem avaliação específica do cliente</td>
+</tr>
+<tr>
+<td style="text-align: left;">3. Dado que a coordenação apagou o título, quando tenta salvar, então o sistema bloqueia a gravação.</td>
+<td style="text-align: left;"><code>conteudo/test_publicacoes_router.py::test_editar_sem_titulo_retorna_422_e_nao_altera</code>. Título só com espaços também não é gravado, mas aparece um erro 500 (falha esperada <code>conteudo/test_publicacoes_router.py::test_titulo_so_com_espacos_deveria_retornar_erro_de_validacao[editar]</code>)</td>
+<td style="text-align: left;">Não demonstrado especificamente; o requisito foi aceito em conjunto em <a href="../../../../historico/organizacao_e_planejamento/atas_reunioes/cliente/ata_reuniao_10_11/">10/11</a></td>
+<td style="text-align: left;">Verificado; sem avaliação específica do cliente</td>
+</tr>
+</tbody>
+</table>
 <h4 id="historico-de-mudancas">Histórico de mudanças</h4>
 <table>
 <thead>
@@ -2462,6 +2506,12 @@
 <td style="text-align: left;">29/11/2026</td>
 <td style="text-align: left;">Andamento atualizado: evidência da implementação (testes em <code>tests/conteudo</code>) e versão final integrada na <code>main</code> pelo PR #65, publicada em 25/11/2026 e entregue à ONG em 26/11/2026</td>
 <td style="text-align: left;"><a href="../../../contexto/12_implantacao/">implantação</a>, <a href="../../../../historico/organizacao_e_planejamento/atas_reunioes/cliente/ata_reuniao_26_11/">ata de 26/11</a></td>
+</tr>
+<tr>
+<td style="text-align: left;">—</td>
+<td style="text-align: left;">30/11/2026</td>
+<td style="text-align: left;">Andamento: resultado por critério registrado, separando a verificação interna (testes automatizados) da avaliação do cliente (issue #73)</td>
+<td style="text-align: left;">testes da <code>main</code> em 30/11/2026; atas de 10/11 e 20/11</td>
 </tr>
 </tbody>
 </table></div>
@@ -2525,9 +2575,9 @@
     
       <script src="../../../../assets/javascripts/bundle.d7400e89.min.js"></script>
       
-        <script src="../../../../assets/escopo.js?v=02e1c22a"></script>
+        <script src="../../../../assets/escopo.js?v=bd38bbdd"></script>
       
-        <script src="../../../../assets/painel.js?v=a9c2681c"></script>
+        <script src="../../../../assets/painel.js?v=ad22003f"></script>
       
     
   </body>

@@ -2901,6 +2901,8 @@
 <li>Ao terminar, desabilitar o SSH na mesma página.</li>
 </ol>
 <p>A aplicação não depende do SSH.</p>
+<p><strong>Restauração testada:</strong> a restauração a partir do backup foi testada durante a implantação, em 25 e 26/11/2026.</p>
+<p><strong>Pedido de eliminação de dados (LGPD):</strong> o sistema entregue não tem tela para apagar um aluno; a coordenação só consegue inativar (<a href="../../escopo/requisitos/RF24/">RF24</a>), e apagar os dados a pedido é o <a href="../../escopo/requisitos/RF25/">RF25</a>, que ficou fora do MVP. Na primeira versão, o pedido é atendido no servidor da ONG: quem administra o servidor apaga os dados do aluno direto no banco, com os arquivos dos documentos dele. Os backups guardam esses dados até saírem da rotação (7 dias no servidor e 30 dias no Google Drive), e a operação não fica no log do sistema (<a href="../../escopo/rnf/RNF13/">RNF13</a>, item 5).</p>
 <p><strong>Teste de carga (25 e 26/11/2026):</strong> com o Locust, pela rede local, 50 visitantes simultâneos nas páginas públicas e, pelo HTTPS, 10 coordenadores logados ao mesmo tempo foram atendidos sem nenhuma falha (<a href="../../escopo/rnf/RNF08/">RNF08</a>). Numa carga bem maior, o teste revelou um travamento do servidor, corrigido na issue #87 (12.9). Depois da correção, o servidor aguenta cerca de 150 pessoas usando o sistema ao mesmo tempo, número informado à coordenação em 26/11/2026.</p>
 <p><strong>Consultas do dia a dia</strong> (como administrador, no chroot):</p>
 <table>
@@ -3244,6 +3246,13 @@
 <td style="text-align: left;"><a href="https://github.com/montmarcos">Marcos Monteiro</a></td>
 <td style="text-align: left;"></td>
 </tr>
+<tr>
+<td style="text-align: left;">1.6</td>
+<td style="text-align: left;">30/11/2026</td>
+<td style="text-align: left;">Seção 12.7: restauração do backup testada na implantação e atendimento do pedido de eliminação de dados na primeira versão (issue #71)</td>
+<td style="text-align: left;"><a href="https://github.com/montmarcos">Marcos Monteiro</a></td>
+<td style="text-align: left;"></td>
+</tr>
 </tbody>
 </table></div>
 
@@ -3306,9 +3315,9 @@
     
       <script src="../../../assets/javascripts/bundle.d7400e89.min.js"></script>
       
-        <script src="../../../assets/escopo.js?v=02e1c22a"></script>
+        <script src="../../../assets/escopo.js?v=bd38bbdd"></script>
       
-        <script src="../../../assets/painel.js?v=a9c2681c"></script>
+        <script src="../../../assets/painel.js?v=ad22003f"></script>
       
     
   </body>

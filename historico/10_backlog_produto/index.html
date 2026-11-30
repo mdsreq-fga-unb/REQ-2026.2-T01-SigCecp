@@ -2991,8 +2991,8 @@
 </tr>
 <tr>
 <td><a href="../../visao/escopo/requisitos/RF36/">RF36</a></td>
-<td style="text-align: center;">Valor alto, esforço alto</td>
-<td style="text-align: center;">2</td>
+<td style="text-align: center;">Incorporado ao RF35 (índice original: Valor alto, esforço alto)</td>
+<td style="text-align: center;">—</td>
 <td style="text-align: center;">—</td>
 </tr>
 <tr>
@@ -3003,8 +3003,8 @@
 </tr>
 <tr>
 <td><a href="../../visao/escopo/requisitos/RF37/">RF37</a></td>
-<td style="text-align: center;">Valor alto, esforço alto</td>
-<td style="text-align: center;">2</td>
+<td style="text-align: center;">Incorporado ao RF35 (índice original: Valor alto, esforço alto)</td>
+<td style="text-align: center;">—</td>
 <td style="text-align: center;">—</td>
 </tr>
 <tr>
@@ -3075,8 +3075,8 @@
 </tr>
 <tr>
 <td><a href="../../visao/escopo/requisitos/RF40/">RF40</a></td>
-<td style="text-align: center;">Médio</td>
-<td style="text-align: center;">3</td>
+<td style="text-align: center;">Incorporado ao RF35 (índice original: Médio)</td>
+<td style="text-align: center;">—</td>
 <td style="text-align: center;">—</td>
 </tr>
 <tr>
@@ -3137,7 +3137,7 @@
 </table>
 <p>As notas do cliente e da equipe, os votos individuais e o cálculo que levaram aos resultados acima estão registrados em <a href="../priorizacao_geral_e_mvp/">Comprovação de Evidência</a>. </p>
 <h3 id="1023-justificativa-da-matriz-e-viabilidade-do-mvp">10.2.3 Justificativa da matriz e viabilidade do MVP</h3>
-<p><strong>Por que alguns RFs ficaram com esforço alto.</strong> Na votação de 26/09/2026, as notas de esforço consideraram principalmente a tela de cada requisito. Ao montar a matriz final, em 30/10/2026, depois do detalhamento com o cliente de 21/10, a equipe reavaliou o esforço considerando todo o trabalho de um requisito pronto: persistência dos dados, validação das entradas, segurança e controle de acesso, testes automatizados e dependências de outros requisitos. Com isso, RF29, RF35 (com RF36 e RF37, depois incorporados a ele), RF38, RF39, RF41 e RF42, que pela média das notas (ET de 1,0 a 2,0) entrariam no MVP, passaram para esforço 3. A matrícula online (RF35 a RF42) recebe dados pessoais de crianças e adolescentes por um formulário público, o que exige validação e proteção dos dados exigidas pela LGPD, além do registro dos consentimentos com a versão vigente dos termos (<a href="../../painel/#PEN14">PEN14</a>), e só se completa com o cadastro do aluno (RF21, <a href="../../painel/#DEC18">DEC18</a>). O registro de medida disciplinar (RF29) ainda tem regras a definir com o cliente, como quem registra e o efeito sobre a matrícula (<a href="../../painel/#PEN13">PEN13</a>). A posição de cada RF na matriz e a diferença em relação ao ET estão na seção 5 da <a href="../priorizacao_geral_e_mvp/">comprovação de evidência</a>.</p>
+<p><strong>Por que alguns RFs ficaram com esforço alto.</strong> Na votação de 26/09/2026, as notas de esforço consideraram principalmente a tela de cada requisito. Ao montar a matriz final, em 30/10/2026, depois do detalhamento com o cliente de 21/10, a equipe reavaliou o esforço (a matriz reavaliada foi montada e validada na <a href="../organizacao_e_planejamento/atas_reunioes/cliente/ata_reuniao_30_10/">reunião de 30/10</a>, com Marcos Monteiro pela equipe e Pedro pelo CECP, como registra a seção 2 da <a href="../priorizacao_geral_e_mvp/">comprovação de evidência</a>) considerando todo o trabalho de um requisito pronto: persistência dos dados, validação das entradas, segurança e controle de acesso, testes automatizados e dependências de outros requisitos. Com isso, RF29, RF35 (com RF36 e RF37, depois incorporados a ele), RF38, RF39, RF41 e RF42, que pela média das notas (ET de 1,0 a 2,0) entrariam no MVP, passaram para esforço 3. A matrícula online (RF35 a RF42) recebe dados pessoais de crianças e adolescentes por um formulário público, o que exige validação e proteção dos dados exigidas pela LGPD, além do registro dos consentimentos com a versão vigente dos termos (<a href="../../painel/#PEN14">PEN14</a>), e só se completa com o cadastro do aluno (RF21, <a href="../../painel/#DEC18">DEC18</a>). O registro de medida disciplinar (RF29) ainda tem regras a definir com o cliente, como quem registra e o efeito sobre a matrícula (<a href="../../painel/#PEN13">PEN13</a>). A posição de cada RF na matriz e a diferença em relação ao ET estão na seção 5 da <a href="../priorizacao_geral_e_mvp/">comprovação de evidência</a>.</p>
 <p><strong>Viabilidade.</strong> As estimativas de esforço da matriz cobrem a implementação completa de cada requisito: interface, persistência, validação, segurança e testes automatizados. Pela escala da seção 10.2.1, os 18 RFs do MVP somam até cerca de 45 horas de implementação (15 RFs com esforço 1, até 2 horas cada, e 3 com esforço 2, até 5 horas cada). A capacidade da equipe é de cerca de 168 horas nas seis semanas de design e construção (Iterações 5 a 10): sete membros com cerca de 4 horas semanais cada. A implementação estimada ocupa cerca de um quarto dessa capacidade; o restante cobre prototipação, reuniões com o cliente, testes de aceite, documentação e correções. Por isso o MVP de 18 RFs cabe no prazo, enquanto os RFs de valor alto e esforço alto ficam para depois dele.</p>
 <h2 id="103-backlog-do-mvp-ordem-de-construcao-e-acompanhamento">10.3 Backlog do MVP: ordem de construção e acompanhamento</h2>
 <p>A ordem segue as dependências: nenhuma ação da coordenação funciona sem autenticação, e as consultas dependem de existir o que consultar. <strong>Situação vigente em 29/11/2026:</strong> a coluna "Estado em 29/11" vem da seção <em>Andamento</em> de cada ficha, revista nessa data. Os 18 RFs do MVP foram aceitos pelo cliente e estão na versão publicada em 25/11/2026 e entregue à ONG em 26/11/2026 (<a href="../../visao/contexto/12_implantacao/">implantação</a>). Não há bloqueio; falta registrar o resultado por critério dos testes de aceite (issue #73). <strong>Registro de 14/11/2026 (histórico):</strong> as colunas "Estado em 14/11" e "Pendência ou bloqueio em 14/11" mostram a situação na entrega da Unidade 3, com base na <a href="../organizacao_e_planejamento/atas_reunioes/cliente/ata_reuniao_10_11/">reunião de 10/11</a>. A coluna "Iteração prevista" é o plano; a "Iteração da construção" é onde o RF foi de fato construído. Os responsáveis são os da tabela "Lógica de execução do RAD" do <a href="../../cronograma/6_cronograma/">cronograma</a>.</p>
@@ -3375,7 +3375,7 @@
 </tr>
 </tbody>
 </table>
-<p><strong>Ordem de turmas e alunos:</strong> RF06 e RF07 dependem de aluno cadastrado (RF21). <strong>Situação vigente (29/11/2026):</strong> a construção dos alunos foi adiantada para a Iteração 9, o RF06 foi concluído junto com o RF21, e os sete RFs de turmas e alunos foram aceitos juntos em 20/11 (<a href="../../painel/#DEC33">DEC33</a>). <strong>Registro original (14/11/2026):</strong> turmas foram construídas na Iteração 8 e alunos ficam para a Iteração 10; o RF06 só termina junto com o RF21, e até lá as turmas usam alunos de exemplo. O conflito entre CP3 e a autenticação deixou de bloquear: as duas partes foram construídas e aceitas juntas em 10/11.</p>
+<p><strong>Ordem de turmas e alunos:</strong> RF06 e RF07 dependem de aluno cadastrado (RF21). <strong>Situação vigente (29/11/2026):</strong> a construção dos alunos foi adiantada para a Iteração 9, o RF06 foi concluído junto com o RF21, e os sete RFs de turmas e alunos foram aceitos juntos em 20/11 (<a href="../../painel/#DEC33">DEC33</a>). Antes de o fluxo estar integrado, deu para testar o cadastro e a lista de turmas (RF03) e a lista de alunos da turma (RF07), com alunos de exemplo; associar aluno à turma (RF06) só pôde ser testado depois do cadastro de alunos (RF21), e o fluxo completo (cadastro da turma, cadastro do aluno, associação e consulta) foi validado com o cliente em 20/11. <strong>Registro original (14/11/2026):</strong> turmas foram construídas na Iteração 8 e alunos ficam para a Iteração 10; o RF06 só termina junto com o RF21, e até lá as turmas usam alunos de exemplo. O conflito entre CP3 e a autenticação deixou de bloquear: as duas partes foram construídas e aceitas juntas em 10/11.</p>
 <h2 id="104-dependencias-dos-itens-pos-mvp">10.4 Dependências dos itens pós-MVP</h2>
 <table>
 <thead>
@@ -3410,12 +3410,16 @@
 </table>
 <h2 id="105-rnfs-que-sao-condicao-da-primeira-versao">10.5 RNFs que são condição da primeira versão</h2>
 <p>São os RNFs que se aplicam a pelo menos um RF do MVP. Cada um é verificado pelo critério de aceitação da sua ficha, como parte do DoD do RF a que se aplica.</p>
+<p><strong>Situação em 30/11/2026</strong>, na versão entregue à ONG (commit <code>f212829</code> da <code>main</code>). A coluna <em>Situação</em> só diz "verificado" quando há resultado medido ou inspecionado; um critério escrito ou uma intenção de teste não conta como verificação. Os ambientes são três: a suíte de <strong>testes automatizados</strong>, executada em 30/11/2026 (523 passaram e 4 são falhas esperadas); a <strong>produção</strong>, no servidor da ONG (<a href="../../visao/contexto/12_implantacao/">implantação</a>); e a <strong>homologação</strong>, com a mesma versão e dados fictícios (<a href="../../visao/contexto/13_homologacao/">homologação</a>).</p>
 <table>
 <thead>
 <tr>
 <th style="text-align: left;">RNF</th>
 <th style="text-align: left;">Aplica-se a (MVP)</th>
 <th style="text-align: left;">Como é verificado</th>
+<th style="text-align: left;">Situação</th>
+<th style="text-align: left;">Método, ambiente e resultado</th>
+<th style="text-align: left;">Evidência</th>
 </tr>
 </thead>
 <tbody>
@@ -3423,56 +3427,97 @@
 <td style="text-align: left;"><a href="../../visao/escopo/rnf/RNF01/">RNF01</a> Facilidade de aprendizado</td>
 <td style="text-align: left;">RF03, RF07, RF13, RF14, RF17, RF18, RF21, RF23</td>
 <td style="text-align: left;">Teste com usuários novos: 80% concluem a tarefa em até 8 minutos, sem treinamento</td>
+<td style="text-align: left;"><strong>Não verificado</strong></td>
+<td style="text-align: left;">O teste com usuários novos, sem treinamento e com tempo medido, não foi feito. A coordenação usou o sistema na capacitação de 20/11, mas depois de uma demonstração e sem medir o tempo, o que não atende à condição da ficha</td>
+<td style="text-align: left;"><a href="../organizacao_e_planejamento/atas_reunioes/cliente/ata_reuniao_20_11/">ata de 20/11</a> (capacitação)</td>
 </tr>
 <tr>
 <td style="text-align: left;"><a href="../../visao/escopo/rnf/RNF02/">RNF02</a> Interface responsiva</td>
 <td style="text-align: left;">RF13 a RF20</td>
 <td style="text-align: left;">Telas públicas em larguras ≥ 360px, sem corte ou sobreposição</td>
+<td style="text-align: left;">Verificado</td>
+<td style="text-align: left;">Em 30/11/2026, na homologação, com o navegador em 360px de largura: a página inicial, as 4 publicações, a lista de eventos e os 3 eventos abriram sem rolagem horizontal e sem elemento fora da tela, e a página inicial foi conferida visualmente. O cliente também usou o módulo público no celular em 10/11</td>
+<td style="text-align: left;">Conferência de 30/11/2026 (Marcos Monteiro); <a href="../organizacao_e_planejamento/atas_reunioes/cliente/ata_reuniao_10_11/">ata de 10/11</a></td>
 </tr>
 <tr>
 <td style="text-align: left;"><a href="../../visao/escopo/rnf/RNF03/">RNF03</a> Feedback em ações críticas</td>
 <td style="text-align: left;">RF03, RF06, RF21, RF22, RF24</td>
 <td style="text-align: left;">Mensagem de sucesso ou erro em até 2s</td>
+<td style="text-align: left;"><strong>Em parte</strong></td>
+<td style="text-align: left;">Os testes automatizados conferem que dados inválidos voltam com a mensagem do problema (resposta 422) e que as ações bem-sucedidas levam à tela seguinte. O tempo de até 2s não foi medido</td>
+<td style="text-align: left;">Testes de <code>tests/turmas</code> e <code>tests/alunos</code></td>
 </tr>
 <tr>
 <td style="text-align: left;"><a href="../../visao/escopo/rnf/RNF06/">RNF06</a> Tempo de resposta interno</td>
 <td style="text-align: left;">RF03, RF06, RF07, RF22, RF23</td>
 <td style="text-align: left;">P95 ≤ 3s no teste de carga definido na ficha</td>
+<td style="text-align: left;"><strong>Em parte</strong></td>
+<td style="text-align: left;">Teste de carga com o Locust, em produção, em 25 e 26/11/2026: 10 coordenadores logados ao mesmo tempo, pelo HTTPS, foram atendidos sem nenhuma falha. O P95 e o volume de dados usado não foram registrados</td>
+<td style="text-align: left;"><a href="../../visao/contexto/12_implantacao/#127-operacao">Implantação, 12.7</a></td>
 </tr>
 <tr>
 <td style="text-align: left;"><a href="../../visao/escopo/rnf/RNF07/">RNF07</a> Carregamento da página pública</td>
 <td style="text-align: left;">RF13 a RF20</td>
 <td style="text-align: left;">LCP ≤ 5s no Lighthouse com rede 2G simulada</td>
+<td style="text-align: left;"><strong>Não verificado</strong></td>
+<td style="text-align: left;">A medição com o Lighthouse e rede 2G simulada não foi feita</td>
+<td style="text-align: left;">—</td>
 </tr>
 <tr>
 <td style="text-align: left;"><a href="../../visao/escopo/rnf/RNF08/">RNF08</a> Acesso simultâneo</td>
 <td style="text-align: left;">RF02</td>
 <td style="text-align: left;">P95 ≤ 3s no teste de carga definido na ficha</td>
+<td style="text-align: left;"><strong>Em parte</strong></td>
+<td style="text-align: left;">Mesmo teste de carga do RNF06: 10 sessões autenticadas simultâneas sem falha, e 50 visitantes simultâneos nas páginas públicas. O P95 não foi registrado</td>
+<td style="text-align: left;"><a href="../../visao/contexto/12_implantacao/#127-operacao">Implantação, 12.7</a></td>
 </tr>
 <tr>
 <td style="text-align: left;"><a href="../../visao/escopo/rnf/RNF09/">RNF09</a> Logs de operações críticas</td>
 <td style="text-align: left;">RF13 a RF20</td>
 <td style="text-align: left;">Inspeção do log após criar, editar e remover</td>
+<td style="text-align: left;"><strong>Em parte</strong></td>
+<td style="text-align: left;">Inspeção do código entregue: cadastro, edição, inativação e associação de aluno ficam no log com usuário e horário; publicações ficam no log ao criar, editar e remover, e eventos ao editar e remover, mas sem o usuário; criar evento e as operações de turma não ficam no log. O log da produção não foi inspecionado</td>
+<td style="text-align: left;">Código <code>backend/*/services.py</code></td>
 </tr>
 <tr>
 <td style="text-align: left;"><a href="../../visao/escopo/rnf/RNF10/">RNF10</a> Navegadores modernos</td>
 <td style="text-align: left;">RF14, RF16, RF18, RF19, RF22, RF24</td>
 <td style="text-align: left;">Execução dos critérios de aceitação em Chrome, Firefox e Safari</td>
+<td style="text-align: left;"><strong>Não verificado</strong></td>
+<td style="text-align: left;">Os critérios não foram executados em Firefox e Safari</td>
+<td style="text-align: left;">—</td>
 </tr>
 <tr>
 <td style="text-align: left;"><a href="../../visao/escopo/rnf/RNF11/">RNF11</a> Controle de acesso</td>
 <td style="text-align: left;">RF00 a RF03, RF06, RF07, RF21 a RF24</td>
 <td style="text-align: left;">Rotas administrativas retornam 401/403 sem perfil de coordenação</td>
+<td style="text-align: left;">Verificado</td>
+<td style="text-align: left;">Testes automatizados: todas as rotas administrativas exigem login, sem login a resposta é 401, o coordenador não acessa a área do Root, e as rotas públicas respondem sem login</td>
+<td style="text-align: left;"><code>auth/test_auth_fluxo.py::test_todas_as_rotas_administrativas_exigem_admin</code>, <code>test_admin_sem_login_retorna_401</code>, <code>test_rotas_publicas_nao_exigem_login</code>; <code>coordenadores/test_coordenadores_router.py::test_coordenador_nao_acessa_a_area_do_root</code></td>
 </tr>
 <tr>
 <td style="text-align: left;"><a href="../../visao/escopo/rnf/RNF12/">RNF12</a> Proteção de senhas e dados sensíveis</td>
 <td style="text-align: left;">RF01, RF21, RF22</td>
 <td style="text-align: left;">Inspeção do banco e do armazenamento de anexos</td>
+<td style="text-align: left;">Verificado</td>
+<td style="text-align: left;">Inspeção do banco e dos anexos da homologação em 30/11/2026: as senhas estão só como hash bcrypt; a descrição de saúde, o questionário e os arquivos dos documentos estão cifrados. Os testes automatizados conferem o hash bcrypt e a cifragem</td>
+<td style="text-align: left;">Conferência de 30/11/2026 (Marcos Monteiro); <code>auth/test_auth_seguranca.py::test_hash_e_bcrypt_com_salt_e_nunca_texto_puro</code>, <code>alunos/test_cripto.py</code></td>
 </tr>
 <tr>
 <td style="text-align: left;"><a href="../../visao/escopo/rnf/RNF13/">RNF13</a> LGPD</td>
 <td style="text-align: left;">RF00 a RF02, RF21 a RF24</td>
 <td style="text-align: left;">Lista de verificação da ficha</td>
+<td style="text-align: left;"><strong>Em parte</strong></td>
+<td style="text-align: left;">Item 1 (aceite do termo com data): verificado pelos testes. Itens 3 e 4 (dados de saúde só para a coordenação e protegidos): verificados pelo RNF11 e pelo RNF12. Item 2 (não pedir dado além da ficha de papel ou de uma regra): não conferido campo a campo. Item 5 (pedido de eliminação): o <a href="../../visao/escopo/requisitos/RF25/">RF25</a> ficou fora do MVP, e o sistema só inativa o aluno (<a href="../../visao/escopo/requisitos/RF24/">RF24</a>); na primeira versão, o pedido é atendido no servidor da ONG, fora das telas do sistema (<a href="../../visao/contexto/12_implantacao/#127-operacao">implantação, 12.7</a>), e essa operação não fica no log do sistema. Item 6 (o módulo público informa quais dados são coletados e para quê): <strong>não atendido</strong>, a área pública não tem esse aviso</td>
+<td style="text-align: left;"><code>alunos/test_alunos_router.py::test_sem_aceite_do_termo_nao_cadastra</code>, <code>test_cadastro_grava_a_versao_do_termo</code></td>
+</tr>
+<tr>
+<td style="text-align: left;">Backup, restauração e HTTPS (<a href="../../painel/#DEC31">DEC31</a>)</td>
+<td style="text-align: left;">Todos</td>
+<td style="text-align: left;">Condição para o uso com dados reais</td>
+<td style="text-align: left;">Verificado</td>
+<td style="text-align: left;">Em produção, antes do uso com dados reais: backup diário automático com 7 cópias no servidor e cópia cifrada no Google Drive da ONG por 30 dias; restauração testada durante a implantação, em 25 e 26/11/2026; HTTPS pela Cloudflare</td>
+<td style="text-align: left;"><a href="../../visao/contexto/12_implantacao/">Implantação, 12.4 e 12.7</a></td>
 </tr>
 </tbody>
 </table>
@@ -3537,6 +3582,27 @@
 <td style="text-align: left;"><a href="https://github.com/enzocostaj">Enzo Costa</a></td>
 <td style="text-align: left;"></td>
 </tr>
+<tr>
+<td style="text-align: left;">1.7</td>
+<td style="text-align: left;">30/11/2026</td>
+<td style="text-align: left;">Issue #77: na matriz, RF36, RF37 e RF40 aparecem como incorporados ao RF35, sem prioridade própria; o índice original fica registrado</td>
+<td style="text-align: left;"><a href="https://github.com/montmarcos">Marcos Monteiro</a></td>
+<td style="text-align: left;"></td>
+</tr>
+<tr>
+<td style="text-align: left;">1.8</td>
+<td style="text-align: left;">30/11/2026</td>
+<td style="text-align: left;">Issue #77: seção 10.2.3 diz quem conduziu a reavaliação do esforço; seção 10.3 diz o que pôde ser testado antes de o fluxo de turmas e alunos estar integrado</td>
+<td style="text-align: left;"><a href="https://github.com/montmarcos">Marcos Monteiro</a></td>
+<td style="text-align: left;"></td>
+</tr>
+<tr>
+<td style="text-align: left;">1.9</td>
+<td style="text-align: left;">30/11/2026</td>
+<td style="text-align: left;">Issue #71: seção 10.5 com situação, método, ambiente, resultado e evidência de cada RNF do MVP; RNF13 conciliado com o RF25 fora do MVP; backup, restauração e HTTPS verificados</td>
+<td style="text-align: left;"><a href="https://github.com/montmarcos">Marcos Monteiro</a></td>
+<td style="text-align: left;"></td>
+</tr>
 </tbody>
 </table></div>
 
@@ -3599,9 +3665,9 @@
     
       <script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
       
-        <script src="../../assets/escopo.js?v=02e1c22a"></script>
+        <script src="../../assets/escopo.js?v=bd38bbdd"></script>
       
-        <script src="../../assets/painel.js?v=a9c2681c"></script>
+        <script src="../../assets/painel.js?v=ad22003f"></script>
       
     
   </body>
