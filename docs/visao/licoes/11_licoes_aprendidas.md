@@ -38,6 +38,17 @@ Durante o desenvolvimento do projeto da plataforma de gestão para o CECP (Centr
 | Os requisitos funcionais e não funcionais não estão no mesmo nível de granularidade e apresentam inconsistências com backlog e atas | Com o decorrer do projeto, nem todos os requisitos passaram pelo processo de amadurecimento necessário e não houve um critério único para descrevê-los | Alguns requisitos não têm informações suficientes para a produção de seus artefatos e não podem ser verificados de forma objetiva | Definir um critério de granularidade e revisar os requisitos, corrigindo divergências e completando as regras que faltam, com validação da coordenação | Alexandre, Rafael | 17/11/2026 | Documento centralizado atualizado, tabela de rastreabilidade das correções e registro de validação com a coordenação | Em teste |
 
 
+## 11.4 Unidade 4
+
+Durante o desenvolvimento e finalização do projeto da plataforma de gestão para o CECP (Centro Esportivo Cultural de Planaltina), foram identificadas novas lições. A seguir, são apresentadas as lições aprendidas, os desafios enfrentados e as ações propostas para superá-los.
+
+### Dificuldades e Ações para Superá-las 
+
+| Situação observada | Causa | Consequência | Ação | Responsável | Data | Evidência do resultado | Status |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| Colocar o sistema no ar em um servidor antigo, na sede do CECP | A equipe não tinha experiência prévia com o servidor, e o ambiente de hospedagem ainda não estava definido ([DEC31](../../painel.md#DEC31)) | Risco de atraso na publicação e de perda de dados | Aprender a operar o servidor da ONG, publicar o sistema, configurar backup cifrado e HTTPS pela Cloudflare e orientar a coordenação sobre os cuidados de uso | Marcos | 26/11/2026 | Sistema publicado em 25/11 e servidor entregue em 26/11 ([ata de 26/11](../../historico/organizacao_e_planejamento/atas_reunioes/cliente/ata_reuniao_26_11.md)); backup e HTTPS implementados e verificados em 25 e 26/11 ([DEC31](../../painel.md#DEC31)); [implantação](../contexto/12_implantacao.md) | Resolvido |
+| O DoR não funcionou como portão antes da construção, no início, em alguns casos | O DoR estava definido, mas sua aplicação não estava ligada ao planejamento das iterações (horas e ordem de construção) | Requisitos entraram em construção sem a verificação do DoR e, quando dependentes entre si, sem ordem registrada | Aplicar o DoR no planejamento, com as horas informadas por cada integrante e a ordem registrada quando requisitos dependentes são construídos juntos | Maria Eduarda | 30/11/2026 | Seção 9 atualizada ([DoR e DoD](../contexto/9_dor_e_dod.md)) | Em teste |
+
 
 ## Versionamento
 
@@ -47,3 +58,4 @@ Durante o desenvolvimento do projeto da plataforma de gestão para o CECP (Centr
 | 1.1 | 11/09/2026 | Adequação do documento com base na [issue #23](https://github.com/mdsreq-fga-unb/REQ-2026.2-T01-SigCecp/issues/23) | [Rafael Melatti](https://github.com/Romm-0) | - |
 | 1.2 | 08/10/2026 | Adição das lições aprendidas da Unidade 2 | [Enzo Costa](https://github.com/enzocostaj) | - |
 | 1.3 | 15/11/2026 | Adição das lições aprendidas da Unidade 3 | [Rafael Melatti](https://github.com/Romm-0) | - |
+| 1.4 | 15/11/2026 | Adição das lições aprendidas da Unidade 4 | Ana Paula Jardim | - |
