@@ -6,7 +6,8 @@ Os vínculos de cada requisito com regras de negócio, RNFs, decisões e pendên
 
 ## 8.1 Matriz-síntese de rastreabilidade
 
-A matriz apresenta a rastreabilidade entre os Objetivos Específicos (OE), as Características do Produto (CP), os Requisitos Funcionais (RF) e os Requisitos Não Funcionais (RNF), conforme a [tabela 2.3](2_solucao_proposta.md#23-caracteristicas-de-produto-mapeadas-com-os-objetivos-especificos-do-produto) e o campo *RNFs aplicáveis* de cada ficha. RF36, RF37 e RF40 foram incorporados ao RF35 ([DEC16](../../painel.md#DEC16)), e RNF04 e RNF05 foram retirados ([DEC17](../../painel.md#DEC17)).
+A matriz apresenta a rastreabilidade entre os Objetivos Específicos (OE), as Características do Produto (CP), os Requisitos Funcionais (RF) e os Requisitos Não Funcionais (RNF), conforme a [tabela 2.3](2_solucao_proposta.md#23-caracteristicas-de-produto-mapeadas-com-os-objetivos-especificos-do-produto) e o campo *RNFs aplicáveis* de cada ficha. Ela também mostra quais requisitos são atendidos já no MVP,  quais são atendidos de modo parcial e quais são do Pós-MVP. RF36, RF37 e RF40 foram incorporados ao RF35 ([DEC16](../../painel.md#DEC16)), e RNF04 e RNF05 foram retirados ([DEC17](../../painel.md#DEC17)).
+
 
 ```
 OE1 (atendido em parte no MVP)
@@ -83,7 +84,7 @@ Transversal
 
 ## 8.2 Grafo de rastreabilidade
 
-O grafo abaixo representa a cadeia de rastreabilidade do CECP — do problema central até cada Requisito Funcional — com a situação de cada item por cor, conforme o *Andamento* das fichas em 15/11/2026. Passe o mouse em um nó para ver a descrição.
+O grafo abaixo representa a cadeia de rastreabilidade do CECP — do problema central até cada Requisito Funcional — com a situação de cada item por cor, conforme o *Andamento* das fichas em 30/11/2026. Passe o mouse em um nó para ver a descrição.
 
 <div style="position:relative;width:100%;font-family:sans-serif;user-select:none;">
   <div style="display:flex;align-items:center;gap:6px;padding:8px 10px;background:rgba(128,128,128,0.08);border:1px solid rgba(128,128,128,0.2);border-bottom:none;border-radius:8px 8px 0 0;">
@@ -145,10 +146,10 @@ O grafo abaixo representa a cadeia de rastreabilidade do CECP — do problema ce
 
   var ST={
     PROB:'am',OG:'am',OE1:'am',OE2:'am',OE3:'am',OE4:'am',OE5:'am',TRANSV:'vd',
-    CP1:'am',CP2:'vm',CP3:'vd',CP4:'vm',CP5:'vm',CP6:'vm',CP7:'vm',ACESSO:'vd',
-    RF01:'vd',RF02:'vd',RF03:'am',RF04:'vm',RF05:'vm',RF06:'am',RF07:'am',RF08:'vm',
+    CP1:'am',CP2:'vm',CP3:'vd',CP4:'am',CP5:'vm',CP6:'vm',CP7:'vm',ACESSO:'vd',
+    RF01:'vd',RF02:'vd',RF03:'vd',RF04:'vm',RF05:'vm',RF06:'vd',RF07:'vd',RF08:'vm',
     RF09:'vm',RF10:'vm',RF11:'vm',RF12:'vm',RF13:'vd',RF14:'vd',RF15:'vd',RF16:'vd',
-    RF17:'vd',RF18:'vd',RF19:'vd',RF20:'vd',RF21:'vm',RF22:'vm',RF23:'vm',RF24:'vm',
+    RF17:'vd',RF18:'vd',RF19:'vd',RF20:'vd',RF21:'vd',RF22:'vd',RF23:'vd',RF24:'vd',
     RF25:'vm',RF26:'vm',RF27:'vm',RF28:'vm',RF29:'vm',RF30:'vm',RF31:'vm',RF32:'vm',
     RF33:'vm',RF34:'vm',RF35:'vm',RF38:'vm',RF39:'vm',RF41:'vm',RF42:'vm',RF00:'vd'
   };
@@ -336,8 +337,11 @@ O grafo abaixo representa a cadeia de rastreabilidade do CECP — do problema ce
 | 🟡 Amarelo | **Parcialmente concluído** — entregue com débito técnico ou dependente de itens incompletos |
 | 🔴 Vermelho | **Não iniciado** — previsto em sprint futura ou em andamento sem entrega confirmada |
 
+> O grafo trata apenas do andamento dos requisitos, caso queira saber a relação dos requisitos quanto ao MVP, basta conferir a Matriz na seção 8.1 ou o Painel do Escopo.
+
 ## Versionamento
 
 | Versão | Data | Descrição | Autor(es/as) | Revisor(es/as) |
 | :--- | :--- | :--- | :--- | :--- |
 | 1.0 | 15/11/2026 | Matriz-síntese e grafo movidos do documento arquivado (seção 8.3) para esta página vigente; RNFs alinhados às fichas, RF36, RF37 e RF40 incorporados ao RF35 (DEC16), RNF04 e RNF05 retirados (DEC17) e situação do grafo atualizada | — |  |
+| 1.1 | 30/11/2026 | Matriz-síntese e grafo atualizados, adição de notas sobre o MVP na Matriz. | Ana Paula Jardim |  |
