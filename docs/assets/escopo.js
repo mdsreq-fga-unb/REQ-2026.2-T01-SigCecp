@@ -59,7 +59,7 @@ window.ESCOPO = {
         [
           "Construção: implementação",
           "Feito",
-          "Segundo a equipe, na ata de 10/11",
+          "Construído antes da reunião de 10/11, segundo a equipe (ata de 10/11); testes automatizados de encerramento de sessão em `tests/auth`; versão final integrada na `main` pelo PR #65 em 25/11/2026",
           [
             {
               "rotulo": "ata de 10/11",
@@ -79,8 +79,8 @@ window.ESCOPO = {
           ]
         ]
       ],
-      "andamento_data": "14/11/2026",
-      "ficha_data": "14/11/2026",
+      "andamento_data": "29/11/2026",
+      "ficha_data": "29/11/2026",
       "origem_links": [
         {
           "rotulo": "DEC04",
@@ -105,10 +105,10 @@ window.ESCOPO = {
       "ator": "Coordenação",
       "declaracao": "Deve ser possível ao coordenador acessar a área de coordenação informando usuário e senha.",
       "entradas": "Usuário (formato CECP + sequência numérica, por exemplo CECP0001); senha",
-      "pre": "Usuário previamente cadastrado ou usuário administrador padrão",
+      "pre": "Conta criada pelo terminal (Root) ou pela tela de coordenadores (DEC37)",
       "proc": "Valida usuário e senha; se corretos, inicia a sessão e libera a área de coordenação",
       "saidas": "Acesso à área de coordenação; mensagem de erro quando as credenciais forem inválidas",
-      "origem": "Protótipo aprovado pelo cliente em 10/11/2026; o retorno das demais pessoas do CECP também foi positivo\nTestado e aceito pelo cliente em 10/11/2026",
+      "origem": "Protótipo aprovado pelo cliente em 10/11/2026; o retorno das demais pessoas do CECP também foi positivo\nTestado e aceito pelo cliente em 10/11/2026\nConta Root, criação de coordenador pela tela e bloqueio por tentativas demonstrados ao cliente em 20/11/2026 (ata de 20/11, DEC37)",
       "pdf": false,
       "pendente": 0,
       "moscow": "4, Tem que ter",
@@ -116,7 +116,8 @@ window.ESCOPO = {
       "criterios": [
         "1. Dados usuário e senha válidos, quando o coordenador se autentica, então o sistema libera a área de coordenação.",
         "2. Dadas credenciais inválidas, quando tenta autenticar, então o sistema nega o acesso e informa o erro.",
-        "3. Dada a tela de login, então ela não apresenta opção de cadastro."
+        "3. Dada a tela de login, então ela não apresenta opção de cadastro.",
+        "4. Dadas cinco tentativas seguidas com senha errada, quando tenta autenticar de novo, então o sistema bloqueia a conta por 15 minutos, mesmo que a senha certa seja digitada."
       ],
       "rns": [
         "RN19",
@@ -160,7 +161,7 @@ window.ESCOPO = {
         [
           "Construção: implementação",
           "Feito",
-          "",
+          "Testes automatizados de login em `tests/auth`; versão final integrada na `main` pelo PR #65 em 25/11/2026",
           []
         ],
         [
@@ -175,9 +176,18 @@ window.ESCOPO = {
           ]
         ]
       ],
-      "andamento_data": "14/11/2026",
-      "ficha_data": "14/11/2026",
-      "origem_links": [],
+      "andamento_data": "29/11/2026",
+      "ficha_data": "29/11/2026",
+      "origem_links": [
+        {
+          "rotulo": "ata de 20/11",
+          "url": "historico/organizacao_e_planejamento/atas_reunioes/cliente/ata_reuniao_20_11.md"
+        },
+        {
+          "rotulo": "DEC37",
+          "url": "painel.md#DEC37"
+        }
+      ],
       "ajustes": [],
       "decs": [
         "DEC03",
@@ -194,11 +204,11 @@ window.ESCOPO = {
       "nome": "Controlar acesso",
       "estado": "Validado",
       "cp": "Acesso e controle de usuários",
-      "ator": "Sistema (aplica o perfil de coordenador)",
-      "declaracao": "O sistema deve disponibilizar as funcionalidades administrativas exclusivamente para usuários autenticados com perfil de coordenador.",
+      "ator": "Sistema (aplica o perfil do usuário: Coordenador ou Root)",
+      "declaracao": "O sistema deve disponibilizar as funcionalidades administrativas exclusivamente para usuários autenticados; a gestão das contas de coordenador é exclusiva do perfil Root (DEC37).",
       "entradas": "Requisição a uma funcionalidade administrativa, com ou sem sessão autenticada",
       "pre": "Funcionalidade administrativa existente",
-      "proc": "Verifica se há sessão autenticada com perfil de coordenador; se houver, libera a funcionalidade; caso contrário, nega a requisição",
+      "proc": "Verifica se há sessão autenticada; se houver, libera a funcionalidade; na gestão de coordenadores, exige também o perfil Root; caso contrário, nega a requisição",
       "saidas": "Funcionalidade liberada ou acesso negado",
       "origem": "Protótipo aprovado pelo cliente em 10/11/2026; o retorno das demais pessoas do CECP também foi positivo\nTestado e aceito pelo cliente em 10/11/2026\nPor que é um requisito próprio: o RF01 verifica quem é o usuário (autenticação); o RF02 decide o que ele pode acessar (autorização). A regra vale para todas as funcionalidades administrativas, inclusive quando alguém tenta acessá-las sem passar pelo login, e tem critérios de aceitação e testes próprios. Separado, o RF02 é o único ponto a mudar se surgir outro perfil além do coordenador (RN20)",
       "pdf": false,
@@ -207,7 +217,8 @@ window.ESCOPO = {
       "entrega": "MVP",
       "criterios": [
         "Dado um usuário autenticado com perfil de coordenador, quando acessa uma funcionalidade administrativa, então o sistema a libera.",
-        "Dada uma requisição sem autenticação ou sem o perfil de coordenador, quando tenta acessar uma funcionalidade administrativa, então o sistema nega o acesso."
+        "Dada uma requisição sem autenticação ou sem o perfil de coordenador, quando tenta acessar uma funcionalidade administrativa, então o sistema nega o acesso.",
+        "Dado um usuário com perfil Coordenador, quando tenta acessar a gestão de coordenadores, então o sistema nega o acesso; só o perfil Root a acessa."
       ],
       "rns": [
         "RN20"
@@ -249,7 +260,7 @@ window.ESCOPO = {
         [
           "Construção: implementação",
           "Feito",
-          "",
+          "Testes automatizados em `tests/auth` (rotas da coordenação recusam acesso sem login); versão final integrada na `main` pelo PR #65 em 25/11/2026",
           []
         ],
         [
@@ -264,8 +275,8 @@ window.ESCOPO = {
           ]
         ]
       ],
-      "andamento_data": "14/11/2026",
-      "ficha_data": "15/11/2026",
+      "andamento_data": "29/11/2026",
+      "ficha_data": "29/11/2026",
       "origem_links": [
         {
           "rotulo": "RF01",
@@ -1131,7 +1142,7 @@ window.ESCOPO = {
         [
           "Construção: implementação",
           "Feito",
-          "",
+          "Testes automatizados em `tests/conteudo`; versão final integrada na `main` pelo PR #65 em 25/11/2026",
           []
         ],
         [
@@ -1146,8 +1157,8 @@ window.ESCOPO = {
           ]
         ]
       ],
-      "andamento_data": "14/11/2026",
-      "ficha_data": "14/11/2026",
+      "andamento_data": "29/11/2026",
+      "ficha_data": "29/11/2026",
       "origem_links": [],
       "ajustes": [],
       "decs": [
@@ -1237,7 +1248,7 @@ window.ESCOPO = {
         [
           "Construção: implementação",
           "Feito",
-          "",
+          "Testes automatizados em `tests/conteudo`; versão final integrada na `main` pelo PR #65 em 25/11/2026",
           []
         ],
         [
@@ -1252,8 +1263,8 @@ window.ESCOPO = {
           ]
         ]
       ],
-      "andamento_data": "14/11/2026",
-      "ficha_data": "14/11/2026",
+      "andamento_data": "29/11/2026",
+      "ficha_data": "29/11/2026",
       "origem_links": [],
       "ajustes": [],
       "decs": [
@@ -1340,7 +1351,7 @@ window.ESCOPO = {
         [
           "Construção: implementação",
           "Feito",
-          "",
+          "Testes automatizados em `tests/conteudo`; versão final integrada na `main` pelo PR #65 em 25/11/2026",
           []
         ],
         [
@@ -1476,7 +1487,7 @@ window.ESCOPO = {
         [
           "Construção: implementação",
           "Feito",
-          "",
+          "Testes automatizados em `tests/conteudo`; versão final integrada na `main` pelo PR #65 em 25/11/2026",
           []
         ],
         [
@@ -1491,8 +1502,8 @@ window.ESCOPO = {
           ]
         ]
       ],
-      "andamento_data": "14/11/2026",
-      "ficha_data": "14/11/2026",
+      "andamento_data": "29/11/2026",
+      "ficha_data": "29/11/2026",
       "origem_links": [
         {
           "rotulo": "DEC02",
@@ -1591,7 +1602,7 @@ window.ESCOPO = {
         [
           "Construção: implementação",
           "Feito",
-          "Ajuste em 15/11/2026: depois de publicar, a coordenação volta à lista de eventos da coordenação, em vez do módulo público",
+          "Ajuste em 15/11/2026: depois de publicar, a coordenação volta à lista de eventos da coordenação, em vez do módulo público; testes automatizados em `tests/eventos`; versão final integrada na `main` pelo PR #65 em 25/11/2026",
           []
         ],
         [
@@ -1606,8 +1617,8 @@ window.ESCOPO = {
           ]
         ]
       ],
-      "andamento_data": "15/11/2026",
-      "ficha_data": "14/11/2026",
+      "andamento_data": "29/11/2026",
+      "ficha_data": "29/11/2026",
       "origem_links": [],
       "ajustes": [],
       "decs": [
@@ -1698,7 +1709,7 @@ window.ESCOPO = {
         [
           "Construção: implementação",
           "Feito",
-          "Correção em 15/11/2026: a edição com nova imagem ou vídeo era recusada (o formulário não enviava os arquivos); depois de salvar, a coordenação volta à lista de eventos da coordenação",
+          "Correção em 15/11/2026: a edição com nova imagem ou vídeo era recusada (o formulário não enviava os arquivos); depois de salvar, a coordenação volta à lista de eventos da coordenação; testes automatizados em `tests/eventos`; versão final integrada na `main` pelo PR #65 em 25/11/2026",
           []
         ],
         [
@@ -1713,8 +1724,8 @@ window.ESCOPO = {
           ]
         ]
       ],
-      "andamento_data": "15/11/2026",
-      "ficha_data": "14/11/2026",
+      "andamento_data": "29/11/2026",
+      "ficha_data": "29/11/2026",
       "origem_links": [],
       "ajustes": [],
       "decs": [
@@ -1802,7 +1813,7 @@ window.ESCOPO = {
         [
           "Construção: implementação",
           "Feito",
-          "",
+          "Testes automatizados em `tests/eventos`; versão final integrada na `main` pelo PR #65 em 25/11/2026",
           []
         ],
         [
@@ -1817,8 +1828,8 @@ window.ESCOPO = {
           ]
         ]
       ],
-      "andamento_data": "14/11/2026",
-      "ficha_data": "14/11/2026",
+      "andamento_data": "29/11/2026",
+      "ficha_data": "29/11/2026",
       "origem_links": [
         {
           "rotulo": "DEC02",
@@ -1912,7 +1923,7 @@ window.ESCOPO = {
         [
           "Construção: implementação",
           "Feito",
-          "",
+          "Testes automatizados em `tests/eventos`; versão final integrada na `main` pelo PR #65 em 25/11/2026",
           []
         ],
         [
@@ -4158,8 +4169,8 @@ window.ESCOPO = {
     },
     {
       "id": "DEC31",
-      "data": "14/11/2026, prazo definido em 15/11/2026",
-      "texto": "Backup/recuperação e comunicação segura (HTTPS) foram adiados porque o ambiente de hospedagem e operação ainda não estava definido, impedindo especificar e verificar essas medidas. Na Iteração 10, a equipe detalhará e consolidará os requisitos, incluindo critérios verificáveis para backup e restauração (como frequência, retenção e prazo de recuperação) e para HTTPS. Os requisitos confirmados serão implementados na Iteração 11, antes da entrada em produção com dados reais. Os controles de autenticação e proteção de dados existentes não substituem essas medidas. Atualização em 29/11/2026: backup e HTTPS foram implementados e verificados antes, na Iteração 10 (25 e 26/11/2026), antes do uso com dados reais (implantação). Backup diário com 7 cópias locais e cópia cifrada no Google Drive da ONG por 30 dias; procedimento de restauração documentado; HTTPS pela Cloudflare",
+      "data": "14/11/2026, prazo definido em 15/11/2026, atualizada em 29/11/2026",
+      "texto": "Situação vigente (29/11/2026): backup e HTTPS foram implementados e verificados na Iteração 10 (25 e 26/11/2026), antes do uso com dados reais (implantação): backup diário com 7 cópias locais e cópia cifrada no Google Drive da ONG por 30 dias, procedimento de restauração documentado e HTTPS pela Cloudflare. Registro original (14/11/2026): Backup/recuperação e comunicação segura (HTTPS) foram adiados porque o ambiente de hospedagem e operação ainda não estava definido, impedindo especificar e verificar essas medidas. Na Iteração 10, a equipe detalhará e consolidará os requisitos, incluindo critérios verificáveis para backup e restauração (como frequência, retenção e prazo de recuperação) e para HTTPS. Os requisitos confirmados serão implementados na Iteração 11, antes da entrada em produção com dados reais. Os controles de autenticação e proteção de dados existentes não substituem essas medidas",
       "rfs": [],
       "fonte": "Decisão da equipe em 14/11/2026; prazo definido para a issue #29 em 15/11/2026",
       "links": []
@@ -4176,8 +4187,8 @@ window.ESCOPO = {
     },
     {
       "id": "DEC33",
-      "data": "14/11/2026",
-      "texto": "Turmas (RF03, RF06 e RF07) foram construídas na Iteração 8, e alunos (RF21 a RF24) ficam para a Iteração 10. RF03 e RF07 estão prontos; RF06 tem a tela e o serviço prontos, mas só termina com o RF21, porque a associação precisa de aluno cadastrado. Até lá, as turmas usam alunos de exemplo. O teste de aceite de RF03, RF06 e RF07 com o cliente passa para a Iteração 10. A equipe chegou a decidir construir turmas e alunos juntos, no mesmo incremento, mas construiu turmas primeiro. Encerra a PEN11. Atualização em 29/11/2026: a construção dos alunos foi adiantada para a Iteração 9, e o aceite de RF03, RF06 e RF07 com o cliente aconteceu em 20/11/2026, junto com o de RF21 a RF24, no fluxo integrado (ata de 20/11)",
+      "data": "14/11/2026, atualizada em 29/11/2026",
+      "texto": "Situação vigente (29/11/2026): a construção dos alunos (RF21 a RF24) foi adiantada para a Iteração 9, e o RF06 foi concluído junto com o RF21. O aceite de RF03, RF06 e RF07 com o cliente aconteceu em 20/11/2026, junto com o de RF21 a RF24, no fluxo integrado (ata de 20/11). Registro original (14/11/2026): Turmas (RF03, RF06 e RF07) foram construídas na Iteração 8, e alunos (RF21 a RF24) ficam para a Iteração 10. RF03 e RF07 estão prontos; RF06 tem a tela e o serviço prontos, mas só termina com o RF21, porque a associação precisa de aluno cadastrado. Até lá, as turmas usam alunos de exemplo. O teste de aceite de RF03, RF06 e RF07 com o cliente passa para a Iteração 10. A equipe chegou a decidir construir turmas e alunos juntos, no mesmo incremento, mas construiu turmas primeiro. Encerra a PEN11",
       "rfs": [
         "RF03",
         "RF06",
@@ -4226,7 +4237,7 @@ window.ESCOPO = {
     {
       "id": "DEC37",
       "data": "20/11/2026",
-      "texto": "Revisa a DEC28: a tela de gestão de coordenadores foi construída na Iteração 10. A conta criada pelo terminal (RN21) tem o perfil Root, e só ela cria contas de coordenador pela tela; um coordenador não acessa essa área. O terminal continua servindo para criar a conta Root e para trocar a senha dela. A tela foi mostrada e usada pela coordenação em 20/11/2026, quando foi criada a conta da Sandra",
+      "texto": "Revisa a DEC28: a tela de gestão de coordenadores foi construída antes da reunião de 20/11/2026 (Iteração 9) e integrada na branch main na Iteração 10 (PR #65, 25/11/2026). A conta criada pelo terminal (RN21) tem o perfil Root, e só ela cria contas de coordenador pela tela; um coordenador não acessa essa área. O terminal continua servindo para criar a conta Root e para trocar a senha dela. A tela foi mostrada e usada pela coordenação em 20/11/2026, quando foi criada a conta da Sandra",
       "rfs": [
         "RF01",
         "RF02"
@@ -4553,7 +4564,7 @@ window.ESCOPO = {
       "foco": "Entrega da unidade 3 (17/11)\n\nConstrução: sem requisitos novos do MVP; a matrícula online (RF35, RF38 e RF39) é incremento pós-MVP e só entra se houver capacidade e validação do cliente (DEC03)",
       "entregas": "Nova versão do documento de visão 1.3; issues anteriores fechadas",
       "rfs": [],
-      "situacao": "Concluída, com mudança no plano. Unidade 3 entregue em 17/11.\nConstruído: RF21 a RF24 e conclusão do RF06, adiantados da Iteração 10.\nTestado internamente: testes automatizados de alunos e de turmas.\nAceito pelo cliente: o MVP completo em 20/11, sem pedidos de ajuste, incluindo o termo único e os ajustes de 15/11. O sistema rodava no computador da equipe, por um túnel (ata de 20/11).\nCapacitação: a coordenação criou uma turma e cadastrou uma aluna sozinha, na mesma reunião.\nTransferido: nada. A matrícula online não entrou, como previsto"
+      "situacao": "Concluída, com mudança no plano. Unidade 3 entregue em 17/11.\nConstruído: RF21 a RF24 e conclusão do RF06, adiantados da Iteração 10; tela de gestão de coordenadores pela conta Root (DEC37).\nTestado internamente: testes automatizados de alunos e de turmas.\nAceito pelo cliente: o MVP completo em 20/11, sem pedidos de ajuste, incluindo o termo único e os ajustes de 15/11. O sistema rodava no computador da equipe, por um túnel (ata de 20/11).\nCapacitação: a coordenação criou uma turma e cadastrou uma aluna sozinha, na mesma reunião.\nTransferido: nada. A matrícula online não entrou, como previsto"
     },
     {
       "nome": "Iteração 10",
