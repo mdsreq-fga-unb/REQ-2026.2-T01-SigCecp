@@ -80,7 +80,7 @@ Representar não é só desenhar telas: é tornar visível qualquer estrutura, c
     - **Atualização:** cada mudança é registrada como decisão e propagada a tudo o que ela afeta. Exemplo: a [DEC27](../../painel.md#DEC27) (subtítulo opcional) alterou as fichas do RF17 e do RF18, o backlog e o registro do DoR. O que deixa de valer vai para o histórico das fichas ou para os [documentos arquivados](https://mdsreq-fga-unb.github.io/REQ-2026.2-T01-SigCecp/historico/arquivo/), sem apagar a memória.
     - **Calibragem:** estrutura intermediária (visões, versões, histórico seletivo e decisões registradas), proporcional a um projeto de baixa criticidade com uma única equipe. A rastreabilidade é a suficiente para responder de onde veio cada requisito, o que o condiciona e como é avaliado.
     - **Status:** realizada continuamente.
-    - **Evidências:** [Painel do Escopo](https://mdsreq-fga-unb.github.io/REQ-2026.2-T01-SigCecp/painel/), [decisões e pendências](../escopo/decisoes.md), [GitHub Projects](https://github.com/orgs/mdsreq-fga-unb/projects/118/views/1) (o quadro precisa ser atualizado, issue #25), [Backlog e MVP](https://mdsreq-fga-unb.github.io/REQ-2026.2-T01-SigCecp/historico/10_backlog_produto/) e o [Painel do Escopo](https://mdsreq-fga-unb.github.io/REQ-2026.2-T01-SigCecp/painel/).
+    - **Evidências:** [Painel do Escopo](https://mdsreq-fga-unb.github.io/REQ-2026.2-T01-SigCecp/painel/), [decisões e pendências](../escopo/decisoes.md), [GitHub Projects](https://github.com/orgs/mdsreq-fga-unb/projects/118/views/1) (quadro conferido em 29/11/2026, issue #74) e [Backlog e MVP](https://mdsreq-fga-unb.github.io/REQ-2026.2-T01-SigCecp/historico/10_backlog_produto/).
 
 
 

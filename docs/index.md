@@ -110,3 +110,4 @@ Requisitos, regras de negócio, decisões, pendências e cronograma estão reuni
 | 1.0 | 03/09/2026 | Escrita do [Projeto SigCecp](#projeto-sigcecp) e [Equipe](#equipe) | [Rafael Melatti](https://github.com/Romm-0) | - |
 | 1.1 | 04/09/2026 | Adição dos membros [Alexandre Enrique](https://github.com/El-flipante), [Ana Paula](https://github.com/beibeharry), [Enzo](https://github.com/enzocostaj), [Maria Eduarda](https://github.com/Mariaeduardara) e [Renato](https://github.com/renatoyx) | [Rafael Melatti](https://github.com/Romm-0) | - |
 | 1.2 | 03/11/2026 | Adição do estado atual do projeto e do painel do escopo | Equipe One | - |
+| 1.3 | 29/11/2026 | Issue #74: o resumo do andamento mostra a data da última atualização das fichas do MVP, a situação registrada da iteração no lugar do plano, e separa as pendências abertas dos alertas | [Enzo Costa](https://github.com/enzocostaj) | - |
