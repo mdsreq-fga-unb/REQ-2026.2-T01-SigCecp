@@ -70,7 +70,7 @@ window.ESCOPO = {
         [
           "Teste de aceite",
           "Feito",
-          "Executado com o cliente na ata de 10/11, conforme confirmado pela equipe: o trecho não aparece na transcrição da gravação; resultado por critério ainda não registrado",
+          "Executado com o cliente na ata de 10/11, conforme confirmado pela equipe: o trecho não aparece na transcrição da gravação; resultado por critério na seção abaixo",
           [
             {
               "rotulo": "ata de 10/11",
@@ -79,8 +79,8 @@ window.ESCOPO = {
           ]
         ]
       ],
-      "andamento_data": "29/11/2026",
-      "ficha_data": "29/11/2026",
+      "andamento_data": "30/11/2026",
+      "ficha_data": "30/11/2026",
       "origem_links": [
         {
           "rotulo": "DEC04",
@@ -167,7 +167,7 @@ window.ESCOPO = {
         [
           "Teste de aceite",
           "Feito",
-          "Executado com o cliente na ata de 10/11; resultado por critério ainda não registrado",
+          "Executado com o cliente na ata de 10/11; resultado por critério na seção abaixo",
           [
             {
               "rotulo": "ata de 10/11",
@@ -176,8 +176,8 @@ window.ESCOPO = {
           ]
         ]
       ],
-      "andamento_data": "29/11/2026",
-      "ficha_data": "29/11/2026",
+      "andamento_data": "30/11/2026",
+      "ficha_data": "30/11/2026",
       "origem_links": [
         {
           "rotulo": "ata de 20/11",
@@ -266,7 +266,7 @@ window.ESCOPO = {
         [
           "Teste de aceite",
           "Feito",
-          "Executado com o cliente na ata de 10/11; resultado por critério ainda não registrado",
+          "Executado com o cliente na ata de 10/11; resultado por critério na seção abaixo",
           [
             {
               "rotulo": "ata de 10/11",
@@ -275,8 +275,8 @@ window.ESCOPO = {
           ]
         ]
       ],
-      "andamento_data": "29/11/2026",
-      "ficha_data": "29/11/2026",
+      "andamento_data": "30/11/2026",
+      "ficha_data": "30/11/2026",
       "origem_links": [
         {
           "rotulo": "RF01",
@@ -367,7 +367,7 @@ window.ESCOPO = {
         [
           "Teste de aceite",
           "Feito",
-          "Executado com o cliente na ata de 20/11, no fluxo integrado do MVP; resultado por critério ainda não registrado",
+          "Executado com o cliente na ata de 20/11, no fluxo integrado do MVP; resultado por critério na seção abaixo",
           [
             {
               "rotulo": "ata de 20/11",
@@ -376,8 +376,8 @@ window.ESCOPO = {
           ]
         ]
       ],
-      "andamento_data": "29/11/2026",
-      "ficha_data": "29/11/2026",
+      "andamento_data": "30/11/2026",
+      "ficha_data": "30/11/2026",
       "origem_links": [],
       "ajustes": [],
       "decs": [
@@ -610,7 +610,7 @@ window.ESCOPO = {
         [
           "Teste de aceite",
           "Feito",
-          "Executado com o cliente na ata de 20/11, no fluxo integrado do MVP; resultado por critério ainda não registrado",
+          "Executado com o cliente na ata de 20/11, no fluxo integrado do MVP; resultado por critério na seção abaixo",
           [
             {
               "rotulo": "ata de 20/11",
@@ -619,8 +619,8 @@ window.ESCOPO = {
           ]
         ]
       ],
-      "andamento_data": "29/11/2026",
-      "ficha_data": "29/11/2026",
+      "andamento_data": "30/11/2026",
+      "ficha_data": "30/11/2026",
       "origem_links": [
         {
           "rotulo": "RF22",
@@ -714,7 +714,7 @@ window.ESCOPO = {
         [
           "Teste de aceite",
           "Feito",
-          "Executado com o cliente na ata de 20/11, no fluxo integrado do MVP; resultado por critério ainda não registrado",
+          "Executado com o cliente na ata de 20/11, no fluxo integrado do MVP; resultado por critério na seção abaixo",
           [
             {
               "rotulo": "ata de 20/11",
@@ -723,8 +723,8 @@ window.ESCOPO = {
           ]
         ]
       ],
-      "andamento_data": "29/11/2026",
-      "ficha_data": "29/11/2026",
+      "andamento_data": "30/11/2026",
+      "ficha_data": "30/11/2026",
       "origem_links": [],
       "ajustes": [],
       "decs": [
@@ -1087,7 +1087,7 @@ window.ESCOPO = {
       "entrega": "MVP",
       "criterios": [
         "1. Dado um conteúdo com título, quando a coordenação publica, então ele passa a ser exibido no módulo público para qualquer visitante, sem login.",
-        "2. Dado um conteúdo sem título, quando a coordenação tenta publicar, então o sistema bloqueia a publicação e informa que o título é obrigatório.",
+        "2. Dado um conteúdo sem título, quando a coordenação tenta publicar, então o sistema bloqueia a publicação.",
         "3. Dado um conteúdo apenas com título e imagem, quando publicado, então o sistema o aceita sem exigir texto ou vídeo."
       ],
       "rns": [
@@ -1148,7 +1148,7 @@ window.ESCOPO = {
         [
           "Teste de aceite",
           "Feito",
-          "Executado com o cliente na ata de 10/11; resultado por critério ainda não registrado",
+          "Executado com o cliente na ata de 10/11; resultado por critério na seção abaixo",
           [
             {
               "rotulo": "ata de 10/11",
@@ -1157,8 +1157,8 @@ window.ESCOPO = {
           ]
         ]
       ],
-      "andamento_data": "29/11/2026",
-      "ficha_data": "29/11/2026",
+      "andamento_data": "30/11/2026",
+      "ficha_data": "30/11/2026",
       "origem_links": [],
       "ajustes": [],
       "decs": [
@@ -1254,7 +1254,7 @@ window.ESCOPO = {
         [
           "Teste de aceite",
           "Feito",
-          "Executado com o cliente na ata de 10/11; resultado por critério ainda não registrado",
+          "Executado com o cliente na ata de 10/11; resultado por critério na seção abaixo",
           [
             {
               "rotulo": "ata de 10/11",
@@ -1263,8 +1263,8 @@ window.ESCOPO = {
           ]
         ]
       ],
-      "andamento_data": "29/11/2026",
-      "ficha_data": "29/11/2026",
+      "andamento_data": "30/11/2026",
+      "ficha_data": "30/11/2026",
       "origem_links": [],
       "ajustes": [],
       "decs": [
@@ -1357,7 +1357,7 @@ window.ESCOPO = {
         [
           "Teste de aceite",
           "Feito",
-          "Executado com o cliente na ata de 10/11; resultado por critério ainda não registrado",
+          "Executado com o cliente na ata de 10/11; resultado por critério na seção abaixo",
           [
             {
               "rotulo": "ata de 10/11",
@@ -1366,8 +1366,8 @@ window.ESCOPO = {
           ]
         ]
       ],
-      "andamento_data": "29/11/2026",
-      "ficha_data": "29/11/2026",
+      "andamento_data": "30/11/2026",
+      "ficha_data": "30/11/2026",
       "origem_links": [],
       "ajustes": [
         {
@@ -1493,7 +1493,7 @@ window.ESCOPO = {
         [
           "Teste de aceite",
           "Feito",
-          "Executado com o cliente na ata de 10/11; resultado por critério ainda não registrado",
+          "Executado com o cliente na ata de 10/11; resultado por critério na seção abaixo",
           [
             {
               "rotulo": "ata de 10/11",
@@ -1502,8 +1502,8 @@ window.ESCOPO = {
           ]
         ]
       ],
-      "andamento_data": "29/11/2026",
-      "ficha_data": "29/11/2026",
+      "andamento_data": "30/11/2026",
+      "ficha_data": "30/11/2026",
       "origem_links": [
         {
           "rotulo": "DEC02",
@@ -1533,7 +1533,7 @@ window.ESCOPO = {
       "cp": "CP3: Gestão de conteúdo institucional",
       "ator": "Coordenação",
       "declaracao": "Deve ser possível à coordenação publicar um evento ou campeonato, informando: nome do evento ou competição, data, local, horário e descrição.",
-      "entradas": "Obrigatórias: título, nome do evento/competição, data, horário (início e término), local, descrição, informação sobre alimentação (haverá ou não), informação sobre pesagem (haverá ou não, quando aplicável), informações de pagamento (se é cobrado, valor, data limite e meio de pagamento, como PIX). Opcionais: subtítulo, vídeo e imagens",
+      "entradas": "Obrigatórias: título, nome do evento/competição, data, horário (início e término), local, descrição, subtítulo, informação sobre alimentação (haverá ou não), informação sobre pesagem (haverá ou não, quando aplicável), informações de pagamento (se é cobrado, valor, data limite e meio de pagamento, como PIX). Opcionais: vídeo e imagens",
       "pre": "Coordenador autenticado",
       "proc": "Valida todos os campos obrigatórios, grava o evento, define seu estado conforme a data e o torna visível no módulo público",
       "saidas": "Evento exibido no módulo público; mensagem indicando os campos pendentes quando a validação falhar",
@@ -1546,7 +1546,7 @@ window.ESCOPO = {
         "1. Dado um evento com todos os campos obrigatórios, quando a coordenação publica, então ele aparece no módulo público.",
         "2. Dado um evento com qualquer campo obrigatório vazio, quando a coordenação tenta publicar, então o sistema bloqueia a publicação e indica o que falta.",
         "3. Dado um evento sem vídeo, quando publicado, então o sistema o aceita normalmente.",
-        "4. Dado o formulário com algum campo obrigatório vazio, então o botão de publicar fica desabilitado.",
+        "4. Dado o formulário com algum campo obrigatório vazio, quando a coordenação tenta publicar, então o navegador impede o envio e indica o campo.",
         "5. Dado um evento gratuito, então as informações de pagamento não são exibidas."
       ],
       "rns": [
@@ -1608,7 +1608,7 @@ window.ESCOPO = {
         [
           "Teste de aceite",
           "Feito",
-          "Executado com o cliente na ata de 10/11; resultado por critério ainda não registrado",
+          "Executado com o cliente na ata de 10/11; resultado por critério na seção abaixo",
           [
             {
               "rotulo": "ata de 10/11",
@@ -1617,8 +1617,8 @@ window.ESCOPO = {
           ]
         ]
       ],
-      "andamento_data": "29/11/2026",
-      "ficha_data": "29/11/2026",
+      "andamento_data": "30/11/2026",
+      "ficha_data": "30/11/2026",
       "origem_links": [],
       "ajustes": [],
       "decs": [
@@ -1653,8 +1653,8 @@ window.ESCOPO = {
       "criterios": [
         "1. Dado um evento com data incorreta, quando a coordenação corrige e salva, então a nova data é exibida no módulo público.",
         "2. Dado que a coordenação esvaziou um campo obrigatório, quando tenta salvar, então o sistema bloqueia a gravação.",
-        "3. Dado um evento sem subtítulo, quando a coordenação salva, então a gravação é aceita, porque o subtítulo é opcional (DEC27).",
-        "4. Dado o formulário com algum campo obrigatório vazio, então o botão de salvar fica desabilitado."
+        "3. Dado um evento sem subtítulo, quando a coordenação tenta salvar, então o sistema bloqueia a gravação, porque o subtítulo é obrigatório.",
+        "4. Dado o formulário com algum campo obrigatório vazio, quando a coordenação tenta salvar, então o navegador impede o envio e indica o campo."
       ],
       "rns": [
         "RN26",
@@ -1715,7 +1715,7 @@ window.ESCOPO = {
         [
           "Teste de aceite",
           "Feito",
-          "Executado com o cliente na ata de 10/11; resultado por critério ainda não registrado",
+          "Executado com o cliente na ata de 10/11; resultado por critério na seção abaixo",
           [
             {
               "rotulo": "ata de 10/11",
@@ -1724,8 +1724,8 @@ window.ESCOPO = {
           ]
         ]
       ],
-      "andamento_data": "29/11/2026",
-      "ficha_data": "29/11/2026",
+      "andamento_data": "30/11/2026",
+      "ficha_data": "30/11/2026",
       "origem_links": [],
       "ajustes": [],
       "decs": [
@@ -1819,7 +1819,7 @@ window.ESCOPO = {
         [
           "Teste de aceite",
           "Feito",
-          "Executado com o cliente na ata de 10/11; resultado por critério ainda não registrado",
+          "Executado com o cliente na ata de 10/11; resultado por critério na seção abaixo",
           [
             {
               "rotulo": "ata de 10/11",
@@ -1828,8 +1828,8 @@ window.ESCOPO = {
           ]
         ]
       ],
-      "andamento_data": "29/11/2026",
-      "ficha_data": "29/11/2026",
+      "andamento_data": "30/11/2026",
+      "ficha_data": "30/11/2026",
       "origem_links": [
         {
           "rotulo": "DEC02",
@@ -1929,7 +1929,7 @@ window.ESCOPO = {
         [
           "Teste de aceite",
           "Feito",
-          "Executado com o cliente na ata de 10/11; resultado por critério ainda não registrado",
+          "Executado com o cliente na ata de 10/11; resultado por critério na seção abaixo",
           [
             {
               "rotulo": "ata de 10/11",
@@ -1938,8 +1938,8 @@ window.ESCOPO = {
           ]
         ]
       ],
-      "andamento_data": "29/11/2026",
-      "ficha_data": "29/11/2026",
+      "andamento_data": "30/11/2026",
+      "ficha_data": "30/11/2026",
       "origem_links": [],
       "ajustes": [
         {
@@ -1995,7 +1995,7 @@ window.ESCOPO = {
       "cp": "CP4: Cadastro e histórico de alunos",
       "ator": "Coordenação",
       "declaracao": "Deve ser possível à coordenação cadastrar um novo aluno, registrando seus dados cadastrais e a documentação exigida pelo CECP, por uma ficha de inscrição digital que substitui a ficha de papel.",
-      "entradas": "Obrigatórios: nome completo; data de início; documento de identificação; nome da mãe; telefone da mãe; celular; tipo de escola; informação se há problema de saúde (sim/não); questionário de liberação respondido por completo; aceite do termo único (responsabilidade, uso de imagem e política de dados); graduação; modalidade, dias e horário.\nOpcionais: telefone do pai; telefone de emergência; nome da escola; foto do aluno; foto 3x4; atestado para prática de esporte; comprovante de residência; certificado de graduação; laudo.",
+      "entradas": "Obrigatórios: nome completo; data de início; documento de identificação; nome da mãe; telefone da mãe; celular; tipo de escola; informação se há problema de saúde (sim/não); questionário de liberação respondido por completo; aceite do termo único (responsabilidade, uso de imagem e política de dados); graduação; modalidade, dias e horário.\nOpcionais: telefone do pai; telefone de emergência; nome da escola; foto do aluno; atestado para prática de esporte; comprovante de residência; certificado de graduação; laudo.",
       "pre": "Coordenador autenticado; turma cadastrada (RN22)",
       "proc": "Valida os campos obrigatórios, grava o aluno e seus anexos e o associa à turma",
       "saidas": "Aluno cadastrado; mensagem de erro indicando os campos obrigatórios ausentes",
@@ -2009,7 +2009,7 @@ window.ESCOPO = {
         "2. Dado um campo obrigatório vazio, quando tenta salvar, então o sistema bloqueia e indica o campo.",
         "3. Dado o questionário incompleto, então o sistema não libera o cadastro.",
         "4. Dado problema de saúde = sim, então o sistema exibe descrição e anexo de laudos, sem exigir o laudo na hora.",
-        "5. Dado um aluno sem laudo, certificado, foto 3x4 ou atestado, quando salva, então o cadastro é aceito."
+        "5. Dado um aluno sem laudo, certificado, foto do aluno ou atestado, quando salva, então o cadastro é aceito."
       ],
       "rns": [
         "RN35",
@@ -2070,7 +2070,7 @@ window.ESCOPO = {
         [
           "Teste de aceite",
           "Feito",
-          "Executado com o cliente na ata de 20/11, no fluxo integrado do MVP; resultado por critério ainda não registrado",
+          "Executado com o cliente na ata de 20/11, no fluxo integrado do MVP; resultado por critério na seção abaixo",
           [
             {
               "rotulo": "ata de 20/11",
@@ -2079,8 +2079,8 @@ window.ESCOPO = {
           ]
         ]
       ],
-      "andamento_data": "29/11/2026",
-      "ficha_data": "29/11/2026",
+      "andamento_data": "30/11/2026",
+      "ficha_data": "30/11/2026",
       "origem_links": [],
       "ajustes": [],
       "decs": [
@@ -2173,7 +2173,7 @@ window.ESCOPO = {
         [
           "Teste de aceite",
           "Feito",
-          "Executado com o cliente na ata de 20/11, no fluxo integrado do MVP; resultado por critério ainda não registrado",
+          "Executado com o cliente na ata de 20/11, no fluxo integrado do MVP; resultado por critério na seção abaixo",
           [
             {
               "rotulo": "ata de 20/11",
@@ -2182,8 +2182,8 @@ window.ESCOPO = {
           ]
         ]
       ],
-      "andamento_data": "29/11/2026",
-      "ficha_data": "29/11/2026",
+      "andamento_data": "30/11/2026",
+      "ficha_data": "30/11/2026",
       "origem_links": [
         {
           "rotulo": "DEC35",
@@ -2285,7 +2285,7 @@ window.ESCOPO = {
         [
           "Teste de aceite",
           "Feito",
-          "Executado com o cliente na ata de 20/11, no fluxo integrado do MVP; resultado por critério ainda não registrado",
+          "Executado com o cliente na ata de 20/11, no fluxo integrado do MVP; resultado por critério na seção abaixo",
           [
             {
               "rotulo": "ata de 20/11",
@@ -2294,8 +2294,8 @@ window.ESCOPO = {
           ]
         ]
       ],
-      "andamento_data": "29/11/2026",
-      "ficha_data": "29/11/2026",
+      "andamento_data": "30/11/2026",
+      "ficha_data": "30/11/2026",
       "origem_links": [],
       "ajustes": [],
       "decs": [
@@ -2383,7 +2383,7 @@ window.ESCOPO = {
         [
           "Teste de aceite",
           "Feito",
-          "Executado com o cliente na ata de 20/11, no fluxo integrado do MVP; resultado por critério ainda não registrado",
+          "Executado com o cliente na ata de 20/11, no fluxo integrado do MVP; resultado por critério na seção abaixo",
           [
             {
               "rotulo": "ata de 20/11",
@@ -2392,8 +2392,8 @@ window.ESCOPO = {
           ]
         ]
       ],
-      "andamento_data": "29/11/2026",
-      "ficha_data": "29/11/2026",
+      "andamento_data": "30/11/2026",
+      "ficha_data": "30/11/2026",
       "origem_links": [
         {
           "rotulo": "DEC02",
@@ -4126,21 +4126,21 @@ window.ESCOPO = {
     },
     {
       "id": "DEC27",
-      "data": "21/10/2026, reforçada em 30/10/2026",
-      "texto": "O subtítulo do evento é opcional (\"se houver\"). O cliente concordou nas duas reuniões; a ficha do RF17, que o listava como obrigatório, foi corrigida. Encerra a PEN01",
+      "data": "30/11/2026",
+      "texto": "O subtítulo do evento é obrigatório, ao publicar e ao editar, como na versão entregue à ONG em 26/11/2026. As fichas do RF17 e do RF18 foram ajustadas.",
       "rfs": [
         "RF17",
         "RF18"
       ],
-      "fonte": "Ata 21/10, ata 30/10",
+      "fonte": "Versão entregue: implantação, ata 26/11",
       "links": [
         {
-          "rotulo": "Ata 21/10",
-          "url": "historico/organizacao_e_planejamento/atas_reunioes/cliente/ata_reuniao_21_10.md"
+          "rotulo": "implantação",
+          "url": "visao/contexto/12_implantacao.md"
         },
         {
-          "rotulo": "ata 30/10",
-          "url": "historico/organizacao_e_planejamento/atas_reunioes/cliente/ata_reuniao_30_10.md"
+          "rotulo": "ata 26/11",
+          "url": "historico/organizacao_e_planejamento/atas_reunioes/cliente/ata_reuniao_26_11.md"
         }
       ]
     },

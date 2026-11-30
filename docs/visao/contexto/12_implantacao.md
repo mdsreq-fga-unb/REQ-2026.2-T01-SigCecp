@@ -163,6 +163,10 @@ Sem a conta Google da ONG, as duas senhas do rclone e a `DADOS_CHAVE`, os backup
 
 A aplicação não depende do SSH.
 
+**Restauração testada:** a restauração a partir do backup foi testada durante a implantação, em 25 e 26/11/2026.
+
+**Pedido de eliminação de dados (LGPD):** o sistema entregue não tem tela para apagar um aluno; a coordenação só consegue inativar ([RF24](../escopo/requisitos/RF24.md)), e apagar os dados a pedido é o [RF25](../escopo/requisitos/RF25.md), que ficou fora do MVP. Na primeira versão, o pedido é atendido no servidor da ONG: quem administra o servidor apaga os dados do aluno direto no banco, com os arquivos dos documentos dele. Os backups guardam esses dados até saírem da rotação (7 dias no servidor e 30 dias no Google Drive), e a operação não fica no log do sistema ([RNF13](../escopo/rnf/RNF13.md), item 5).
+
 **Teste de carga (25 e 26/11/2026):** com o Locust, pela rede local, 50 visitantes simultâneos nas páginas públicas e, pelo HTTPS, 10 coordenadores logados ao mesmo tempo foram atendidos sem nenhuma falha ([RNF08](../escopo/rnf/RNF08.md)). Numa carga bem maior, o teste revelou um travamento do servidor, corrigido na issue #87 (12.9). Depois da correção, o servidor aguenta cerca de 150 pessoas usando o sistema ao mesmo tempo, número informado à coordenação em 26/11/2026.
 
 **Consultas do dia a dia** (como administrador, no chroot):
@@ -248,3 +252,4 @@ A aplicação não depende do SSH.
 | 1.3 | 26/11/2026 | Bitmap do RAID, testes de reinício, desligamento seguro pelo botão, cópia cifrada do backup no Google Drive com procedimento de restauração, SSH fechado, teste de carga e correção do travamento sob carga (issue #87) | [Marcos Monteiro](https://github.com/montmarcos) |  |
 | 1.4 | 26/11/2026 | Instalação na ONG: correção do DNS do chroot, acesso de manutenção pela página de diagnóstico, troca de senhas, entrega dos acessos e acesso da ONG à Cloudflare | [Marcos Monteiro](https://github.com/montmarcos) |  |
 | 1.5 | 29/11/2026 | Capacidade de cerca de 150 pessoas simultâneas depois da correção do travamento; link para a ata da entrega de 26/11 | [Marcos Monteiro](https://github.com/montmarcos) |  |
+| 1.6 | 30/11/2026 | Seção 12.7: restauração do backup testada na implantação e atendimento do pedido de eliminação de dados na primeira versão (issue #71) | [Marcos Monteiro](https://github.com/montmarcos) |  |
