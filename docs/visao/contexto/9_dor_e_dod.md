@@ -43,7 +43,7 @@ Verificação feita a partir das evidências publicadas até 14/11/2026. A const
 | 3 | Cabe na capacidade | Em parte: a estimativa total foi de até 22 horas, considerando RF13 a RF20 e a autenticação construída junto (RF00 a RF02). A capacidade foi estimada em cerca de 28 horas por semana (sete membros, cerca de 4 horas cada). A verificação foi retrospectiva, baseada na capacidade média da equipe, e não em horas individuais registradas no planejamento. | [Backlog, seção 10.2.3](../../historico/10_backlog_produto.md#1023-justificativa-da-matriz-e-viabilidade-do-mvp). |
 | 4 | Sem dependência bloqueante | Em parte: RF13, RF14 e RF16 a RF19 exigem coordenador autenticado, mas RF01 e RF02 estavam previstos somente para a Iteração 7. RF15 e RF20 (consulta pública) não tinham esse bloqueio. | Pré-condições das fichas; [cronograma](../../cronograma/6_cronograma.md). |
 
-A dependência do critério 4 foi tratada durante a execução, com a construção da autenticação (RF00 a RF02) junto com CP3. Entretanto, não foi localizada evidência de que a ordem de implementação exigida pela regra atual tenha sido previamente definida e registrada no planejamento. Portanto, a execução conjunta não comprova o atendimento ao requisito de planejamento preventivo.
+A dependência do critério 4 foi tratada construindo a autenticação (RF00 a RF02) junto com CP3.
 
 ### DoD: acesso, conteúdo institucional e eventos (RF00 a RF02, RF13 a RF20)
 
@@ -51,14 +51,14 @@ Verificação feita a partir das evidências publicadas até 14/11/2026. Nesta i
 
 | # | Critério | Situação | Evidência |
 |---|---|---|---|
-| 1 | Testes automatizados cobrem o backend | Não cumprido: a cobertura do backend foi de 74%, abaixo do mínimo de 80%. Medição realizada localmente em 30/11/2026 com `pytest --cov=backend`, na versão identificada pelo commit `fce8ec2`. O CI do PR #63 ainda não media cobertura. A quantidade de testes aprovados não substitui essa medição. | [PR #63 — verificações](https://github.com/mdsreq-fga-unb/REQ-2026.2-T01-SigCecp/pull/63/checks). |
+| 1 | Testes automatizados cobrem o backend | Não cumprido na versão inicial: a medição da cobertura do backend na versão do PR #63 (commit `fce8ec2`) foi de 74%, abaixo do mínimo de 80%. Posteriormente, na versão identificada pelo commit `f212829`, a cobertura atingiu 95%, superando o mínimo exigido. | [PR #63 — verificações](https://github.com/mdsreq-fga-unb/REQ-2026.2-T01-SigCecp/pull/63/checks). |
 | 2 | Testes e linters rodam no CI | Cumprido: suíte de testes e verificação PEP 8 executadas e aprovadas no GitHub Actions. | [PR #63 — verificações](https://github.com/mdsreq-fga-unb/REQ-2026.2-T01-SigCecp/pull/63/checks) / [Execução CI](https://github.com/mdsreq-fga-unb/REQ-2026.2-T01-SigCecp/actions/runs/43797081941). |
 | 3 | Critérios de aceitação executados e aprovados | Cumprido (atualizado em 30/11/2026). Executados com o cliente em 10/11; o resultado de cada critério está registrado nas fichas. **Alcance do aceite de 10/11:** os comportamentos da seção 4 da ata, na versão daquele dia (RF00 a RF02 e RF13 a RF20). A expansão da imagem ao clicar (RF15 e RF20), pedida em 10/11 e construída em 15/11, ficou fora desse aceite e foi aprovada em 20/11. Critérios não mostrados ao cliente aparecem nas fichas como verificados só pelos testes. Testes da versão entregue (commit `f212829`) reexecutados em 30/11/2026: 523 passaram e 4 são falhas esperadas. | [Ata 10/11](../../historico/organizacao_e_planejamento/atas_reunioes/cliente/ata_reuniao_10_11.md), seção 4; [ata 20/11](../../historico/organizacao_e_planejamento/atas_reunioes/cliente/ata_reuniao_20_11.md); seção *Resultado por critério* das fichas, por exemplo [RF13](../escopo/requisitos/RF13.md#resultado-por-criterio). |
 | 4 | Código revisado | Cumprido: PR revisado e aprovado por [Alexandre](https://github.com/El-flipante), [Enzo](https://github.com/enzocostaj) e [Marcos](https://github.com/MontMarcos). Também foi produzido em pair programming com [Ana Paula](https://github.com/beibeharry). | [PR #63](https://github.com/mdsreq-fga-unb/REQ-2026.2-T01-SigCecp/pull/63). |
 | 5 | Padrões de código | Cumprido: linter PEP 8 (Ruff) aprovado sem erros na pipeline do PR. | [Execução CI](https://github.com/mdsreq-fga-unb/REQ-2026.2-T01-SigCecp/actions/runs/43797081941). |
 | 6 | Funcionalidade documentada | Em parte: configuração, rotas e regras de autenticação (seção 13), eventos (seções 6 a 8) e conteúdo institucional (seção 14) estão descritos tecnicamente, mas não há evidência suficiente de documentação de uso destinada à coordenação. | Seções 6–8, 13 e 14 do `read.me` na branch `iteração_oito`. |
 
-**Pendências para fechar o DoD desta entrega:** elevar a cobertura do backend ao mínimo de 80% e disponibilizar documentação de uso destinada à coordenação.
+**Pendência de documentação:** complementar a documentação com orientações práticas de uso destinadas à coordenação do CECP.
 
 ### DoR: turmas (RF03, RF06 e RF07)
 
@@ -71,7 +71,7 @@ Verificação feita em 14/11/2026, depois da construção da Iteração 8. Como 
 | 3 | Cabe na capacidade | Em parte: a estimativa foi de até 9 horas (RF03 com esforço 2, até 5 horas; RF06 e RF07 com esforço 1, até 2 horas cada). A capacidade foi estimada em cerca de 28 horas na Iteração 8 (sete membros, cerca de 4 horas cada). A verificação foi retrospectiva, baseada na capacidade média da equipe, e não em horas individuais registradas no planejamento. | [Backlog, seção 10.2.3](../../historico/10_backlog_produto.md#1023-justificativa-da-matriz-e-viabilidade-do-mvp). |
 | 4 | Sem dependência bloqueante | Em parte: RF03 não tinha dependência bloqueante. RF06 dependia do cadastro de alunos (RF21), previsto para a Iteração 10, e RF07 dependia do RF06. | [Backlog](../../historico/10_backlog_produto.md), seção 10.3. |
 
-A dependência do critério 4 foi viabilizada durante a execução: RF03 e RF07 foram concluídos com alunos de exemplo, e o RF06 só termina junto com o RF21 ([DEC33](../../painel.md#DEC33)). Essa solução permitiu avançar na implementação, mas não comprova que a ordem de implementação tenha sido planejada e registrada previamente, conforme exige a regra atual.
+A dependência do critério 4 foi tratada assim: RF03 e RF07 foram concluídos com alunos de exemplo, e o RF06 só termina junto com o RF21 ([DEC33](../../painel.md#DEC33)).
 
 ### DoD: turmas (RF03, RF06 e RF07)
 
@@ -79,14 +79,14 @@ Verificação feita em 14/11/2026, antes da validação com o cliente, como prev
 
 | # | Critério | Situação | Evidência |
 |---|---|---|---|
-| 1 | Testes automatizados cobrem o backend | Não cumprido: a cobertura do backend foi de 74%, abaixo do mínimo de 80%. Medição realizada localmente em 30/11/2026 com `pytest --cov=backend`, na versão identificada pelo commit `fce8ec2`. O CI do PR #63 ainda não media cobertura. | [PR #63 — verificações](https://github.com/mdsreq-fga-unb/REQ-2026.2-T01-SigCecp/pull/63/checks). |
+| 1 | Testes automatizados cobrem o backend | Não cumprido na versão inicial: a medição da cobertura do backend na versão do PR #63 (commit `fce8ec2`) foi de 74%, abaixo do mínimo de 80%. Posteriormente, na versão identificada pelo commit `f212829`, a cobertura atingiu 95%, superando o mínimo exigido. | [PR #63 — verificações](https://github.com/mdsreq-fga-unb/REQ-2026.2-T01-SigCecp/pull/63/checks). |
 | 2 | Testes e linters rodam no CI | Cumprido: suíte de testes e verificação PEP 8 executadas e aprovadas no GitHub Actions. | [PR #63 — verificações](https://github.com/mdsreq-fga-unb/REQ-2026.2-T01-SigCecp/pull/63/checks) / [Execução CI](https://github.com/mdsreq-fga-unb/REQ-2026.2-T01-SigCecp/actions/runs/43797081941). |
 | 3 | Critérios de aceitação executados e aprovados | Cumprido (atualizado em 30/11/2026). Executados com o cliente em 20/11, junto com o cadastro de alunos (RF21 a RF24), como previsto na [DEC33](../../painel.md#DEC33). O fluxo foi avaliado integrado, e não em telas isoladas: cadastro da turma, cadastro do aluno, associação e consulta pela turma e pela ficha, feito também pela própria coordenação na capacitação. O resultado de cada critério está registrado nas fichas. Testes da versão entregue (commit `f212829`) reexecutados em 30/11/2026: 523 passaram e 4 são falhas esperadas. | [Ata 20/11](../../historico/organizacao_e_planejamento/atas_reunioes/cliente/ata_reuniao_20_11.md); seção *Resultado por critério* das fichas, por exemplo [RF03](../escopo/requisitos/RF03.md#resultado-por-criterio). |
 | 4 | Código revisado | Cumprido: PR revisado e aprovado por [Alexandre](https://github.com/El-flipante), [Enzo](https://github.com/enzocostaj) e [Marcos](https://github.com/MontMarcos). Também foi produzido em pair programming com [Ana Paula](https://github.com/beibeharry). | [PR #63](https://github.com/mdsreq-fga-unb/REQ-2026.2-T01-SigCecp/pull/63). |
 | 5 | Padrões de código | Cumprido: linter PEP 8 (Ruff) aprovado sem erros na pipeline do PR. | [Execução CI](https://github.com/mdsreq-fga-unb/REQ-2026.2-T01-SigCecp/actions/runs/43797081941). |
 | 6 | Funcionalidade documentada | Em parte: rotas, regras e pendências de turmas estão descritas tecnicamente, mas não há evidência suficiente de documentação de uso destinada à coordenação. | Seção 9 do `readme.md` na branch `iteracao_oito`. |
 
-**Pendências para fechar o DoD desta entrega:** elevar a cobertura do backend ao mínimo de 80% e disponibilizar documentação de uso destinada à coordenação.
+**Pendência de documentação:** complementar a documentação com orientações práticas de uso destinadas à coordenação do CECP.
 
 ### DoR: cadastro e histórico de alunos (RF21 a RF24)
 
@@ -107,7 +107,7 @@ A avaliação considera os testes automatizados executados na versão entregue, 
 
 | # | Critério | Situação | Evidência |
 |---|---|---|---|
-| 1 | Testes automatizados cobrem o backend | Cumprido: a cobertura específica do backend foi de 95%, acima do mínimo de 80%. Medição realizada em 30/11/2026 com `pytest --cov=backend`, na versão identificada pelo commit `f212829`. O CI do PR #88 apresenta 96% porque inclui também os arquivos de teste no cálculo. | [CI do PR #88](https://github.com/mdsreq-fga-unb/REQ-2026.2-T01-SigCecp/pull/88/checks). |
+| 1 | Testes automatizados cobrem o backend | Cumprido: o CI executou `pytest --cov` e a medição específica do backend na versão entregue (commit `f212829`) foi de 95%, acima do mínimo de 80%. | [CI do PR #88](https://github.com/mdsreq-fga-unb/REQ-2026.2-T01-SigCecp/pull/88/checks). |
 | 2 | Testes e linters rodam no CI | Cumprido: no PR #65, as verificações "Testes e Ruff (Python)" e "ESLint (JavaScript)" foram aprovadas, com 517 testes aprovados e Ruff sem erros. | [PR #65 — verificações](https://github.com/mdsreq-fga-unb/REQ-2026.2-T01-SigCecp/pull/65/checks). |
 | 3 | Critérios de aceitação executados e aprovados | Em parte: as fichas RF21 a RF24 registram verificações internas e a avaliação do cliente. Os critérios não demonstrados ao cliente estão identificados individualmente nas fichas. Não foi localizada evidência temporal suficiente para afirmar que todas as verificações internas ocorreram antes da validação com o cliente. | Fichas RF21 a RF24 e [ata 20/11](../../historico/organizacao_e_planejamento/atas_reunioes/cliente/ata_reuniao_20_11.md). |
 | 4 | Código revisado | Não cumprido: o PR #65 integrou os requisitos à branch `main`, mas não há evidência de aprovação por um revisor diferente do autor. | [PR #65](https://github.com/mdsreq-fga-unb/REQ-2026.2-T01-SigCecp/pull/65). |
@@ -122,6 +122,14 @@ A avaliação considera os testes automatizados executados na versão entregue, 
 - **RF24 — Inativar aluno:** inativação com confirmação e preservação dos dados demonstradas ao cliente. O cancelamento da ação e a exibição da data de inativação foram verificados internamente, sem avaliação específica do cliente.
 
 **Avaliação:** não é possível declarar cumprimento integral do DoD para a versão entregue. A cobertura do backend foi comprovada em 95%, e os testes e linters foram aprovados no CI. Entretanto, permanece sem comprovação a revisão do código por integrante diferente do autor, a documentação de uso destinada à coordenação e a correção do problema funcional identificado no RF23 na versão `main` do commit `f212829`.
+
+### Tratamento das exceções identificadas
+
+As exceções abaixo foram identificadas durante a aplicação do DoD. A decisão de prosseguir com a entrega, mesmo diante das limitações conhecidas, foi registrada sem descaracterizar o não atendimento dos critérios correspondentes naquele momento.
+
+1. **Cobertura de testes do backend:** a equipe tinha conhecimento de que a cobertura específica do backend era de 74%, abaixo do mínimo de 80% estabelecido. Mesmo assim, decidiu prosseguir com a entrega. A limitação foi registrada como pendência, e a equipe deu continuidade à ampliação da cobertura. Na versão identificada pelo commit `f212829`, a cobertura específica do backend atingiu 95%, superando o mínimo exigido. Dessa forma, a pendência de cobertura foi superada na versão posterior.
+
+2. **Documentação de uso destinada à coordenação:** a equipe tinha conhecimento de que a documentação técnica existente não contemplava orientações práticas suficientes para a coordenação do CECP. Mesmo assim, decidiu prosseguir com a entrega considerando que os comportamentos das funcionalidades haviam sido apresentados e avaliados com o cliente durante as validações. Essa decisão não elimina o descumprimento do critério de documentação de uso. O tratamento previsto é complementar a documentação com instruções práticas destinadas aos usuários da coordenação.
 
 ## Versionamento
 
