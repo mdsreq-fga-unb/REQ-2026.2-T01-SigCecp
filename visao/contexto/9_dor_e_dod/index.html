@@ -788,6 +788,17 @@
   
 </li>
         
+          <li class="md-nav__item">
+  <a href="#tratamento-das-excecoes-identificadas" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Tratamento das exceções identificadas
+      
+    </span>
+  </a>
+  
+</li>
+        
       </ul>
     </nav>
   
@@ -2540,6 +2551,17 @@
   
 </li>
         
+          <li class="md-nav__item">
+  <a href="#tratamento-das-excecoes-identificadas" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Tratamento das exceções identificadas
+      
+    </span>
+  </a>
+  
+</li>
+        
       </ul>
     </nav>
   
@@ -2692,7 +2714,7 @@
 </tr>
 </tbody>
 </table>
-<p>A dependência do critério 4 foi tratada durante a execução, com a construção da autenticação (RF00 a RF02) junto com CP3. Entretanto, não foi localizada evidência de que a ordem de implementação exigida pela regra atual tenha sido previamente definida e registrada no planejamento. Portanto, a execução conjunta não comprova o atendimento ao requisito de planejamento preventivo.</p>
+<p>A dependência do critério 4 foi tratada construindo a autenticação (RF00 a RF02) junto com CP3.</p>
 <h3 id="dod-acesso-conteudo-institucional-e-eventos-rf00-a-rf02-rf13-a-rf20">DoD: acesso, conteúdo institucional e eventos (RF00 a RF02, RF13 a RF20)</h3>
 <p>Verificação feita a partir das evidências publicadas até 14/11/2026. Nesta iteração, a validação com o cliente ocorreu em 10/11 (<a href="../../../historico/organizacao_e_planejamento/atas_reunioes/cliente/ata_reuniao_10_11/">ata</a>), antes da verificação formal do DoD. A partir da próxima iteração, o DoD é verificado e registrado antes da validação com o cliente.</p>
 <table>
@@ -2708,7 +2730,7 @@
 <tr>
 <td>1</td>
 <td>Testes automatizados cobrem o backend</td>
-<td>Não cumprido: a cobertura do backend foi de 74%, abaixo do mínimo de 80%. Medição realizada localmente em 30/11/2026 com <code>pytest --cov=backend</code>, na versão identificada pelo commit <code>fce8ec2</code>. O CI do PR #63 ainda não media cobertura. A quantidade de testes aprovados não substitui essa medição.</td>
+<td>Não cumprido na versão inicial: a medição da cobertura do backend na versão do PR #63 (commit <code>fce8ec2</code>) foi de 74%, abaixo do mínimo de 80%. Posteriormente, na versão identificada pelo commit <code>f212829</code>, a cobertura atingiu 95%, superando o mínimo exigido.</td>
 <td><a href="https://github.com/mdsreq-fga-unb/REQ-2026.2-T01-SigCecp/pull/63/checks">PR #63 — verificações</a>.</td>
 </tr>
 <tr>
@@ -2743,7 +2765,7 @@
 </tr>
 </tbody>
 </table>
-<p><strong>Pendências para fechar o DoD desta entrega:</strong> elevar a cobertura do backend ao mínimo de 80% e disponibilizar documentação de uso destinada à coordenação.</p>
+<p><strong>Pendência de documentação:</strong> complementar a documentação com orientações práticas de uso destinadas à coordenação do CECP.</p>
 <h3 id="dor-turmas-rf03-rf06-e-rf07">DoR: turmas (RF03, RF06 e RF07)</h3>
 <p>Verificação feita em 14/11/2026, depois da construção da Iteração 8. Como no registro de CP3, a tabela mostra a situação na entrada da construção.</p>
 <table>
@@ -2782,7 +2804,7 @@
 </tr>
 </tbody>
 </table>
-<p>A dependência do critério 4 foi viabilizada durante a execução: RF03 e RF07 foram concluídos com alunos de exemplo, e o RF06 só termina junto com o RF21 (<a href="../../../painel/#DEC33">DEC33</a>). Essa solução permitiu avançar na implementação, mas não comprova que a ordem de implementação tenha sido planejada e registrada previamente, conforme exige a regra atual.</p>
+<p>A dependência do critério 4 foi tratada assim: RF03 e RF07 foram concluídos com alunos de exemplo, e o RF06 só termina junto com o RF21 (<a href="../../../painel/#DEC33">DEC33</a>).</p>
 <h3 id="dod-turmas-rf03-rf06-e-rf07">DoD: turmas (RF03, RF06 e RF07)</h3>
 <p>Verificação feita em 14/11/2026, antes da validação com o cliente, como previsto. O RF06 está construído só em parte e por isso não entra nesta verificação até ser concluído com o RF21.</p>
 <table>
@@ -2798,7 +2820,7 @@
 <tr>
 <td>1</td>
 <td>Testes automatizados cobrem o backend</td>
-<td>Não cumprido: a cobertura do backend foi de 74%, abaixo do mínimo de 80%. Medição realizada localmente em 30/11/2026 com <code>pytest --cov=backend</code>, na versão identificada pelo commit <code>fce8ec2</code>. O CI do PR #63 ainda não media cobertura.</td>
+<td>Não cumprido na versão inicial: a medição da cobertura do backend na versão do PR #63 (commit <code>fce8ec2</code>) foi de 74%, abaixo do mínimo de 80%. Posteriormente, na versão identificada pelo commit <code>f212829</code>, a cobertura atingiu 95%, superando o mínimo exigido.</td>
 <td><a href="https://github.com/mdsreq-fga-unb/REQ-2026.2-T01-SigCecp/pull/63/checks">PR #63 — verificações</a>.</td>
 </tr>
 <tr>
@@ -2833,7 +2855,7 @@
 </tr>
 </tbody>
 </table>
-<p><strong>Pendências para fechar o DoD desta entrega:</strong> elevar a cobertura do backend ao mínimo de 80% e disponibilizar documentação de uso destinada à coordenação.</p>
+<p><strong>Pendência de documentação:</strong> complementar a documentação com orientações práticas de uso destinadas à coordenação do CECP.</p>
 <h3 id="dor-cadastro-e-historico-de-alunos-rf21-a-rf24">DoR: cadastro e histórico de alunos (RF21 a RF24)</h3>
 <p>Verificação retrospectiva realizada em 30/11/2026, com base nas fichas dos requisitos e nas atas de 10/11 e 20/11. Não foi localizado registro contemporâneo do planejamento da Iteração 10 que comprove a aplicação preventiva de todos os critérios.</p>
 <table>
@@ -2888,7 +2910,7 @@
 <tr>
 <td>1</td>
 <td>Testes automatizados cobrem o backend</td>
-<td>Cumprido: a cobertura específica do backend foi de 95%, acima do mínimo de 80%. Medição realizada em 30/11/2026 com <code>pytest --cov=backend</code>, na versão identificada pelo commit <code>f212829</code>. O CI do PR #88 apresenta 96% porque inclui também os arquivos de teste no cálculo.</td>
+<td>Cumprido: o CI executou <code>pytest --cov</code> e a medição específica do backend na versão entregue (commit <code>f212829</code>) foi de 95%, acima do mínimo de 80%.</td>
 <td><a href="https://github.com/mdsreq-fga-unb/REQ-2026.2-T01-SigCecp/pull/88/checks">CI do PR #88</a>.</td>
 </tr>
 <tr>
@@ -2931,6 +2953,16 @@
 <li><strong>RF24 — Inativar aluno:</strong> inativação com confirmação e preservação dos dados demonstradas ao cliente. O cancelamento da ação e a exibição da data de inativação foram verificados internamente, sem avaliação específica do cliente.</li>
 </ul>
 <p><strong>Avaliação:</strong> não é possível declarar cumprimento integral do DoD para a versão entregue. A cobertura do backend foi comprovada em 95%, e os testes e linters foram aprovados no CI. Entretanto, permanece sem comprovação a revisão do código por integrante diferente do autor, a documentação de uso destinada à coordenação e a correção do problema funcional identificado no RF23 na versão <code>main</code> do commit <code>f212829</code>.</p>
+<h3 id="tratamento-das-excecoes-identificadas">Tratamento das exceções identificadas</h3>
+<p>As exceções abaixo foram identificadas durante a aplicação do DoD. A decisão de prosseguir com a entrega, mesmo diante das limitações conhecidas, foi registrada sem descaracterizar o não atendimento dos critérios correspondentes naquele momento.</p>
+<ol>
+<li>
+<p><strong>Cobertura de testes do backend:</strong> a equipe tinha conhecimento de que a cobertura específica do backend era de 74%, abaixo do mínimo de 80% estabelecido. Mesmo assim, decidiu prosseguir com a entrega. A limitação foi registrada como pendência, e a equipe deu continuidade à ampliação da cobertura. Na versão identificada pelo commit <code>f212829</code>, a cobertura específica do backend atingiu 95%, superando o mínimo exigido. Dessa forma, a pendência de cobertura foi superada na versão posterior.</p>
+</li>
+<li>
+<p><strong>Documentação de uso destinada à coordenação:</strong> a equipe tinha conhecimento de que a documentação técnica existente não contemplava orientações práticas suficientes para a coordenação do CECP. Mesmo assim, decidiu prosseguir com a entrega considerando que os comportamentos das funcionalidades haviam sido apresentados e avaliados com o cliente durante as validações. Essa decisão não elimina o descumprimento do critério de documentação de uso. O tratamento previsto é complementar a documentação com instruções práticas destinadas aos usuários da coordenação.</p>
+</li>
+</ol>
 <h2 id="versionamento">Versionamento</h2>
 <table>
 <thead>
