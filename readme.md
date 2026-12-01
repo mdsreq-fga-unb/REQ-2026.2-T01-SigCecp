@@ -1,3 +1,16 @@
+# Site para avaliação
+
+Por questões de segurança do projeto, foi realizado o deploy em um ambiente de homologação, utilizando exclusivamente dados fictícios.
+
+**Acesso ao site:** [https://homologacao.centroesportivocecp.org](https://homologacao.centroesportivocecp.org)
+
+### Credenciais de acesso
+
+| Perfil | Usuário | Senha |
+|---|---|---|
+| Administrador (Root) | `root0001` | `12345678` |
+| Usuário padrão | `cecp0001` | `12345678` |
+
 # SigCECP - Ambiente de desenvolvimento e execução
 
 Este guia explica como configurar o ambiente de desenvolvimento, instalar as dependências, preparar o banco de dados e executar a aplicação **SigCECP**, desenvolvida com Python e FastAPI.
